@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:30:08+00:00",
+  "generated_at": "2026-11-28T16:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,29 +15,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-11-28T15:52",
-      "expected": "2026-11-28T16:28",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Leeds",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-28T16:29",
-      "expected": "2026-11-28T16:38",
+      "expected": "2026-11-28T16:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -80,7 +59,7 @@
     },
     {
       "scheduled": "2026-11-28T16:40",
-      "expected": "2026-11-28T16:47",
+      "expected": "2026-11-28T16:46",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -116,7 +95,7 @@
     },
     {
       "scheduled": "2026-11-28T16:52",
-      "expected": "2026-11-28T16:55",
+      "expected": "2026-11-28T16:56",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -203,23 +182,30 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-28T17:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-11-28T15:50",
-      "expected": "2026-11-28T16:26",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Leeds",
-      "destination": "Plymouth",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-28T16:27",
-      "expected": "2026-11-28T16:37",
+      "expected": "2026-11-28T16:36",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -230,8 +216,8 @@
     },
     {
       "scheduled": "2026-11-28T16:31",
-      "expected": "2026-11-28T16:31",
-      "status": "On time",
+      "expected": "2026-11-28T16:35",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Swindon",
@@ -241,7 +227,7 @@
     },
     {
       "scheduled": "2026-11-28T16:38",
-      "expected": "2026-11-28T16:46",
+      "expected": "2026-11-28T16:45",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -263,7 +249,7 @@
     },
     {
       "scheduled": "2026-11-28T16:50",
-      "expected": "2026-11-28T16:54",
+      "expected": "2026-11-28T16:55",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -292,6 +278,17 @@
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-28T17:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
