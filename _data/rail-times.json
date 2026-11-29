@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:15:09+00:00",
+  "generated_at": "2026-11-29T14:20:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,7 +15,7 @@
   "departures": [
     {
       "scheduled": "2026-11-29T13:52",
-      "expected": "2026-11-29T14:32",
+      "expected": "2026-11-29T14:31",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -31,34 +31,6 @@
         "Newton Abbot",
         "Totnes",
         "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-11-29T14:11",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "calling_at": [
-        "Birmingham New Street",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Morpeth",
-        "Berwick-upon-Tweed",
-        "Dunbar",
-        "Edinburgh"
       ],
       "mode": "train"
     },
@@ -114,7 +86,7 @@
     },
     {
       "scheduled": "2026-11-29T14:40",
-      "expected": null,
+      "expected": "2026-11-29T14:53",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -150,13 +122,13 @@
     },
     {
       "scheduled": "2026-11-29T14:52",
-      "expected": "2026-11-29T14:52",
-      "status": "On time",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Leeds",
+      "origin": "Edinburgh",
       "destination": "Plymouth",
-      "reason": "",
+      "reason": "This service has been cancelled because of overcrowding",
       "calling_at": [
         "Bristol Parkway",
         "Bristol Temple Meads",
@@ -188,29 +160,36 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-29T15:00",
+      "expected": "2026-11-29T15:00",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-11-29T13:50",
-      "expected": "2026-11-29T14:31",
+      "expected": "2026-11-29T14:30",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Newcastle",
       "destination": "Bristol Temple Meads",
       "reason": "This service has been delayed by a shortage of train drivers",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-11-29T14:08",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     },
     {
@@ -259,7 +238,7 @@
     },
     {
       "scheduled": "2026-11-29T14:38",
-      "expected": null,
+      "expected": "2026-11-29T14:52",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -281,13 +260,13 @@
     },
     {
       "scheduled": "2026-11-29T14:50",
-      "expected": "2026-11-29T14:50",
-      "status": "On time",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Leeds",
+      "origin": "Edinburgh",
       "destination": "Plymouth",
-      "reason": "",
+      "reason": "This service has been cancelled because of overcrowding",
       "mode": "train"
     },
     {
