@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:00:08+00:00",
+  "generated_at": "2026-11-29T12:10:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,22 +13,6 @@
     "The ticket office is currently closed at this station."
   ],
   "departures": [
-    {
-      "scheduled": "2026-11-29T12:00",
-      "expected": "2026-11-29T12:00",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Derby",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-11-29T12:10",
       "expected": "2026-11-29T12:10",
@@ -143,7 +127,7 @@
     },
     {
       "scheduled": "2026-11-29T12:52",
-      "expected": null,
+      "expected": "2026-11-29T13:17",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -199,20 +183,39 @@
         "Swindon"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-29T13:11",
+      "expected": "2026-11-29T13:11",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Glasgow Central via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Tamworth",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Alnmouth",
+        "Berwick-upon-Tweed",
+        "Edinburgh",
+        "Haymarket",
+        "Motherwell",
+        "Glasgow Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-11-29T11:59",
-      "expected": "2026-11-29T11:59",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Derby",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-11-29T12:08",
       "expected": "2026-11-29T12:08",
@@ -270,7 +273,7 @@
     },
     {
       "scheduled": "2026-11-29T12:50",
-      "expected": null,
+      "expected": "2026-11-29T13:16",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -287,6 +290,17 @@
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-29T13:08",
+      "expected": "2026-11-29T13:08",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Glasgow Central via Leeds",
       "reason": "",
       "mode": "train"
     }
