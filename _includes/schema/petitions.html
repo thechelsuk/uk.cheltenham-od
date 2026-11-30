@@ -1,0 +1,15 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "UK Parliament Petitions Signed in Cheltenham, Tewkesbury and North Cotswolds",
+  "description": "Open UK Parliament petitions ranked by signatures from the Cheltenham, Tewkesbury and North Cotswolds constituencies, from the UK Parliament petitions website.",
+  "url": "{{ page.url | absolute_url }}",
+  "dateModified": "{{ site.data['petitions'].generated_at }}",
+  "isAccessibleForFree": true,
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "creator": { "@type": "Organization", "name": "{{ site.title }}", "url": "{{ site.url }}" },
+  "spatialCoverage": { "@type": "Place", "name": "Cheltenham, Tewkesbury and North Cotswolds, Gloucestershire, UK" },
+  "variableMeasured": ["Petition", "Signatures from Cheltenham, Tewkesbury and North Cotswolds", "UK signatures", "Cheltenham constituency rank"]
+}
+</script>

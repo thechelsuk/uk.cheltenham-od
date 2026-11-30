@@ -1,0 +1,132 @@
+{% include header.html %}
+{% assign data = site.data["petitions"] %}
+{% assign top = data.top_local | first %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ data.open_petitions_display }}</strong> open petitions</li>
+                <li><strong>{{ top.local_display }}</strong> local signatures on the top petition</li>
+                <li><strong>{{ data.over_represented | size }}</strong> signed far more here than elsewhere</li>
+            </ul>
+            <ul class="header-links">
+                <li><a href="https://petition.parliament.uk/petitions?state=open">Open petitions on petition.parliament.uk &rarr;</a></li>
+            </ul>
+        </header>
+        {% include section-links.html %}
+
+        {% include sponsor.html %}
+
+        {{ content }}
+
+        <h2>What Matters Most Locally</h2>
+        <p>The {{ data.top_local | size }} open petitions with the most signatures from {{ data.constituency_names }}, added together. Petitions with fewer than {{ data.min_signatures_display }} signatures in total aren't included.</p>
+
+        <div class="table-scroll">
+            <table class="petitions-top-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Opened</th>
+                        <th scope="col">Petition</th>
+                        <th scope="col" class="number">Local Total</th>
+                        {% for c in data.constituencies %}
+                        <th scope="col" class="number">{{ c.name }}</th>
+                        {% endfor %}
+                        <th scope="col" class="number">UK Total</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data.top_local %}
+                    <tr>
+                        <td class="date" data-val="{{ i.opened }}">{{ i.opened }}</td>
+                        <td><a href="{{ i.url }}">{{ i.action }}</a></td>
+                        <td class="number" data-val="{{ i.local }}">{{ i.local_display }}</td>
+                        {% for a in i.areas %}
+                        <td class="number" data-val="{{ a.signatures }}">{{ a.signatures_display }}</td>
+                        {% endfor %}
+                        <td class="number" data-val="{{ i.total }}">{{ i.total_display }}</td>
+                        <td>{{ i.status }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Signed Far More Here Than Elsewhere</h2>
+        <p>Three constituencies out of 650 would be expected to provide about 0.5% of a petition's signatures. This table lists petitions where the three local constituencies provided at least {{ data.min_multiple }} times their even share, with at least {{ data.min_local }} local signatures so that small petitions don't dominate. The multiple compares the local share of signatures from UK constituencies with that even share, and the rank is where Cheltenham constituency comes among all {{ top.rank_of }} for that petition, with 1 the most signatures.</p>
+
+        {% if data.over_represented.size > 0 %}
+        <div class="table-scroll">
+            <table class="petitions-over-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Opened</th>
+                        <th scope="col">Petition</th>
+                        <th scope="col" class="number">Local Total</th>
+                        <th scope="col" class="number">UK Total</th>
+                        <th scope="col" class="number">Times the Even Share</th>
+                        <th scope="col" class="number">Cheltenham Rank (of {{ top.rank_of }})</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data.over_represented %}
+                    <tr>
+                        <td class="date" data-val="{{ i.opened }}">{{ i.opened }}</td>
+                        <td><a href="{{ i.url }}">{{ i.action }}</a></td>
+                        <td class="number" data-val="{{ i.local }}">{{ i.local_display }}</td>
+                        <td class="number" data-val="{{ i.total }}">{{ i.total_display }}</td>
+                        <td class="number" data-val="{{ i.multiple }}">{{ i.multiple_display }}</td>
+                        <td class="number" data-val="{{ i.rank }}">{{ i.rank }}</td>
+                        <td>{{ i.status }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <blockquote>No open petition currently has {{ data.min_local }} or more local signatures at {{ data.min_multiple }} times the even share.</blockquote>
+        {% endif %}
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Which Areas Do These Petition Counts Cover?</h3>
+        <ul>
+            <li>The Cheltenham, Tewkesbury and North Cotswolds constituencies, which together cover the GL50 to GL54 postcode districts and reach beyond them. Parliament publishes signatures per constituency only, so the counts can't be narrowed to a postcode or a ward.</li>
+        </ul>
+
+        <h3>How Many Signatures Does a Petition Need?</h3>
+        <ul>
+            <li>The government responds to a petition at 10,000 signatures, and the Petitions Committee considers a debate at 100,000. A petition can still be signed until its closing date.</li>
+        </ul>
+
+        <h3>Why Are Some Petitions Missing?</h3>
+        <ul>
+            <li>Only open petitions with at least {{ data.min_signatures_display }} signatures are checked, which was {{ data.petitions_checked_display }} of the {{ data.open_petitions_display }} open petitions at the last update. Closed and rejected petitions aren't included.</li>
+        </ul>
+
+        <h3>How Are Signatures Counted?</h3>
+        <ul>
+            <li>Each signature counts towards the petition's UK total, and the signer's UK postcode places it in a constituency. The constituency counts can add up to slightly less than the UK total.</li>
+        </ul>
+
+        <h3>Where Does the Petitions Data Come From?</h3>
+        <ul>
+            <li>The <a href="{{ data.source_url }}">UK Parliament petitions website</a>, which publishes every petition and its signatures by constituency as open data, under the Open Government Licence.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            Data from <a href="{{ data.source_url }}">{{ data.source }}</a>, published under the {{ data.licence }}.
+            Contains public sector information licensed under the {{ data.licence }}.
+            {% include freshness.html file="_data/petitions.json" %}
+            Signature counts change all day, so the figures are a snapshot. The local total adds the signatures from the {{ data.constituency_names }} constituencies.
+        </small></p>
+
+    </div>
+</div>
+{% include footer.html %}

@@ -27,6 +27,14 @@ AREA_CODE = "E07000078"
 # Postcode districts covering Cheltenham and its surrounding villages.
 POSTCODE_DISTRICTS = ("GL50", "GL51", "GL52", "GL53", "GL54")
 
+UK_CONSTITUENCIES = 650
+
+POSTCODE_CONSTITUENCIES = (
+    ("E14001161", "Cheltenham"),
+    ("E14001542", "Tewkesbury"),
+    ("E14001386", "North Cotswolds"),
+)
+
 # --- Shared APIs --------------------------------------------------------------
 
 NOMIS_API = "https://www.nomisweb.co.uk/api/v01/dataset"

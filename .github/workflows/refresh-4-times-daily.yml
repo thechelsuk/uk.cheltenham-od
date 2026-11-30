@@ -58,6 +58,7 @@ jobs:
                   python _python/fetch_status.py refresh-4-times-daily _python/roadworks.py || echo "::warning::roadworks.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-4-times-daily _python/ev-charging.py || echo "::warning::ev-charging.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-4-times-daily _python/site-traffic.py || echo "::warning::site-traffic.py failed, continuing with other scripts"
+                  python _python/fetch_status.py refresh-4-times-daily _python/petitions.py || echo "::warning::petitions.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-4-times-daily _python/sport-fixtures.py || echo "::warning::sport-fixtures.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-4-times-daily _python/jobs.py || echo "::warning::jobs.py failed, continuing with other scripts"
 
