@@ -179,6 +179,30 @@ def test_fetch_all_skips_a_petition_that_has_gone_but_not_other_errors(monkeypat
         petitions.fetch_all()
 
 
+def test_fetch_all_asks_for_details_in_parallel_without_waiting_between_them(monkeypatch):
+    import threading
+    base = petitions.LIST_URL
+    barrier = threading.Barrier(2, timeout=2)
+    routes = {
+        base.format(page=1): FakeResponse(page([(1, 600), (2, 700)], None)),
+        petitions.DETAIL_URL.format(id=1): FakeResponse({"data": {"attributes": attrs()}}),
+        petitions.DETAIL_URL.format(id=2): FakeResponse({"data": {"attributes": attrs()}}),
+    }
+    plain = fake_get(routes, [])
+
+    def get(url, **kwargs):
+        if "/petitions/" in url and "page=" not in url:
+            barrier.wait()
+        return plain(url, **kwargs)
+
+    sleeps = []
+    monkeypatch.setattr(petitions.helper, "get", get)
+    monkeypatch.setattr(petitions.time, "sleep", sleeps.append)
+    _, details = petitions.fetch_all()
+    assert [pid for pid, _ in details] == [1, 2]
+    assert sleeps == []
+
+
 def test_build_output_has_the_standard_fields_and_the_page_figures():
     details = [(1, attrs(signatures_by_constituency=constituencies((500, 100, 100), others=647, other_count=10))),
                (2, attrs(signatures_by_constituency=constituencies((1, 1, 1), others=647, other_count=10)))]

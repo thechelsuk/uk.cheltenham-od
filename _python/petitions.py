@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 import os
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
 import requests
@@ -22,6 +23,7 @@ MIN_MULTIPLE = 1.5
 TOP_LOCAL = 25
 OVER_REPRESENTED = 25
 THROTTLE_SECONDS = 0.5
+WORKERS = 4
 
 
 def display(n):
@@ -88,6 +90,16 @@ def over_represented(items, min_local, min_multiple, limit):
     return sorted(eligible, key=lambda i: i["multiple"], reverse=True)[:limit]
 
 
+def fetch_detail(petition_id):
+    try:
+        payload = helper.get(DETAIL_URL.format(id=petition_id)).json()
+    except requests.HTTPError as error:
+        if error.response is not None and error.response.status_code in (404, 410):
+            return None
+        raise
+    return payload["data"]["attributes"]
+
+
 def fetch_all():
     listed, page_number = [], 1
     while True:
@@ -98,18 +110,10 @@ def fetch_all():
         page_number += 1
         time.sleep(THROTTLE_SECONDS)
 
-    details = []
-    for petition_id, count in listed:
-        if count < MIN_SIGNATURES:
-            continue
-        time.sleep(THROTTLE_SECONDS)
-        try:
-            payload = helper.get(DETAIL_URL.format(id=petition_id)).json()
-        except requests.HTTPError as error:
-            if error.response is not None and error.response.status_code in (404, 410):
-                continue
-            raise
-        details.append((petition_id, payload["data"]["attributes"]))
+    wanted = [petition_id for petition_id, count in listed if count >= MIN_SIGNATURES]
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        fetched = list(pool.map(fetch_detail, wanted))
+    details = [(petition_id, found) for petition_id, found in zip(wanted, fetched) if found is not None]
     return len(listed), details
 
 

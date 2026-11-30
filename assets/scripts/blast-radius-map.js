@@ -14,8 +14,21 @@
     var select = document.getElementById("blast-weapon");
     var note = document.getElementById("blast-weapon-note");
     var legend = document.getElementById("blast-legend");
-    var shades = ["#eff3ff", "#c6dbef", "#9ecae1", "#6baed6", "#3182bd", "#08519c"];
-    var ringShade = { heavy: 5, light: 3 };
+    var shades = [
+        "#eff3ff",
+        "#c6dbef",
+        "#9ecae1",
+        "#6baed6",
+        "#3182bd",
+        "#08519c",
+    ];
+    var dashes = { solid: null, dashed: "6 6", dotted: "2 6" };
+
+    function ringName(ring) {
+        return (
+            escapeHtml(ring.label) + (ring.psi ? ", " + ring.psi + " psi" : "")
+        );
+    }
 
     function escapeHtml(text) {
         var div = document.createElement("div");
@@ -50,13 +63,20 @@
                 CODMap.directions(centre[0], centre[1]),
         );
 
+    var view = data.map || {};
+    var fit = weaponById(view.fit_weapon);
     var largest = 0;
-    data.weapons.forEach(function (w) {
-        w.radii.forEach(function (r) {
-            if (r.radius_km_unrounded > largest) largest = r.radius_km_unrounded;
-        });
+    fit.radii.forEach(function (r) {
+        if (r.radius_km_unrounded > largest) largest = r.radius_km_unrounded;
     });
-    map.fitBounds(L.latLng(centre).toBounds(largest * 2000).pad(0.05));
+    map.setView(
+        centre,
+        map.getBoundsZoom(
+            L.latLng(centre)
+                .toBounds(largest * 2000)
+                .pad(0.05),
+        ) + (view.zoom_in || 0),
+    );
 
     var circles = L.featureGroup().addTo(map);
 
@@ -68,13 +88,12 @@
             if (!r) return;
             html +=
                 '<span><i class="tier-swatch shade-' +
-                ringShade[ring.id] +
+                ring.shade +
                 '"></i> ' +
-                escapeHtml(ring.label) +
-                ", " +
-                ring.psi +
-                " psi" +
-                (ring.id === "light" ? ", dashed line" : "") +
+                ringName(ring) +
+                (ring.line !== "solid"
+                    ? ", " + escapeHtml(ring.line) + " line"
+                    : "") +
                 ": " +
                 r.radius_km.toFixed(1) +
                 " km (" +
@@ -95,30 +114,32 @@
         var weapon = weaponById(select ? select.value : data.weapons[0].id);
         circles.clearLayers();
         data.rings
-            .slice()
+            .filter(function (ring) {
+                return radiusFor(weapon, ring.id);
+            })
             .sort(function (a, b) {
-                return a.psi - b.psi;
+                return (
+                    radiusFor(weapon, b.id).radius_km_unrounded -
+                    radiusFor(weapon, a.id).radius_km_unrounded
+                );
             })
             .forEach(function (ring) {
                 var r = radiusFor(weapon, ring.id);
-                if (!r) return;
-                var colour = shades[ringShade[ring.id]];
+                var colour = shades[ring.shade];
                 L.circle(centre, {
                     radius: r.radius_km_unrounded * 1000,
                     color: colour,
                     weight: 3,
-                    dashArray: ring.id === "light" ? "6 6" : null,
+                    dashArray: dashes[ring.line] || null,
                     fillColor: colour,
-                    fillOpacity: ring.id === "light" ? 0.15 : 0.3,
+                    fillOpacity: ring.line === "solid" ? 0.25 : 0.12,
                 })
                     .bindPopup(
                         "<strong>" +
                             escapeHtml(weapon.label) +
                             "</strong><br>" +
-                            escapeHtml(ring.label) +
-                            ", " +
-                            ring.psi +
-                            " psi, out to " +
+                            ringName(ring) +
+                            ", out to " +
                             r.radius_km.toFixed(1) +
                             " km (" +
                             r.radius_miles.toFixed(1) +
@@ -133,5 +154,13 @@
     }
 
     if (select) select.addEventListener("change", draw);
+    var links = document.querySelectorAll("a[data-choice]");
+    for (var i = 0; i < links.length; i++) {
+        links[i].addEventListener("click", function () {
+            if (!select) return;
+            select.value = this.getAttribute("data-choice");
+            draw();
+        });
+    }
     draw();
 })();

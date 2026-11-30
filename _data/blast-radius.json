@@ -1,15 +1,15 @@
 {
   "last_checked": "2026-11-30",
   "updated_iso": "2026-11-30",
-  "title": "Nuclear weapon blast effects around GCHQ, Cheltenham",
-  "source": "Glasstone and Dolan, The Effects of Nuclear Weapons (3rd edition, 1977), cross-checked against the US Office of Technology Assessment, The Effects of Nuclear War (1979)",
+  "title": "Nuclear weapon effects around GCHQ, Cheltenham",
+  "source": "Glasstone and Dolan, The Effects of Nuclear Weapons (3rd edition, 1977), cross-checked against the US Office of Technology Assessment, The Effects of Nuclear War (1979), and NUKEMAP by Alex Wellerstein",
   "source_url": "https://archive.org/details/the-effects-of-nuclear-weapons-by-samuel-glasstone-and-philip-dolan-3rd-ed.-1977",
   "licence": "Public Domain Mark 1.0 (Glasstone and Dolan, as marked by the Internet Archive); US government work in the public domain (OTA)",
   "units_note": "Reference distances are in feet for a 1 kiloton burst, as printed in Glasstone and Dolan. Radii on the page are in kilometres and miles, rounded to one decimal place. 1 foot is 0.3048 metres and 1 mile is 1.609344 kilometres. 1 psi is one pound per square inch of peak blast overpressure, about 6.9 kilopascals.",
   "method": {
-    "source": "The Effects of Nuclear Weapons by Glasstone and Dolan, published by the US government in 1977, checked against the US Office of Technology Assessment's 1979 report, The Effects of Nuclear War.",
-    "scaling": "A bigger weapon reaches further, but not in proportion: the distance grows with the cube root of the yield, so a weapon 1,000 times larger reaches 10 times as far. Air bursts are set at the height that carries each blast level furthest.",
-    "limits": "This page maps blast only. Heat from the fireball also burns people, and direct radiation injures them close in; neither is drawn here. Flat ground, a clear day and a standard atmosphere are assumed, and hills, buildings, weather and the actual height of burst change the real distances."
+    "source": "The Effects of Nuclear Weapons by Glasstone and Dolan, published by the US government in 1977, checked against the US Office of Technology Assessment's 1979 report, The Effects of Nuclear War, and Alex Wellerstein's NUKEMAP.",
+    "scaling": "A bigger weapon reaches further, but not in proportion: blast distances grow with the cube root of the yield, so a weapon 1,000 times larger reaches 10 times as far. Air bursts are set at the height that carries each blast level furthest. The fireball grows a little faster than the blast, and the burn distance is read from Glasstone and Dolan's charts.",
+    "limits": "Direct radiation, which injures people close in, is not drawn. Flat ground, a clear day with 12 miles (19 km) of visibility and a standard atmosphere are assumed, and hills, buildings, weather and the actual height of burst change the real distances. Burns are for bare skin in the open: clothing, shade, haze or cloud protect people."
   },
   "centre": {
     "name": "GCHQ, Cheltenham",
@@ -66,6 +66,63 @@
       "edition": "September 2024",
       "url": "https://www.glosprepared.co.uk/wp-content/uploads/2024/09/CRR-2024.pdf",
       "licence": "None stated"
+    },
+    {
+      "id": "nukemap",
+      "short": "NUKEMAP",
+      "title": "NUKEMAP",
+      "authors": "Alex Wellerstein",
+      "edition": "Effects code nukeeffects.js (updated 2015) and weapon presets, read 2026-11-30",
+      "url": "https://nuclearsecrecy.com/nukemap/",
+      "licence": "None stated"
+    },
+    {
+      "id": "nv209",
+      "short": "DOE/NV-209",
+      "title": "United States Nuclear Tests, July 1945 through September 1992",
+      "authors": "US Department of Energy, National Nuclear Security Administration Nevada Field Office",
+      "edition": "DOE/NV-209 Revision 16, September 2015",
+      "url": "https://www.osti.gov/biblio/1351809",
+      "licence": "US government work, public domain",
+      "official": true
+    },
+    {
+      "id": "physics-today",
+      "short": "Physics Today",
+      "title": "Tsar Bomba detonated",
+      "authors": "Physics Today, American Institute of Physics",
+      "edition": "30 October 2015",
+      "url": "https://physicstoday.aip.org/news/tsar-bomba-detonated",
+      "licence": "None stated"
+    },
+    {
+      "id": "mod-key-events",
+      "short": "Ministry of Defence",
+      "title": "Key events in the UK atmospheric nuclear test programme",
+      "authors": "Ministry of Defence",
+      "edition": "",
+      "url": "https://www.gov.uk/government/publications/key-events-in-the-uk-atmospheric-nuclear-test-programme",
+      "licence": "Open Government Licence v3.0",
+      "official": true
+    },
+    {
+      "id": "mod-ahb",
+      "short": "Ministry of Defence",
+      "title": "Army Historical Branch report on nuclear testing medical policy",
+      "authors": "Ministry of Defence, Army Historical Branch",
+      "edition": "Report HBA 25/8, in UK nuclear testing programme: blood and urine testing policy, published 15 July 2026",
+      "url": "https://www.gov.uk/government/publications/uk-nuclear-testing-programme-blood-and-urine-testing-policy",
+      "licence": "Open Government Licence v3.0",
+      "official": true
+    },
+    {
+      "id": "ahf",
+      "short": "Atomic Heritage Foundation",
+      "title": "Tsar Bomba",
+      "authors": "Atomic Heritage Foundation, Nuclear Museum",
+      "edition": "2022",
+      "url": "https://ahf.nuclearmuseum.org/ahf/history/tsar-bomba/",
+      "licence": "None stated"
     }
   ],
   "weapons": [
@@ -73,6 +130,7 @@
       "id": "kt1-ground",
       "label": "1 kiloton, ground burst",
       "short": "1 kt ground",
+      "size": "1 kiloton",
       "yield_kt": 1,
       "burst": "ground",
       "description": "A small nuclear weapon set off at ground level, the size the Office of Technology Assessment uses for its ground-level example.",
@@ -88,6 +146,18 @@
       ],
       "radii": [
         {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.088,
+          "radius_km": 0.1,
+          "radius_miles": 0.1
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 0.216,
+          "radius_km": 0.2,
+          "radius_miles": 0.1
+        },
+        {
           "ring": "heavy",
           "radius_km_unrounded": 0.457,
           "radius_km": 0.5,
@@ -102,16 +172,124 @@
       ],
       "cross_check": [
         {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.1,
+          "distance_miles": 0.1,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 0.2,
+          "distance_miles": 0.1,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
           "ring": "heavy",
           "distance_km": 0.4,
           "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level",
-          "distance_miles": 0.2
+          "distance_miles": 0.2,
+          "source": "ota"
         },
         {
           "ring": "light",
           "distance_km": 1.2,
           "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 1 kt",
-          "distance_miles": 0.7
+          "distance_miles": 0.7,
+          "source": "ota"
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "buffalo",
+      "label": "Buffalo, second shot (UK, 1956): 1.5 kilotons, ground burst",
+      "short": "Buffalo",
+      "size": "1.5 kilotons",
+      "yield_kt": 1.5,
+      "burst": "ground",
+      "description": "The second of four UK tests at Maralinga, Australia, in 1956, set off on the ground.",
+      "yield_sources": [
+        {
+          "source": "mod-key-events",
+          "locator": "UK nuclear tests, Australia: BUFFALO, 4 Oct 1956, 1.5 Kt; background events: four Buffalo shots on 27 Sept and 4, 11 and 21 October"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "mod-ahb",
+          "locator": "Page 29, Buffalo, Maralinga: 4 October 1956 bomb (with uranium core) on the ground"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.104,
+          "radius_km": 0.1,
+          "radius_miles": 0.1
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 0.248,
+          "radius_km": 0.2,
+          "radius_miles": 0.2
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 0.523,
+          "radius_km": 0.5,
+          "radius_miles": 0.3
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 1.326,
+          "radius_km": 1.3,
+          "radius_miles": 0.8
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.1,
+          "distance_miles": 0.1,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 0.2,
+          "distance_miles": 0.2,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 0.5,
+          "distance_miles": 0.3,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 1.5 kilotons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 1.4,
+          "distance_miles": 0.8,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 1.5 kilotons"
         }
       ],
       "extra_effects": [
@@ -132,12 +310,13 @@
     },
     {
       "id": "kt15-air",
-      "label": "15 kilotons, air burst (Hiroshima size)",
-      "short": "15 kt air",
+      "label": "Little Boy (US, 1945): 15 kilotons, air burst",
+      "short": "Little Boy",
+      "size": "15 kilotons",
       "yield_kt": 15,
       "burst": "air",
       "default": true,
-      "description": "About the yield of the bomb dropped on Hiroshima in 1945, shown for scale.",
+      "description": "About the yield of Little Boy, the bomb dropped on Hiroshima in 1945, which went off in the air above the city.",
       "yield_sources": [
         {
           "source": "doe",
@@ -148,12 +327,43 @@
           "locator": "Section 2.24: Hiroshima, height of burst 1,670 feet, yield about 12.5 kilotons in the 1977 edition"
         }
       ],
+      "burst_sources": [
+        {
+          "source": "gd",
+          "locator": "Section 2.24: Hiroshima, height of burst 1,670 feet"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset \"Little Boy\" - Hiroshima bomb: airburst 1, height of burst 1,968 ft"
+        }
+      ],
       "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.198,
+          "radius_km": 0.2,
+          "radius_miles": 0.1
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 0.692,
+          "radius_km": 0.7,
+          "radius_miles": 0.4
+        },
         {
           "ring": "heavy",
           "radius_km_unrounded": 1.729,
           "radius_km": 1.7,
           "radius_miles": 1.1
+        },
+        {
+          "ring": "burns",
+          "radius_km_unrounded": 2.072,
+          "radius_km": 2.1,
+          "radius_miles": 1.3,
+          "slant_km": 2.08,
+          "burst_height_km": 0.18,
+          "radiant_exposure_cal_cm2": 8.7
         },
         {
           "ring": "light",
@@ -164,16 +374,39 @@
       ],
       "cross_check": [
         {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.2,
+          "distance_miles": 0.1,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 0.7,
+          "distance_miles": 0.4,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
           "ring": "heavy",
           "distance_km": 1.7,
           "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 15 kt",
-          "distance_miles": 1.1
+          "distance_miles": 1.1,
+          "source": "ota"
+        },
+        {
+          "ring": "burns",
+          "source": "nukemap",
+          "distance_km": 2.0,
+          "distance_miles": 1.2,
+          "locator": "NUKEMAP nukeeffects.js thermal_distance for _3rd-100 at 15 kt air burst: 8.7 cal/cm2, slant range 2.0 km, taken to the ground at the same burst height"
         },
         {
           "ring": "light",
           "distance_km": 4.6,
           "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 15 kt",
-          "distance_miles": 2.9
+          "distance_miles": 2.9,
+          "source": "ota"
         }
       ],
       "extra_effects": []
@@ -182,9 +415,10 @@
       "id": "kt15-ground",
       "label": "15 kilotons, ground burst",
       "short": "15 kt ground",
+      "size": "15 kilotons",
       "yield_kt": 15,
       "burst": "ground",
-      "description": "The same weapon set off on the ground. The blast reaches less far than an air burst, but it digs a crater and leaves heavy fallout.",
+      "description": "A weapon the size of Little Boy set off on the ground. The blast reaches less far than an air burst, but it digs a crater and leaves heavy fallout.",
       "yield_sources": [
         {
           "source": "doe",
@@ -196,6 +430,18 @@
         }
       ],
       "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.261,
+          "radius_km": 0.3,
+          "radius_miles": 0.2
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 0.534,
+          "radius_km": 0.5,
+          "radius_miles": 0.3
+        },
         {
           "ring": "heavy",
           "radius_km_unrounded": 1.128,
@@ -211,16 +457,32 @@
       ],
       "cross_check": [
         {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.3,
+          "distance_miles": 0.2,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 0.5,
+          "distance_miles": 0.3,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
           "ring": "heavy",
           "distance_km": 1.1,
           "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 15 kt",
-          "distance_miles": 0.7
+          "distance_miles": 0.7,
+          "source": "ota"
         },
         {
           "ring": "light",
           "distance_km": 2.9,
           "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 15 kt",
-          "distance_miles": 1.8
+          "distance_miles": 1.8,
+          "source": "ota"
         }
       ],
       "extra_effects": [
@@ -240,9 +502,180 @@
       ]
     },
     {
+      "id": "hurricane",
+      "label": "Hurricane (UK, 1952): 25 kilotons, ground burst",
+      "short": "Hurricane",
+      "size": "25 kilotons",
+      "yield_kt": 25,
+      "burst": "ground",
+      "description": "The UK's first nuclear test, in 1952, set off in a ship, HMS Plym, at the Monte Bello Islands off Australia.",
+      "yield_sources": [
+        {
+          "source": "mod-key-events",
+          "locator": "UK nuclear tests, Australia: HURRICANE, 3 Oct 1952, 25 kilotons; First UK Test on 3 October, code named Hurricane"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "mod-ahb",
+          "locator": "Page 17, paragraph 28: all the tests were on the surface or airbursts; Hurricane, Monte Bello Islands: 3 October 1952 detonation of atomic bomb placed in HMS Plym"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.32,
+          "radius_km": 0.3,
+          "radius_miles": 0.2
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 0.633,
+          "radius_km": 0.6,
+          "radius_miles": 0.4
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 1.337,
+          "radius_km": 1.3,
+          "radius_miles": 0.8
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 3.387,
+          "radius_km": 3.4,
+          "radius_miles": 2.1
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.3,
+          "distance_miles": 0.2,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 0.6,
+          "distance_miles": 0.4,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 1.3,
+          "distance_miles": 0.8,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 25 kilotons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 3.5,
+          "distance_miles": 2.2,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 25 kilotons"
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grapple",
+      "label": "Grapple, first shot (UK, 1957): 300 kilotons, air burst",
+      "short": "Grapple",
+      "size": "300 kilotons",
+      "yield_kt": 300,
+      "burst": "air",
+      "description": "The first of the UK's Grapple tests, in 1957, dropped from the air over Malden Island in the Pacific.",
+      "yield_sources": [
+        {
+          "source": "mod-key-events",
+          "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE, 15 May 1957, 0.3 Megatons"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "mod-ahb",
+          "locator": "Page 36, Grapple: 15 May 1957 air dropped over Malden Island"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 0.657,
+          "radius_km": 0.7,
+          "radius_miles": 0.4
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 1.877,
+          "radius_km": 1.9,
+          "radius_miles": 1.2
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 4.693,
+          "radius_km": 4.7,
+          "radius_miles": 2.9
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 14.283,
+          "radius_km": 14.3,
+          "radius_miles": 8.9
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 0.7,
+          "distance_miles": 0.4,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 1.9,
+          "distance_miles": 1.2,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 4.7,
+          "distance_miles": 2.9,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 300 kilotons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 12.5,
+          "distance_miles": 7.8,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 300 kilotons"
+        }
+      ],
+      "extra_effects": []
+    },
+    {
       "id": "mt1-air",
       "label": "1 megaton, air burst",
       "short": "1 Mt air",
+      "size": "1 megaton",
       "yield_kt": 1000,
       "burst": "air",
       "description": "The size the Office of Technology Assessment uses for its main worked example.",
@@ -258,6 +691,18 @@
       ],
       "radii": [
         {
+          "ring": "fireball",
+          "radius_km_unrounded": 1.063,
+          "radius_km": 1.1,
+          "radius_miles": 0.7
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 2.804,
+          "radius_km": 2.8,
+          "radius_miles": 1.7
+        },
+        {
           "ring": "heavy",
           "radius_km_unrounded": 7.01,
           "radius_km": 7.0,
@@ -272,16 +717,32 @@
       ],
       "cross_check": [
         {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 1.1,
+          "distance_miles": 0.7,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 2.8,
+          "distance_miles": 1.7,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
           "ring": "heavy",
           "distance_km": 7.0,
           "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet",
-          "distance_miles": 4.4
+          "distance_miles": 4.4,
+          "source": "ota"
         },
         {
           "ring": "light",
           "distance_km": 18.6,
           "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, below the height that reaches furthest for 1 psi",
-          "distance_miles": 11.6
+          "distance_miles": 11.6,
+          "source": "ota"
         }
       ],
       "extra_effects": []
@@ -290,6 +751,7 @@
       "id": "mt1-ground",
       "label": "1 megaton, ground burst",
       "short": "1 Mt ground",
+      "size": "1 megaton",
       "yield_kt": 1000,
       "burst": "ground",
       "description": "The same 1 megaton weapon set off on the ground, the Office of Technology Assessment's surface burst example. The blast reaches less far than an air burst, but it digs a crater and leaves heavy fallout.",
@@ -305,6 +767,18 @@
       ],
       "radii": [
         {
+          "ring": "fireball",
+          "radius_km_unrounded": 1.401,
+          "radius_km": 1.4,
+          "radius_miles": 0.9
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 2.164,
+          "radius_km": 2.2,
+          "radius_miles": 1.3
+        },
+        {
           "ring": "heavy",
           "radius_km_unrounded": 4.572,
           "radius_km": 4.6,
@@ -319,16 +793,32 @@
       ],
       "cross_check": [
         {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 1.4,
+          "distance_miles": 0.9,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 2.2,
+          "distance_miles": 1.4,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
           "ring": "heavy",
           "distance_km": 4.3,
           "locator": "OTA page 27: 5 psi at 2.7 miles for 1 Mt on the surface",
-          "distance_miles": 2.7
+          "distance_miles": 2.7,
+          "source": "ota"
         },
         {
           "ring": "light",
           "distance_km": 11.9,
           "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface",
-          "distance_miles": 7.4
+          "distance_miles": 7.4,
+          "source": "ota"
         }
       ],
       "extra_effects": [
@@ -346,9 +836,529 @@
           ]
         }
       ]
+    },
+    {
+      "id": "grapple-x",
+      "label": "Grapple X (UK, 1957): 1.8 megatons, air burst",
+      "short": "Grapple X",
+      "size": "1.8 megatons",
+      "yield_kt": 1800,
+      "burst": "air",
+      "description": "A UK test in November 1957, dropped from the air over Christmas Island in the Pacific.",
+      "yield_sources": [
+        {
+          "source": "mod-key-events",
+          "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE X, 8 Nov 1957, 1.8 Mt"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "mod-ahb",
+          "locator": "Page 36, Grapple X: 8 November 1957 air dropped Christmas Island"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 1.344,
+          "radius_km": 1.3,
+          "radius_miles": 0.8
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 3.411,
+          "radius_km": 3.4,
+          "radius_miles": 2.1
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 8.528,
+          "radius_km": 8.5,
+          "radius_miles": 5.3
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 25.954,
+          "radius_km": 26.0,
+          "radius_miles": 16.1
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 1.3,
+          "distance_miles": 0.8,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 3.4,
+          "distance_miles": 2.1,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 8.6,
+          "distance_miles": 5.4,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 1.8 megatons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 22.7,
+          "distance_miles": 14.1,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 1.8 megatons"
+        }
+      ],
+      "extra_effects": []
+    },
+    {
+      "id": "grapple-y",
+      "label": "Grapple Y (UK, 1958): 3 megatons, air burst",
+      "short": "Grapple Y",
+      "size": "3 megatons",
+      "yield_kt": 3000,
+      "burst": "air",
+      "description": "The UK's largest nuclear test, in April 1958, dropped from the air over Christmas Island in the Pacific.",
+      "yield_sources": [
+        {
+          "source": "mod-key-events",
+          "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE Y, 28 Apr 1958, 3 Mt, the largest yield in the table"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "mod-ahb",
+          "locator": "Page 37, Grapple Y: 28 April 1958 air dropped over Christmas Island"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 1.649,
+          "radius_km": 1.6,
+          "radius_miles": 1.0
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 4.044,
+          "radius_km": 4.0,
+          "radius_miles": 2.5
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 10.111,
+          "radius_km": 10.1,
+          "radius_miles": 6.3
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 30.772,
+          "radius_km": 30.8,
+          "radius_miles": 19.1
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 1.6,
+          "distance_miles": 1.0,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 4.1,
+          "distance_miles": 2.5,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 10.2,
+          "distance_miles": 6.3,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 3 megatons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 26.9,
+          "distance_miles": 16.7,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 3 megatons"
+        }
+      ],
+      "extra_effects": []
+    },
+    {
+      "id": "ivy-mike",
+      "label": "Ivy Mike (US, 1952): 10.4 megatons, ground burst",
+      "short": "Ivy Mike",
+      "size": "10.4 megatons",
+      "yield_kt": 10400,
+      "burst": "ground",
+      "description": "A US hydrogen bomb test, set off on the surface at Enewetak Atoll in 1952.",
+      "yield_sources": [
+        {
+          "source": "nv209",
+          "locator": "Test 31, Operation Ivy, Mike: experimental thermonuclear device, 10/31/1952 (GMT), Enewetak Atoll, 10.4 Mt"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset: \"Ivy Mike\" - first H-bomb (10.4 Mt)"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "nv209",
+          "locator": "Test 31, Operation Ivy, Mike: type Surface"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset \"Ivy Mike\": airburst 0 (surface burst)"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 3.575,
+          "radius_km": 3.6,
+          "radius_miles": 2.2
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 4.724,
+          "radius_km": 4.7,
+          "radius_miles": 2.9
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 9.98,
+          "radius_km": 10.0,
+          "radius_miles": 6.2
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 25.282,
+          "radius_km": 25.3,
+          "radius_miles": 15.7
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 3.6,
+          "distance_miles": 2.2,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 4.8,
+          "distance_miles": 3.0,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 9.6,
+          "distance_miles": 6.0,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 10.4 megatons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 26.0,
+          "distance_miles": 16.2,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 10.4 megatons"
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castle-bravo",
+      "label": "Castle Bravo (US, 1954): 15 megatons, ground burst",
+      "short": "Castle Bravo",
+      "size": "15 megatons",
+      "yield_kt": 15000,
+      "burst": "ground",
+      "description": "The largest US nuclear test, set off on the surface at Bikini Atoll in 1954.",
+      "yield_sources": [
+        {
+          "source": "nv209",
+          "locator": "Test 44, Operation Castle, Bravo: 02/28/1954 (GMT), Bikini Atoll, 15 Mt, highest-yield U.S. nuclear test"
+        },
+        {
+          "source": "gd",
+          "locator": "Sections 2.25 and 9.104: the 15 megaton BRAVO shot at Bikini Atoll on 1 March 1954"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "nv209",
+          "locator": "Test 44, Operation Castle, Bravo: type Surface"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset \"Castle Bravo\": airburst 0 (surface burst)"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 4.139,
+          "radius_km": 4.1,
+          "radius_miles": 2.6
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 5.337,
+          "radius_km": 5.3,
+          "radius_miles": 3.3
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 11.276,
+          "radius_km": 11.3,
+          "radius_miles": 7.0
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 28.565,
+          "radius_km": 28.6,
+          "radius_miles": 17.7
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 4.1,
+          "distance_miles": 2.6,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 145 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 5.4,
+          "distance_miles": 3.3,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: 714 ft at a height of burst of zero, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 10.9,
+          "distance_miles": 6.8,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 15 megatons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 29.4,
+          "distance_miles": 18.2,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 15 megatons"
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tsar-bomba",
+      "label": "Tsar Bomba (USSR, 1961): 50 megatons, air burst",
+      "short": "Tsar Bomba",
+      "size": "50 megatons",
+      "yield_kt": 50000,
+      "burst": "air",
+      "description": "A Soviet hydrogen bomb, set off in the air over Novaya Zemlya in 1961.",
+      "yield_sources": [
+        {
+          "source": "physics-today",
+          "locator": "Detonated its AN602 hydrogen bomb on the Arctic island of Novaya Zemlya on 30 October 1961; 50 megatons TNT equivalent"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset: \"Tsar Bomba\" - largest USSR bomb tested (50 Mt)"
+        }
+      ],
+      "burst_sources": [
+        {
+          "source": "ahf",
+          "locator": "Delivered by a Tu-95V bomber; set by barometric sensors to detonate at 13,000 feet"
+        },
+        {
+          "source": "nukemap",
+          "locator": "Preset \"Tsar Bomba\": airburst 1, height of burst 13,000 ft"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "fireball",
+          "radius_km_unrounded": 5.082,
+          "radius_km": 5.1,
+          "radius_miles": 3.2
+        },
+        {
+          "ring": "severe",
+          "radius_km_unrounded": 10.331,
+          "radius_km": 10.3,
+          "radius_miles": 6.4
+        },
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 25.827,
+          "radius_km": 25.8,
+          "radius_miles": 16.0
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 78.602,
+          "radius_km": 78.6,
+          "radius_miles": 48.8
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "fireball",
+          "source": "nukemap",
+          "distance_km": 5.1,
+          "distance_miles": 3.2,
+          "locator": "NUKEMAP nukeeffects.js fireball_radius: 110 W^0.4 feet, doubled for the maximum size"
+        },
+        {
+          "ring": "severe",
+          "source": "nukemap",
+          "distance_km": 10.4,
+          "distance_miles": 6.4,
+          "locator": "NUKEMAP nukeeffects.js 20 psi curve for 1 kt: furthest range 922 ft, cube-root scaled"
+        },
+        {
+          "ring": "heavy",
+          "source": "ota",
+          "distance_km": 26.1,
+          "distance_miles": 16.2,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 50 megatons"
+        },
+        {
+          "ring": "light",
+          "source": "ota",
+          "distance_km": 68.8,
+          "distance_miles": 42.7,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 50 megatons"
+        }
+      ],
+      "extra_effects": []
     }
   ],
   "rings": [
+    {
+      "id": "fireball",
+      "label": "Fireball",
+      "psi": null,
+      "shade": 5,
+      "line": "solid",
+      "scaling": "fireball",
+      "reference_ft_1kt": {
+        "air": 220,
+        "ground": 290
+      },
+      "exponent": 0.4,
+      "reference_source": {
+        "air": "Glasstone and Dolan, section 2.127: radius at breakaway 110 W^0.4 feet for an air burst (equation 2.127.1), and the maximum radius about twice that",
+        "ground": "Glasstone and Dolan, section 2.127: radius at breakaway 145 W^0.4 feet for a contact surface burst (equation 2.127.2), and the maximum radius about twice that"
+      },
+      "summary": "The ball of fire at its largest.",
+      "effects": [
+        {
+          "text": "The fireball at its largest, about twice its size when the shock wave breaks away from it.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Section 2.127: the maximum radius may be taken to be about twice that at the time of breakaway"
+            },
+            {
+              "source": "nukemap",
+              "locator": "nukeeffects.js fireball_radius: 145 and 110 W^0.4 feet, doubled for the maximum size; caption: maximum size of the nuclear fireball"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "severe",
+      "label": "Severe blast",
+      "psi": 20,
+      "shade": 4,
+      "line": "solid",
+      "scaling": "cube_root",
+      "reference_ft_1kt": {
+        "air": 920,
+        "ground": 710
+      },
+      "reference_source": {
+        "air": "Glasstone and Dolan, Figure 3.73b (intermediate-pressure range): furthest point of the 20 psi curve, about 920 ft at a burst height of about 600 ft",
+        "ground": "Glasstone and Dolan, Figure 3.73b: the 20 psi curve at a height of burst of zero, about 710 ft"
+      },
+      "summary": "Concrete buildings flattened; almost everyone killed.",
+      "effects": [
+        {
+          "text": "Reinforced concrete buildings are destroyed.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Table 3, 20 psi row (page 18): reinforced concrete structures are leveled"
+            },
+            {
+              "source": "nukemap",
+              "locator": "20 psi caption: heavily built concrete buildings are severely damaged or demolished"
+            }
+          ]
+        },
+        {
+          "text": "Almost everyone inside the ring is killed.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Figure 1 (page 19): over 12 psi, 98 per cent killed"
+            },
+            {
+              "source": "nukemap",
+              "locator": "20 psi caption: fatalities approach 100%"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "heavy",
       "label": "Heavy blast",
@@ -386,6 +1396,49 @@
             {
               "source": "gd",
               "locator": "Section 12.21: in Hiroshima, fatalities in the open 0.3 to 0.75 mile from ground zero were about 90 to 100 per cent"
+            }
+          ]
+        }
+      ],
+      "shade": 3,
+      "line": "solid",
+      "scaling": "cube_root"
+    },
+    {
+      "id": "burns",
+      "label": "Third-degree burns",
+      "psi": null,
+      "shade": 2,
+      "line": "dotted",
+      "scaling": "chart",
+      "reference_source": {
+        "air": "Glasstone and Dolan, Figure 12.65: radiant exposure for 100 per cent third-degree burns by yield; Figure 7.42: slant range for that exposure at 12 miles visibility; ground distance at the Figure 7.42 burst height of 200 W^0.4 feet"
+      },
+      "summary": "Third-degree burns to bare skin in the open.",
+      "effects": [
+        {
+          "text": "Third-degree burns destroy the full thickness of the skin.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Section 12.55: third-degree burns"
+            },
+            {
+              "source": "ota",
+              "locator": "Chapter 2, Thermal Radiation (pages 21 and 22): third-degree burns, which destroy skin tissue"
+            }
+          ]
+        },
+        {
+          "text": "Everyone in the open with bare skin inside the ring would receive third-degree burns.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Figure 12.65: the 100 per cent third-degree line, for an average unshielded population taking no evasive action"
+            },
+            {
+              "source": "nukemap",
+              "locator": "Default thermal ring _3rd-100: 100% probability for 3rd degree burns, fitted to Glasstone and Dolan Figure 12.65"
             }
           ]
         }
@@ -431,7 +1484,10 @@
             }
           ]
         }
-      ]
+      ],
+      "shade": 3,
+      "line": "dashed",
+      "scaling": "cube_root"
     }
   ],
   "places": [
@@ -639,5 +1695,155 @@
         ]
       }
     ]
+  },
+  "warheads": {
+    "items": [
+      {
+        "name": "Buffalo, second shot, UK test",
+        "owner": "United Kingdom",
+        "year": 1956,
+        "yield_kt": 1.5,
+        "yield_display": "1.5 kt",
+        "choice": "buffalo",
+        "sources": [
+          {
+            "source": "mod-key-events",
+            "locator": "UK nuclear tests, Australia: BUFFALO, 4 Oct 1956, 1.5 Kt; background events: four Buffalo shots on 27 Sept and 4, 11 and 21 October"
+          }
+        ]
+      },
+      {
+        "name": "Little Boy, the Hiroshima bomb",
+        "owner": "United States",
+        "year": 1945,
+        "yield_kt": 15,
+        "yield_display": "15 kt",
+        "choice": "kt15-air",
+        "sources": [
+          {
+            "source": "doe",
+            "locator": "Dropped on Hiroshima on 6 August 1945; yield later estimated at 15 kilotons"
+          },
+          {
+            "source": "nukemap",
+            "locator": "Preset: \"Little Boy\" - Hiroshima bomb (15 kt); historical location: Hiroshima, Japan (1945)"
+          }
+        ]
+      },
+      {
+        "name": "Hurricane, the UK's first test",
+        "owner": "United Kingdom",
+        "year": 1952,
+        "yield_kt": 25,
+        "yield_display": "25 kt",
+        "choice": "hurricane",
+        "sources": [
+          {
+            "source": "mod-key-events",
+            "locator": "UK nuclear tests, Australia: HURRICANE, 3 Oct 1952, 25 kilotons"
+          }
+        ]
+      },
+      {
+        "name": "Grapple, first shot, UK test",
+        "owner": "United Kingdom",
+        "year": 1957,
+        "yield_kt": 300,
+        "yield_display": "300 kt",
+        "choice": "grapple",
+        "sources": [
+          {
+            "source": "mod-key-events",
+            "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE, 15 May 1957, 0.3 Megatons"
+          }
+        ]
+      },
+      {
+        "name": "Grapple X, UK test",
+        "owner": "United Kingdom",
+        "year": 1957,
+        "yield_kt": 1800,
+        "yield_display": "1.8 Mt",
+        "choice": "grapple-x",
+        "sources": [
+          {
+            "source": "mod-key-events",
+            "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE X, 8 Nov 1957, 1.8 Mt"
+          }
+        ]
+      },
+      {
+        "name": "Grapple Y, UK test",
+        "owner": "United Kingdom",
+        "year": 1958,
+        "yield_kt": 3000,
+        "yield_display": "3 Mt",
+        "choice": "grapple-y",
+        "sources": [
+          {
+            "source": "mod-key-events",
+            "locator": "UK nuclear tests, Pacific Ocean: GRAPPLE Y, 28 Apr 1958, 3 Mt"
+          }
+        ]
+      },
+      {
+        "name": "Ivy Mike, hydrogen bomb test",
+        "owner": "United States",
+        "year": 1952,
+        "yield_kt": 10400,
+        "yield_display": "10.4 Mt",
+        "choice": "ivy-mike",
+        "sources": [
+          {
+            "source": "nv209",
+            "locator": "Test 31, Operation Ivy, Mike: 10/31/1952 (GMT), Enewetak, surface, 10.4 Mt"
+          },
+          {
+            "source": "nukemap",
+            "locator": "Preset: \"Ivy Mike\" - first H-bomb (10.4 Mt), surface burst; historical location: Elugelab, Enewetak (1952)"
+          }
+        ]
+      },
+      {
+        "name": "Castle Bravo, hydrogen bomb test",
+        "owner": "United States",
+        "year": 1954,
+        "yield_kt": 15000,
+        "yield_display": "15 Mt",
+        "choice": "castle-bravo",
+        "sources": [
+          {
+            "source": "nv209",
+            "locator": "Test 44, Operation Castle, Bravo: 02/28/1954 (GMT), Bikini, surface, 15 Mt, highest-yield US nuclear test"
+          },
+          {
+            "source": "gd",
+            "locator": "Sections 2.25 and 9.104: the 15 megaton BRAVO shot at Bikini Atoll on 1 March 1954"
+          }
+        ]
+      },
+      {
+        "name": "Tsar Bomba",
+        "owner": "Soviet Union",
+        "year": 1961,
+        "yield_kt": 50000,
+        "yield_display": "50 Mt",
+        "choice": "tsar-bomba",
+        "sources": [
+          {
+            "source": "physics-today",
+            "locator": "Detonated over Novaya Zemlya on 30 October 1961; 50 megatons TNT equivalent"
+          },
+          {
+            "source": "nukemap",
+            "locator": "Preset: \"Tsar Bomba\" - largest USSR bomb tested (50 Mt), air burst; historical location: Tsar Bomba site, Novaya Zemlya (1961)"
+          }
+        ]
+      }
+    ]
+  },
+  "map": {
+    "fit_weapon": "mt1-air",
+    "zoom_in": 1
   }
 }

@@ -6,6 +6,12 @@
 {% assign gd = data.sources | where: "id", "gd" | first %}
 {% assign ota = data.sources | where: "id", "ota" | first %}
 {% assign doe = data.sources | where: "id", "doe" | first %}
+{% assign nukemap = data.sources | where: "id", "nukemap" | first %}
+{% assign nv209 = data.sources | where: "id", "nv209" | first %}
+{% assign physics_today = data.sources | where: "id", "physics-today" | first %}
+{% assign mod = data.sources | where: "id", "mod-key-events" | first %}
+{% assign ahb = data.sources | where: "id", "mod-ahb" | first %}
+{% assign ahf = data.sources | where: "id", "ahf" | first %}
 {% assign govuk = data.sources | where: "id", "govuk-radiation" | first %}
 {% assign crr_src = data.sources | where: "id", "crr" | first %}
 <div class="{{page.type}} herobar">
@@ -35,10 +41,10 @@
         </div>
         <p><small id="blast-weapon-note">{% for w in data.weapons %}{% if w.default %}{{ w.description }}{% endif %}{% endfor %}</small></p>
         <div class="map-legend" id="blast-legend">
-            {% for ring in data.rings %}<span><i class="tier-swatch shade-{% if ring.id == "heavy" %}5{% else %}3{% endif %}"></i> {{ ring.label }}, {{ ring.psi }} psi{% if ring.id == "light" %}, dashed line{% endif %}</span>
+            {% for ring in data.rings %}<span><i class="tier-swatch shade-{{ ring.shade }}"></i> {{ ring.label }}{% if ring.psi %}, {{ ring.psi }} psi{% endif %}{% if ring.line != "solid" %}, {{ ring.line }} line{% endif %}</span>
             {% endfor %}
         </div>
-        <div id="blast-map" class="map-canvas" aria-label="Map of Cheltenham with rings of blast damage centred on GCHQ for the chosen weapon"></div>
+        <div id="blast-map" class="map-canvas" aria-label="Map of Cheltenham with rings for the fireball, blast and burns centred on GCHQ for the chosen weapon"></div>
         <p><small>Select a ring to see how far it reaches and what to expect.</small></p>
 
         <h2 id="what-each-ring-means">What Each Ring Means</h2>
@@ -55,20 +61,20 @@
                     </tr>
                 </thead>
                 <tbody>
-                    {% for w in data.weapons %}{% for ring in data.rings %}{% assign r = w.radii | where: "ring", ring.id | first %}
+                    {% for w in data.weapons %}{% for ring in data.rings %}{% assign r = w.radii | where: "ring", ring.id | first %}{% if r %}
                     <tr data-weapon="{{ w.id }}">
                         <td>{{ w.label }}</td>
                         <td>{{ ring.label }}</td>
-                        <td class="number" data-val="{{ ring.psi }}">{{ ring.psi }}</td>
+                        <td class="number" data-val="{{ ring.psi | default: 0 }}">{% if ring.psi %}{{ ring.psi }}{% else %}—{% endif %}</td>
                         <td class="number" data-val="{{ r.radius_km_unrounded }}">{{ r.radius_km }}</td>
                         <td class="number" data-val="{{ r.radius_miles }}">{{ r.radius_miles }}</td>
                         <td>{{ ring.summary }}</td>
                     </tr>
-                    {% endfor %}{% endfor %}
+                    {% endif %}{% endfor %}{% endfor %}
                 </tbody>
             </table>
         </div>
-        {% include key.html text="**Psi** peak blast overpressure in pounds per square inch, **Distance** how far from GCHQ the ring reaches" %}
+        {% include key.html text="**Psi** peak blast overpressure in pounds per square inch, **Distance** how far from GCHQ the ring reaches, **—** not a blast ring" %}
 
         <h2 id="places-in-each-ring">Places in Each Ring</h2>
         <p>Distances are measured in a straight line from GCHQ to the middle of each place, so a large place can stretch across more than one ring, and a place right on a ring's edge can fall just outside it.</p>
@@ -84,25 +90,18 @@
                     </tr>
                 </thead>
                 <tbody>
-                    {% for w in data.weapons %}{% assign heavy = w.radii | where: "ring", "heavy" | first %}{% assign light = w.radii | where: "ring", "light" | first %}{% for p in data.places %}
+                    {% for w in data.weapons %}{% for p in data.places %}{% assign place_ring = "Outside all rings" %}{% assign found = false %}{% for ring in data.rings %}{% unless found %}{% assign r = w.radii | where: "ring", ring.id | first %}{% if r and p.distance_km <= r.radius_km_unrounded %}{% assign place_ring = ring.label %}{% assign found = true %}{% endif %}{% endunless %}{% endfor %}
                     <tr data-weapon="{{ w.id }}">
                         <td>{{ w.label }}</td>
                         <td>{{ p.name }}</td>
                         <td class="number" data-val="{{ p.distance_km }}">{{ p.distance_km_display }}</td>
                         <td class="number" data-val="{{ p.distance_km }}">{{ p.distance_miles_display }}</td>
-                        <td>{% if p.distance_km <= heavy.radius_km_unrounded %}Heavy blast{% elsif p.distance_km <= light.radius_km_unrounded %}Light blast{% else %}Outside both rings{% endif %}</td>
+                        <td>{{ place_ring }}</td>
                     </tr>
                     {% endfor %}{% endfor %}
                 </tbody>
             </table>
         </div>
-
-        <h2 id="how-we-calculate">How We Calculate the Rings</h2>
-        <ul>
-            <li><strong>Where the distances come from:</strong> {{ data.method.source }}</li>
-            <li><strong>How they scale:</strong> {{ data.method.scaling }}</li>
-            <li><strong>Limits:</strong> {{ data.method.limits }}</li>
-        </ul>
 
         <h2 id="after-the-blast">After the Blast: Fallout</h2>
         <p>The blast is over in seconds. What stays is radioactive fallout, and it behaves differently from the blast rings above.</p>
@@ -111,6 +110,32 @@
             {% endfor %}
         </ul>
         <p>Read the full advice from <a href="{{ crr_src.url }}">Gloucestershire Prepared</a> and <a href="{{ govuk.url }}">GOV.UK</a>. For other emergencies, see <a href="/cheltenham-at-risk">Cheltenham at Risk</a>.</p>
+
+        <h2 id="weapons-by-size">Nuclear Explosions by Size</h2>
+        <p>This table lists nuclear explosions by the United States, the Soviet Union and the United Kingdom between 1945 and 1961, smallest first. Each one is a choice on the map above: select its name to see its rings. Only Little Boy, dropped on Hiroshima, was used in war; the others were tests.</p>
+        <div class="table-scroll">
+            <table class="data-table" id="blast-warheads-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Explosion</th>
+                        <th scope="col">Owner</th>
+                        <th scope="col" class="number">Year</th>
+                        <th scope="col" class="number">Yield</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in data.warheads.items %}
+                    <tr>
+                        <td><a href="#blast-map-section" data-choice="{{ item.choice }}">{{ item.name }}</a></td>
+                        <td>{{ item.owner }}</td>
+                        <td class="number" data-val="{{ item.year }}">{{ item.year }}</td>
+                        <td class="number" data-val="{{ item.yield_kt }}">{{ item.yield_display }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**Yield** explosive energy in kilotons (kt) or megatons (Mt) of TNT" %}
 
         <h2>Frequently Asked Questions</h2>
 
@@ -145,7 +170,7 @@
 
         <h3>What Is a Psi?</h3>
         <ul>
-            <li>It is one pound per square inch of blast overpressure. At 5 psi most houses are destroyed, and at 1 psi windows break.</li>
+            <li>It is one pound per square inch of blast overpressure. At 20 psi concrete buildings are flattened, at 5 psi most houses are destroyed, and at 1 psi windows break.</li>
         </ul>
 
         <h3>What Should I Do in a Radiation Emergency?</h3>
@@ -155,7 +180,8 @@
 
         <h2 id="about-this-data">About This Data</h2>
         <p class="attribution"><small>
-            Distances from <a href="{{ gd.url }}">{{ gd.title }}</a> by {{ gd.authors }} ({{ gd.licence }}), cross-checked against <a href="{{ ota.url }}">{{ ota.title }}</a> by the {{ ota.authors }} ({{ ota.licence }}). Hiroshima yield from the <a href="{{ doe.url }}">US Department of Energy</a>. Shelter advice from the <a href="{{ crr_src.url }}">{{ crr_src.title }}</a> by the {{ crr_src.authors }}, and from <a href="{{ govuk.url }}">GOV.UK</a>, published under the {{ govuk.licence }}. GCHQ and place positions from <a href="{{ data.centre.source_url }}">OpenStreetMap</a> contributors, published under the {{ data.centre.licence }}.
+            Distances from <a href="{{ gd.url }}">{{ gd.title }}</a> by {{ gd.authors }} ({{ gd.licence }}), cross-checked against <a href="{{ ota.url }}">{{ ota.title }}</a> by the {{ ota.authors }} ({{ ota.licence }}) and <a href="{{ nukemap.url }}">{{ nukemap.title }}</a> by {{ nukemap.authors }}. Hiroshima yield from the <a href="{{ doe.url }}">US Department of Energy</a>, US test yields and bursts from <a href="{{ nv209.url }}">{{ nv209.title }}</a> ({{ nv209.edition }}), the Tsar Bomba from <a href="{{ physics_today.url }}">{{ physics_today.short }}</a> and the <a href="{{ ahf.url }}">{{ ahf.short }}</a>, UK test yields from the <a href="{{ mod.url }}">{{ mod.authors }}</a> and how each UK test was fired from the <a href="{{ ahb.url }}">{{ ahb.authors }}</a> ({{ mod.licence }}). Shelter advice from the <a href="{{ crr_src.url }}">{{ crr_src.title }}</a> by the {{ crr_src.authors }}, and from <a href="{{ govuk.url }}">GOV.UK</a>, published under the {{ govuk.licence }}. GCHQ and place positions from <a href="{{ data.centre.source_url }}">OpenStreetMap</a> contributors, published under the {{ data.centre.licence }}.
+            {{ data.method.scaling }} {{ data.method.limits }}
             {% include freshness.html file="_data/blast-radius.json" %}
             This page is illustrative and is not a prediction.
         </small></p>
