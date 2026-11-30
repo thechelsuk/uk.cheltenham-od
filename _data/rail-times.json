@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:30:08+00:00",
+  "generated_at": "2026-11-30T08:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,21 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-11-30T08:29",
-      "expected": "2026-11-30T08:31",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-11-30T08:40",
       "expected": "2026-11-30T08:40",
@@ -47,7 +32,7 @@
     },
     {
       "scheduled": "2026-11-30T08:43",
-      "expected": "2026-11-30T08:50",
+      "expected": "2026-11-30T08:52",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -172,12 +157,29 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T09:15",
+      "expected": "2026-11-30T09:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-11-30T08:27",
-      "expected": "2026-11-30T08:39",
+      "expected": "2026-11-30T08:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -187,20 +189,9 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-11-30T08:27",
-      "expected": "2026-11-30T08:30",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-30T08:32",
-      "expected": "2026-11-30T08:32",
-      "status": "On time",
+      "expected": "2026-11-30T08:34",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -260,6 +251,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T09:14",
+      "expected": "2026-11-30T09:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
