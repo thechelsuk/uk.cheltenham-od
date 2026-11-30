@@ -55,6 +55,10 @@ St Matthew's and the Minster lists its other Christmas services and events on it
 
 For other shops and garden centres, check their own sites for times and booking.
 
+## Boxing Day Fun Run
+
+- **Saturday 26 December, 10:00 to 11:00:** the [Boxing Day Fun Run](https://bookings.sportily.org.uk/activity/6afd8ae05d30b2fca28533cf), a 5K run at Burrow's Field, Moorend Grove, hosted by Leckhampton Rovers Football Club and Sportily. It's free to enter, with optional donation tickets from £5 to £20, and there's a prize for the best costume. Anyone under 18 must run with an adult, and well-behaved dogs on short leads are welcome. Sign up on the booking page.
+
 ## Racing at Christmas and New Year
 
 Cheltenham Racecourse holds [The Christmas Meeting](https://www.thejockeyclub.co.uk/cheltenham/) on Friday 11 and Saturday 12 December, and New Year's Day racing on Friday 1 January 2027. On New Year's Day, Stagecoach runs a [Raceday Shuttle Bus](https://www.stagecoachbus.com/promos-and-offers/west/stagecoach-raceday-shuttle-bus) from Cheltenham Spa station car park and from stop 8 on Clarence Street, with tickets from £6.50 single or £10 return.
@@ -114,4 +118,4 @@ Before a cold snap, check our [10-day forecast](/cheltenham-10-day-weather-forec
 
 ### Where Does This Information Come From?
 
-- Each event and date links to its organiser or official source: The Cheltenham Trust, Cheltenham BID, Cambray Baptist Church, St Matthew's and the Minster, the Oriel Singers, the Gloucestershire Warwickshire Steam Railway, Webbs, Ellenborough Park, John Lewis, Broadway Museum, the Broadway Business Association, Visit Worcestershire, the Jockey Club, Stagecoach West and Gloucestershire County Council. We check these pages and update this guide as new details are announced.
+- Each event and date links to its organiser or official source: The Cheltenham Trust, Cheltenham BID, Cambray Baptist Church, St Matthew's and the Minster, the Oriel Singers, the Gloucestershire Warwickshire Steam Railway, Webbs, Ellenborough Park, John Lewis, Broadway Museum, Sportily, the Broadway Business Association, Visit Worcestershire, the Jockey Club, Stagecoach West and Gloucestershire County Council. We check these pages and update this guide as new details are announced.
