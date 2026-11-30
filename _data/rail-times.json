@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:35:08+00:00",
+  "generated_at": "2026-11-30T18:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,24 +11,8 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-11-30T18:19",
-      "expected": "2026-11-30T18:35",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-30T18:31",
-      "expected": "2026-11-30T18:39",
+      "expected": "2026-11-30T18:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -161,8 +145,8 @@
     },
     {
       "scheduled": "2026-11-30T19:12",
-      "expected": "2026-11-30T19:12",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -179,23 +163,26 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T19:15",
+      "expected": "2026-11-30T19:17",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-11-30T18:18",
-      "expected": "2026-11-30T18:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-30T18:29",
-      "expected": "2026-11-30T18:38",
+      "expected": "2026-11-30T18:39",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -206,7 +193,7 @@
     },
     {
       "scheduled": "2026-11-30T18:31",
-      "expected": "2026-11-30T18:37",
+      "expected": "2026-11-30T18:38",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -261,12 +248,23 @@
     },
     {
       "scheduled": "2026-11-30T19:10",
-      "expected": "2026-11-30T19:10",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T19:14",
+      "expected": "2026-11-30T19:16",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Gloucester",
       "reason": "",
       "mode": "train"
     }
