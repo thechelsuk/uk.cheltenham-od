@@ -1,0 +1,169 @@
+{% include header.html %}
+{% assign data = site.data["blast-radius"] %}
+{% assign crr = site.data["community-risk-register"] %}
+{% assign terror = crr.risks | where: "id", "terrorism" | first %}
+{% assign biggest = data.weapons | where: "id", "mt1-air" | first %}
+{% assign gd = data.sources | where: "id", "gd" | first %}
+{% assign ota = data.sources | where: "id", "ota" | first %}
+{% assign doe = data.sources | where: "id", "doe" | first %}
+{% assign govuk = data.sources | where: "id", "govuk-radiation" | first %}
+{% assign crr_src = data.sources | where: "id", "crr" | first %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ data.weapons.size }}</strong> weapons and bursts to compare</li>
+                {% for r in biggest.radii %}{% if r.ring == "heavy" %}<li><strong>{{ r.radius_km }} km</strong> heavy blast reach, {{ biggest.label }}</li>{% endif %}{% endfor %}
+            </ul>
+        </header>
+        {% include section-links.html %}
+
+        {% include sponsor.html %}
+
+        {{ content }}
+
+        <h2 id="blast-map-section">Blast Rings on the Map</h2>
+        <div class="filter-bar">
+            <label class="filter-label" for="blast-weapon">Show</label>
+            <select id="blast-weapon">
+                {% for w in data.weapons %}<option value="{{ w.id }}"{% if w.default %} selected{% endif %}>{{ w.label }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <p><small id="blast-weapon-note">{% for w in data.weapons %}{% if w.default %}{{ w.description }}{% endif %}{% endfor %}</small></p>
+        <div class="map-legend" id="blast-legend">
+            {% for ring in data.rings %}<span><i class="tier-swatch shade-{% if ring.id == "heavy" %}5{% else %}3{% endif %}"></i> {{ ring.label }}, {{ ring.psi }} psi{% if ring.id == "light" %}, dashed line{% endif %}</span>
+            {% endfor %}
+        </div>
+        <div id="blast-map" class="map-canvas" aria-label="Map of Cheltenham with rings of blast damage centred on GCHQ for the chosen weapon"></div>
+        <p><small>Select a ring to see how far it reaches and what to expect.</small></p>
+
+        <h2 id="what-each-ring-means">What Each Ring Means</h2>
+        <div class="table-scroll">
+            <table class="data-table" id="blast-rings-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Weapon</th>
+                        <th scope="col">Ring</th>
+                        <th scope="col" class="number">Psi</th>
+                        <th scope="col" class="number">Distance (km)</th>
+                        <th scope="col" class="number">Distance (miles)</th>
+                        <th scope="col">What to Expect</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for w in data.weapons %}{% for ring in data.rings %}{% assign r = w.radii | where: "ring", ring.id | first %}
+                    <tr data-weapon="{{ w.id }}">
+                        <td>{{ w.label }}</td>
+                        <td>{{ ring.label }}</td>
+                        <td class="number" data-val="{{ ring.psi }}">{{ ring.psi }}</td>
+                        <td class="number" data-val="{{ r.radius_km_unrounded }}">{{ r.radius_km }}</td>
+                        <td class="number" data-val="{{ r.radius_miles }}">{{ r.radius_miles }}</td>
+                        <td>{{ ring.summary }}</td>
+                    </tr>
+                    {% endfor %}{% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**Psi** peak blast overpressure in pounds per square inch, **Distance** how far from GCHQ the ring reaches" %}
+
+        <h2 id="places-in-each-ring">Places in Each Ring</h2>
+        <p>Distances are measured in a straight line from GCHQ to the middle of each place, so a large place can stretch across more than one ring, and a place right on a ring's edge can fall just outside it.</p>
+        <div class="table-scroll">
+            <table class="data-table" id="blast-places-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col">Weapon</th>
+                        <th scope="col">Place</th>
+                        <th scope="col" class="number">Distance (km)</th>
+                        <th scope="col" class="number">Distance (miles)</th>
+                        <th scope="col">Ring</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for w in data.weapons %}{% assign heavy = w.radii | where: "ring", "heavy" | first %}{% assign light = w.radii | where: "ring", "light" | first %}{% for p in data.places %}
+                    <tr data-weapon="{{ w.id }}">
+                        <td>{{ w.label }}</td>
+                        <td>{{ p.name }}</td>
+                        <td class="number" data-val="{{ p.distance_km }}">{{ p.distance_km_display }}</td>
+                        <td class="number" data-val="{{ p.distance_km }}">{{ p.distance_miles_display }}</td>
+                        <td>{% if p.distance_km <= heavy.radius_km_unrounded %}Heavy blast{% elsif p.distance_km <= light.radius_km_unrounded %}Light blast{% else %}Outside both rings{% endif %}</td>
+                    </tr>
+                    {% endfor %}{% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <h2 id="how-we-calculate">How We Calculate the Rings</h2>
+        <ul>
+            <li><strong>Where the distances come from:</strong> {{ data.method.source }}</li>
+            <li><strong>How they scale:</strong> {{ data.method.scaling }}</li>
+            <li><strong>Limits:</strong> {{ data.method.limits }}</li>
+        </ul>
+
+        <h2 id="after-the-blast">After the Blast: Fallout</h2>
+        <p>The blast is over in seconds. What stays is radioactive fallout, and it behaves differently from the blast rings above.</p>
+        <ul>
+            {% for point in data.fallout.points %}<li>{{ point.text }}</li>
+            {% endfor %}
+        </ul>
+        <p>Read the full advice from <a href="{{ crr_src.url }}">Gloucestershire Prepared</a> and <a href="{{ govuk.url }}">GOV.UK</a>. For other emergencies, see <a href="/cheltenham-at-risk">Cheltenham at Risk</a>.</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How Likely Is an Attack Like This?</h3>
+        <ul>
+            <li>Gloucestershire's <a href="/cheltenham-at-risk#terrorism">Community Risk Register</a> covers terrorism in general, not nuclear weapons in particular. It scores terrorism {{ terror.likelihood }} for likelihood and {{ terror.impact }} for impact, out of {{ crr.scale_max }}.</li>
+            <li>The current UK threat level is on our <a href="/cheltenham-security-alerts">security alerts</a> page.</li>
+        </ul>
+
+        <h3>Where Are the Rings Centred?</h3>
+        <ul>
+            <li>On GCHQ's site at Benhall, on the west side of Cheltenham.</li>
+        </ul>
+
+        <h3>How Far Would a Nuclear Blast Reach in Cheltenham?</h3>
+        <ul>
+            {% for w in data.weapons %}{% assign heavy = w.radii | where: "ring", "heavy" | first %}{% assign light = w.radii | where: "ring", "light" | first %}<li>{{ w.label }}: heavy blast out to {{ heavy.radius_km }} km ({{ heavy.radius_miles }} miles), light blast out to {{ light.radius_km }} km ({{ light.radius_miles }} miles).</li>
+            {% endfor %}
+        </ul>
+
+        <h3>What Is the Difference Between an Air Burst and a Ground Burst?</h3>
+        <ul>
+            <li>An air burst goes off high enough that the fireball does not touch the ground. Its blast spreads furthest, and it leaves little early fallout.</li>
+            <li>A ground burst goes off on or near the surface. Its blast reaches less far, but it digs a crater and draws soil into the fireball, which falls back as heavy fallout downwind.</li>
+        </ul>
+
+        <h3>Is the Air Outside Safe to Breathe After a Nuclear Explosion?</h3>
+        <ul>
+            <li>The danger outside is radiation from fallout particles settling from the sky, not the air itself. Fallout is heavy after a ground burst and lighter after an air burst.</li>
+            <li>Staying inside, in the middle of the building, cuts exposure most in the first day or two, while the radiation falls away fastest.</li>
+        </ul>
+
+        <h3>What Is a Psi?</h3>
+        <ul>
+            <li>It is one pound per square inch of blast overpressure. At 5 psi most houses are destroyed, and at 1 psi windows break.</li>
+        </ul>
+
+        <h3>What Should I Do in a Radiation Emergency?</h3>
+        <ul>
+            <li>Go in, stay in, tune in. Go inside a safe building, stay in the middle of it, stay inside until you are told otherwise, and follow local radio, TV and trusted social media for updates.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            Distances from <a href="{{ gd.url }}">{{ gd.title }}</a> by {{ gd.authors }} ({{ gd.licence }}), cross-checked against <a href="{{ ota.url }}">{{ ota.title }}</a> by the {{ ota.authors }} ({{ ota.licence }}). Hiroshima yield from the <a href="{{ doe.url }}">US Department of Energy</a>. Shelter advice from the <a href="{{ crr_src.url }}">{{ crr_src.title }}</a> by the {{ crr_src.authors }}, and from <a href="{{ govuk.url }}">GOV.UK</a>, published under the {{ govuk.licence }}. GCHQ and place positions from <a href="{{ data.centre.source_url }}">OpenStreetMap</a> contributors, published under the {{ data.centre.licence }}.
+            {% include freshness.html file="_data/blast-radius.json" %}
+            This page is illustrative and is not a prediction.
+        </small></p>
+
+    </div>
+</div>
+
+{% include leaflet.html %}
+<script id="blast-data" type="application/json">{{ data | jsonify }}</script>
+<script src="/assets/scripts/blast-radius-map.js"></script>
+{% include footer.html %}

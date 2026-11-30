@@ -1,0 +1,643 @@
+{
+  "last_checked": "2026-11-30",
+  "updated_iso": "2026-11-30",
+  "title": "Nuclear weapon blast effects around GCHQ, Cheltenham",
+  "source": "Glasstone and Dolan, The Effects of Nuclear Weapons (3rd edition, 1977), cross-checked against the US Office of Technology Assessment, The Effects of Nuclear War (1979)",
+  "source_url": "https://archive.org/details/the-effects-of-nuclear-weapons-by-samuel-glasstone-and-philip-dolan-3rd-ed.-1977",
+  "licence": "Public Domain Mark 1.0 (Glasstone and Dolan, as marked by the Internet Archive); US government work in the public domain (OTA)",
+  "units_note": "Reference distances are in feet for a 1 kiloton burst, as printed in Glasstone and Dolan. Radii on the page are in kilometres and miles, rounded to one decimal place. 1 foot is 0.3048 metres and 1 mile is 1.609344 kilometres. 1 psi is one pound per square inch of peak blast overpressure, about 6.9 kilopascals.",
+  "method": {
+    "source": "The Effects of Nuclear Weapons by Glasstone and Dolan, published by the US government in 1977, checked against the US Office of Technology Assessment's 1979 report, The Effects of Nuclear War.",
+    "scaling": "A bigger weapon reaches further, but not in proportion: the distance grows with the cube root of the yield, so a weapon 1,000 times larger reaches 10 times as far. Air bursts are set at the height that carries each blast level furthest.",
+    "limits": "This page maps blast only. Heat from the fireball also burns people, and direct radiation injures them close in; neither is drawn here. Flat ground, a clear day and a standard atmosphere are assumed, and hills, buildings, weather and the actual height of burst change the real distances."
+  },
+  "centre": {
+    "name": "GCHQ, Cheltenham",
+    "lat": 51.8991,
+    "lon": -2.124,
+    "osm": "relation 21382211",
+    "source": "OpenStreetMap contributors",
+    "source_url": "https://www.openstreetmap.org/relation/21382211",
+    "licence": "Open Database Licence (ODbL) 1.0",
+    "note": "The rings start from the centre of GCHQ's site in Benhall, as mapped by OpenStreetMap."
+  },
+  "sources": [
+    {
+      "id": "gd",
+      "short": "Glasstone and Dolan 1977",
+      "title": "The Effects of Nuclear Weapons",
+      "authors": "Samuel Glasstone and Philip J. Dolan",
+      "edition": "3rd edition, US Department of Defense and Energy Research and Development Administration, 1977",
+      "url": "https://archive.org/details/the-effects-of-nuclear-weapons-by-samuel-glasstone-and-philip-dolan-3rd-ed.-1977",
+      "licence": "Public Domain Mark 1.0"
+    },
+    {
+      "id": "ota",
+      "short": "OTA 1979",
+      "title": "The Effects of Nuclear War",
+      "authors": "US Congress, Office of Technology Assessment",
+      "edition": "1979",
+      "url": "https://archive.org/details/effectsofnuclear00unit",
+      "licence": "US government work, public domain"
+    },
+    {
+      "id": "doe",
+      "short": "US Department of Energy",
+      "title": "Manhattan Project: The Atomic Bombing of Hiroshima, August 6, 1945",
+      "authors": "US Department of Energy, History Program",
+      "edition": "",
+      "url": "https://www.osti.gov/opennet/manhattan-project-history/Events/1945/hiroshima.htm",
+      "licence": "US government work, public domain"
+    },
+    {
+      "id": "govuk-radiation",
+      "short": "GOV.UK",
+      "title": "What to do in a radiation emergency",
+      "authors": "GOV.UK, UK Health Security Agency",
+      "edition": "Updated 10 September 2024",
+      "url": "https://www.gov.uk/government/publications/radiation-emergencies-information-for-the-public/what-to-do-in-a-radiation-emergency",
+      "licence": "Open Government Licence v3.0"
+    },
+    {
+      "id": "crr",
+      "short": "Gloucestershire Community Risk Register 2024",
+      "title": "Gloucestershire Community Risk Register 2024",
+      "authors": "Gloucestershire Local Resilience Forum",
+      "edition": "September 2024",
+      "url": "https://www.glosprepared.co.uk/wp-content/uploads/2024/09/CRR-2024.pdf",
+      "licence": "None stated"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "kt1-ground",
+      "label": "1 kiloton, ground burst",
+      "short": "1 kt ground",
+      "yield_kt": 1,
+      "burst": "ground",
+      "description": "A small nuclear weapon set off at ground level, the size the Office of Technology Assessment uses for its ground-level example.",
+      "yield_sources": [
+        {
+          "source": "ota",
+          "locator": "Chapter 2, 1 kt weapon at ground level (pages 44 and 45)"
+        },
+        {
+          "source": "gd",
+          "locator": "Section 3.73: 1 kiloton is the reference yield for the blast curves"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 0.457,
+          "radius_km": 0.5,
+          "radius_miles": 0.3
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 1.158,
+          "radius_km": 1.2,
+          "radius_miles": 0.7
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "heavy",
+          "distance_km": 0.4,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level",
+          "distance_miles": 0.2
+        },
+        {
+          "ring": "light",
+          "distance_km": 1.2,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 1 kt",
+          "distance_miles": 0.7
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kt15-air",
+      "label": "15 kilotons, air burst (Hiroshima size)",
+      "short": "15 kt air",
+      "yield_kt": 15,
+      "burst": "air",
+      "default": true,
+      "description": "About the yield of the bomb dropped on Hiroshima in 1945, shown for scale.",
+      "yield_sources": [
+        {
+          "source": "doe",
+          "locator": "The yield of the explosion was later estimated at 15 kilotons"
+        },
+        {
+          "source": "gd",
+          "locator": "Section 2.24: Hiroshima, height of burst 1,670 feet, yield about 12.5 kilotons in the 1977 edition"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 1.729,
+          "radius_km": 1.7,
+          "radius_miles": 1.1
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 5.262,
+          "radius_km": 5.3,
+          "radius_miles": 3.3
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "heavy",
+          "distance_km": 1.7,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet, cube-root scaled to 15 kt",
+          "distance_miles": 1.1
+        },
+        {
+          "ring": "light",
+          "distance_km": 4.6,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, cube-root scaled to 15 kt",
+          "distance_miles": 2.9
+        }
+      ],
+      "extra_effects": []
+    },
+    {
+      "id": "kt15-ground",
+      "label": "15 kilotons, ground burst",
+      "short": "15 kt ground",
+      "yield_kt": 15,
+      "burst": "ground",
+      "description": "The same weapon set off on the ground. The blast reaches less far than an air burst, but it digs a crater and leaves heavy fallout.",
+      "yield_sources": [
+        {
+          "source": "doe",
+          "locator": "The yield of the explosion was later estimated at 15 kilotons"
+        },
+        {
+          "source": "gd",
+          "locator": "Section 2.24: Hiroshima, height of burst 1,670 feet, yield about 12.5 kilotons in the 1977 edition"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 1.128,
+          "radius_km": 1.1,
+          "radius_miles": 0.7
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 2.856,
+          "radius_km": 2.9,
+          "radius_miles": 1.8
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "heavy",
+          "distance_km": 1.1,
+          "locator": "OTA page 45: 5 psi at 1,450 feet for 1 kt at ground level, cube-root scaled to 15 kt",
+          "distance_miles": 0.7
+        },
+        {
+          "ring": "light",
+          "distance_km": 2.9,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface, cube-root scaled to 15 kt",
+          "distance_miles": 1.8
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt1-air",
+      "label": "1 megaton, air burst",
+      "short": "1 Mt air",
+      "yield_kt": 1000,
+      "burst": "air",
+      "description": "The size the Office of Technology Assessment uses for its main worked example.",
+      "yield_sources": [
+        {
+          "source": "ota",
+          "locator": "Chapter 2, Table 3 and the 1 Mt examples"
+        },
+        {
+          "source": "gd",
+          "locator": "1 megaton is the yield used in many of its worked examples"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 7.01,
+          "radius_km": 7.0,
+          "radius_miles": 4.4
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 21.336,
+          "radius_km": 21.3,
+          "radius_miles": 13.3
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "heavy",
+          "distance_km": 7.0,
+          "locator": "OTA Table 3 (page 18): 5 psi at 4.4 miles for 1 Mt at 8,000 feet",
+          "distance_miles": 4.4
+        },
+        {
+          "ring": "light",
+          "distance_km": 18.6,
+          "locator": "OTA Table 3 (page 18): 1 psi at 11.6 miles for 1 Mt at 8,000 feet, below the height that reaches furthest for 1 psi",
+          "distance_miles": 11.6
+        }
+      ],
+      "extra_effects": []
+    },
+    {
+      "id": "mt1-ground",
+      "label": "1 megaton, ground burst",
+      "short": "1 Mt ground",
+      "yield_kt": 1000,
+      "burst": "ground",
+      "description": "The same 1 megaton weapon set off on the ground, the Office of Technology Assessment's surface burst example. The blast reaches less far than an air burst, but it digs a crater and leaves heavy fallout.",
+      "yield_sources": [
+        {
+          "source": "ota",
+          "locator": "Chapter 2, 1 Mt on the surface (pages 27 to 32)"
+        },
+        {
+          "source": "gd",
+          "locator": "Section 6.02: blast from a contact surface burst, cube-root scaled from 1 kiloton"
+        }
+      ],
+      "radii": [
+        {
+          "ring": "heavy",
+          "radius_km_unrounded": 4.572,
+          "radius_km": 4.6,
+          "radius_miles": 2.8
+        },
+        {
+          "ring": "light",
+          "radius_km_unrounded": 11.582,
+          "radius_km": 11.6,
+          "radius_miles": 7.2
+        }
+      ],
+      "cross_check": [
+        {
+          "ring": "heavy",
+          "distance_km": 4.3,
+          "locator": "OTA page 27: 5 psi at 2.7 miles for 1 Mt on the surface",
+          "distance_miles": 2.7
+        },
+        {
+          "ring": "light",
+          "distance_km": 11.9,
+          "locator": "OTA page 32: 1 psi at 7.4 miles for 1 Mt on the surface",
+          "distance_miles": 7.4
+        }
+      ],
+      "extra_effects": [
+        {
+          "text": "Because the fireball touches the ground, the burst digs a crater and throws radioactive soil into the air, which falls back as heavy fallout downwind.",
+          "sources": [
+            {
+              "source": "gd",
+              "locator": "Sections 2.23 and 6.01 to 6.03"
+            },
+            {
+              "source": "ota",
+              "locator": "Page 18: a burst that does not touch the ground digs no crater and produces negligible immediate fallout; page 27: the crater and radioactive rim of a 1 Mt surface burst"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "rings": [
+    {
+      "id": "heavy",
+      "label": "Heavy blast",
+      "psi": 5,
+      "reference_ft_1kt": {
+        "air": 2300,
+        "ground": 1500
+      },
+      "reference_source": {
+        "air": "Glasstone and Dolan, Figure 3.73c: highest point of the curve, interpolated between the 4 psi curve (2,600 ft, as the text states) and the 6 psi curve (about 2,000 ft)",
+        "ground": "Glasstone and Dolan, Figure 3.73c at a height of burst of zero (section 3.74), interpolated between the 4 psi curve (about 1,650 ft) and the 6 psi curve (about 1,350 ft)"
+      },
+      "summary": "Most houses destroyed, and most people killed or injured.",
+      "effects": [
+        {
+          "text": "Typical houses are destroyed, and heavier buildings are severely damaged.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Table 3, 5 psi row (page 18)"
+            },
+            {
+              "source": "gd",
+              "locator": "Sections 5.56, 5.57 and 5.67: houses at 5 psi in the Nevada tests ruined beyond repair"
+            }
+          ]
+        },
+        {
+          "text": "Most people inside the ring would be killed or injured. The closer to the centre, the fewer survive.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Figure 1 (page 19): in the 5 to 12 psi band half are assumed killed and 40 per cent injured; over 12 psi, 98 per cent killed"
+            },
+            {
+              "source": "gd",
+              "locator": "Section 12.21: in Hiroshima, fatalities in the open 0.3 to 0.75 mile from ground zero were about 90 to 100 per cent"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "label": "Light blast",
+      "psi": 1,
+      "reference_ft_1kt": {
+        "air": 7000,
+        "ground": 3800
+      },
+      "reference_source": {
+        "air": "Glasstone and Dolan, Figure 3.73c: highest point of the 1 psi curve",
+        "ground": "Glasstone and Dolan, Figure 3.73c: the 1 psi curve at a height of burst of zero (section 3.74)"
+      },
+      "summary": "Windows break, and flying glass and debris injure people.",
+      "effects": [
+        {
+          "text": "Windows shatter, and buildings suffer some damage.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Table 3, 1 psi row (page 18)"
+            },
+            {
+              "source": "gd",
+              "locator": "Table 5.145: window glass shatters at about 0.5 to 1.0 psi"
+            }
+          ]
+        },
+        {
+          "text": "People are hurt by flying glass and debris, even far from the centre.",
+          "sources": [
+            {
+              "source": "ota",
+              "locator": "Table 3, 1 psi row (page 18)"
+            },
+            {
+              "source": "gd",
+              "locator": "Sections 5.59 and 12.19: cuts from glass fragments in houses at about 1.7 psi; lacerations treated out to about 2 miles at Hiroshima"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Benhall",
+      "lat": 51.8958,
+      "lon": -2.1216,
+      "osm": "node 1650949331",
+      "distance_km": 0.402,
+      "distance_km_display": "0.4",
+      "distance_miles_display": "0.2"
+    },
+    {
+      "name": "Hatherley",
+      "lat": 51.8873,
+      "lon": -2.1168,
+      "osm": "node 5823870679",
+      "distance_km": 1.402,
+      "distance_km_display": "1.4",
+      "distance_miles_display": "0.9"
+    },
+    {
+      "name": "Up Hatherley",
+      "lat": 51.883,
+      "lon": -2.1207,
+      "osm": "relation 318475",
+      "distance_km": 1.805,
+      "distance_km_display": "1.8",
+      "distance_miles_display": "1.1"
+    },
+    {
+      "name": "Warden Hill",
+      "lat": 51.8843,
+      "lon": -2.106,
+      "osm": "node 1650654019",
+      "distance_km": 2.058,
+      "distance_km_display": "2.1",
+      "distance_miles_display": "1.3"
+    },
+    {
+      "name": "Cheltenham town centre (Town Hall)",
+      "lat": 51.8971,
+      "lon": -2.0778,
+      "osm": "way 156265213",
+      "distance_km": 3.178,
+      "distance_km_display": "3.2",
+      "distance_miles_display": "2.0"
+    },
+    {
+      "name": "Leckhampton",
+      "lat": 51.8755,
+      "lon": -2.0812,
+      "osm": "node 6164077660",
+      "distance_km": 3.939,
+      "distance_km_display": "3.9",
+      "distance_miles_display": "2.4"
+    },
+    {
+      "name": "Churchdown",
+      "lat": 51.8803,
+      "lon": -2.175,
+      "osm": "relation 207831",
+      "distance_km": 4.077,
+      "distance_km_display": "4.1",
+      "distance_miles_display": "2.5"
+    },
+    {
+      "name": "Charlton Kings",
+      "lat": 51.884,
+      "lon": -2.0503,
+      "osm": "relation 5426906",
+      "distance_km": 5.329,
+      "distance_km_display": "5.3",
+      "distance_miles_display": "3.3"
+    },
+    {
+      "name": "Prestbury",
+      "lat": 51.9142,
+      "lon": -2.0477,
+      "osm": "relation 5427441",
+      "distance_km": 5.497,
+      "distance_km_display": "5.5",
+      "distance_miles_display": "3.4"
+    },
+    {
+      "name": "Bishop's Cleeve",
+      "lat": 51.9468,
+      "lon": -2.0565,
+      "osm": "relation 6016669",
+      "distance_km": 7.04,
+      "distance_km_display": "7.0",
+      "distance_miles_display": "4.4"
+    },
+    {
+      "name": "Gloucester",
+      "lat": 51.8654,
+      "lon": -2.2458,
+      "osm": "node 17857512",
+      "distance_km": 9.162,
+      "distance_km_display": "9.2",
+      "distance_miles_display": "5.7"
+    },
+    {
+      "name": "Tewkesbury",
+      "lat": 51.9938,
+      "lon": -2.155,
+      "osm": "relation 6001469",
+      "distance_km": 10.742,
+      "distance_km_display": "10.7",
+      "distance_miles_display": "6.7"
+    },
+    {
+      "name": "Winchcombe",
+      "lat": 51.9528,
+      "lon": -1.9675,
+      "osm": "relation 6020363",
+      "distance_km": 12.281,
+      "distance_km_display": "12.3",
+      "distance_miles_display": "7.6"
+    },
+    {
+      "name": "Stroud",
+      "lat": 51.7455,
+      "lon": -2.2181,
+      "osm": "node 21369320",
+      "distance_km": 18.263,
+      "distance_km_display": "18.3",
+      "distance_miles_display": "11.3"
+    },
+    {
+      "name": "Cirencester",
+      "lat": 51.7171,
+      "lon": -1.9662,
+      "osm": "relation 6078184",
+      "distance_km": 22.962,
+      "distance_km_display": "23.0",
+      "distance_miles_display": "14.3"
+    }
+  ],
+  "fallout": {
+    "points": [
+      {
+        "text": "Fallout is made of radioactive particles that settle from the sky after a burst that draws soil and debris into the fireball. The danger outside is the radiation those particles give off, not the air itself.",
+        "sources": [
+          {
+            "source": "gd",
+            "locator": "Sections 9.10 and 9.15 (early fallout from surface bursts)"
+          },
+          {
+            "source": "ota",
+            "locator": "Chapter 2, Fallout (pages 22 and 23): the significant hazards come from particles scooped up from the ground"
+          }
+        ]
+      },
+      {
+        "text": "A burst high enough that the fireball does not reach the ground produces little early fallout. A burst on or near the ground produces a lot, falling mainly downwind.",
+        "sources": [
+          {
+            "source": "gd",
+            "locator": "Sections 2.23, 2.128 and 9.48"
+          },
+          {
+            "source": "ota",
+            "locator": "Page 18: an explosion farther above the surface than the fireball radius produces negligible immediate fallout"
+          }
+        ]
+      },
+      {
+        "text": "Radiation from fallout falls away quickly: for every sevenfold increase in time after the explosion, the dose rate falls by a factor of ten.",
+        "sources": [
+          {
+            "source": "gd",
+            "locator": "Section 9.15"
+          },
+          {
+            "source": "ota",
+            "locator": "Chapter 2, Fallout (page 23): intensity falls by a factor of 10 after 7 hours and 100 after 49 hours"
+          }
+        ]
+      },
+      {
+        "text": "Shelter matters most in the first day or two, while the radiation falls away fastest. Any material between you and the fallout cuts the dose, and more material gives more protection.",
+        "sources": [
+          {
+            "source": "ota",
+            "locator": "Chapter 2, Fallout (page 23), and Chapter 3, Civil Defense: more shielding material gives more protection"
+          },
+          {
+            "source": "govuk-radiation",
+            "locator": "Stay inside for one to two days"
+          }
+        ]
+      },
+      {
+        "text": "If you are not in danger but may be affected, the advice is go in, stay in, tune in: go inside a safe building, stay in the middle of it, stay inside until you are told otherwise, and follow local radio, TV and trusted social media for updates.",
+        "sources": [
+          {
+            "source": "crr",
+            "locator": "Page 3, Go in, stay in, tune in"
+          },
+          {
+            "source": "govuk-radiation",
+            "locator": "Go in, stay in, tune in: stay in the middle of the building and stay inside for one to two days"
+          }
+        ]
+      }
+    ]
+  }
+}
