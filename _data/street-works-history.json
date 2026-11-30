@@ -5,8 +5,8 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1320,
-    "unplanned": 275,
+    "count": 1326,
+    "unplanned": 278,
     "road_closures": 178,
     "by_street": [
       {
@@ -63,15 +63,15 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 579
+        "works": 583
+      },
+      {
+        "name": "BT",
+        "works": 211
       },
       {
         "name": "Gloucestershire County Council",
         "works": 210
-      },
-      {
-        "name": "BT",
-        "works": 209
       },
       {
         "name": "National Grid Electricity Distribution (West Midlands)",
@@ -165,11 +165,25 @@
       },
       {
         "month": "2026-11",
-        "works": 646
+        "works": 652
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:LB9060000-0000801837230",
+      "first_seen": "2026-11-30",
+      "street": "Arle Gardens",
+      "ward_slug": "st-peters",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "last_seen": "2026-11-30"
+    },
     {
       "id": "PERMIT:LB9011303-000060796538",
       "first_seen": "2026-11-30",
@@ -199,6 +213,20 @@
       "last_seen": "2026-11-30"
     },
     {
+      "id": "PERMIT:LB9011303-000060795334",
+      "first_seen": "2026-11-30",
+      "street": "Glynbridge Gardens",
+      "ward_slug": "springbank",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-11-30T11:24",
+      "end": "2026-12-02",
+      "last_seen": "2026-11-30"
+    },
+    {
       "id": "PERMIT:LB9011303-000060782817C",
       "first_seen": "2026-11-30",
       "street": "London Road",
@@ -210,6 +238,34 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-09",
       "end": "2026-12-12",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014466515",
+      "first_seen": "2026-11-30",
+      "street": "Barkers Leys",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-11-30T11:38",
+      "end": "2026-12-02",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014466315",
+      "first_seen": "2026-11-30",
+      "street": "Pittville Circus Road",
+      "ward_slug": "all-saints",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-11-30T12:31",
+      "end": "2026-12-02",
       "last_seen": "2026-11-30"
     },
     {
@@ -238,6 +294,34 @@
       "promoter": "National Grid Electricity Distribution (West Midlands)",
       "start": "2026-11-27",
       "end": "2026-12-18",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "PERMIT:BC518MACBWWH9T374G",
+      "first_seen": "2026-11-30",
+      "street": "Swindon Road",
+      "ward_slug": "swindon-village",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Two-way signals",
+      "road_closure": false,
+      "promoter": "BT",
+      "start": "2026-12-03",
+      "end": "2026-12-03",
+      "last_seen": "2026-11-30"
+    },
+    {
+      "id": "PERMIT:BC518MACBWFBR70434",
+      "first_seen": "2026-11-30",
+      "street": "Telstar Way",
+      "ward_slug": "benhall-the-reddings-fiddlers-green",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "No carriageway incursion",
+      "road_closure": false,
+      "promoter": "BT",
+      "start": "2026-12-04",
+      "end": "2026-12-08",
       "last_seen": "2026-11-30"
     },
     {
@@ -1818,8 +1902,8 @@
       "traffic_management": "Lane closure",
       "road_closure": false,
       "promoter": "National Highways",
-      "start": "2026-11-28",
-      "end": "2026-12-01",
+      "start": "2026-12-04",
+      "end": "2026-12-07",
       "last_seen": "2026-11-30"
     },
     {
@@ -2406,7 +2490,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-11-27",
+      "start": "2026-11-30T11:51",
       "end": "2026-12-01",
       "last_seen": "2026-11-30"
     },
@@ -2420,7 +2504,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-11-30",
+      "start": "2026-11-30T12:11",
       "end": "2026-12-02",
       "last_seen": "2026-11-30"
     },
@@ -2602,7 +2686,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-30",
+      "start": "2026-11-30T10:57",
       "end": "2026-12-02",
       "last_seen": "2026-11-30"
     },
@@ -3554,9 +3638,9 @@
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-27",
-      "end": "2026-11-27",
-      "last_seen": "2026-11-27"
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "last_seen": "2026-11-30"
     },
     {
       "id": "PERMIT:LB9060000-000042281808A",
@@ -3862,7 +3946,7 @@
       "traffic_management": "Multi-way signals",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-30",
+      "start": "2026-11-30T11:10",
       "end": "2026-11-30",
       "last_seen": "2026-11-30"
     },
@@ -4282,7 +4366,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-30",
+      "start": "2026-11-30T12:00",
       "end": "2027-11-30",
       "last_seen": "2026-11-30"
     },
@@ -4380,7 +4464,7 @@
       "traffic_management": "Two-way signals",
       "road_closure": false,
       "promoter": "Gloucestershire County Council",
-      "start": "2026-11-30",
+      "start": "2026-11-30T09:30",
       "end": "2026-12-11",
       "last_seen": "2026-11-30"
     },
@@ -7628,9 +7712,9 @@
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-11-16",
-      "end": "2026-11-16",
-      "last_seen": "2026-11-16"
+      "start": "2026-12-07",
+      "end": "2026-12-07",
+      "last_seen": "2026-11-30"
     },
     {
       "id": "PERMIT:BC004WH8WR81C",
@@ -11702,7 +11786,7 @@
       "traffic_management": "Multi-way signals",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-30",
+      "start": "2026-11-30T11:00",
       "end": "2026-12-01",
       "last_seen": "2026-11-30"
     },
@@ -15272,7 +15356,7 @@
       "traffic_management": "Road closure",
       "road_closure": true,
       "promoter": "Severn Trent Water",
-      "start": "2026-11-30",
+      "start": "2026-11-30T11:00",
       "end": "2026-12-01",
       "last_seen": "2026-11-30"
     },
