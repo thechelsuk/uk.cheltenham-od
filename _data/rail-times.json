@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:10:08+00:00",
+  "generated_at": "2026-11-30T20:15:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,29 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-11-30T20:12",
-      "expected": "2026-11-30T20:12",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Derby",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Doncaster",
-        "Wakefield Westgate",
-        "Leeds"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-11-30T20:15",
       "expected": "2026-11-30T20:15",
@@ -132,8 +109,8 @@
     },
     {
       "scheduled": "2026-11-30T21:07",
-      "expected": "2026-11-30T21:07",
-      "status": "On time",
+      "expected": "2026-11-30T21:11",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -168,24 +145,33 @@
         "Birmingham New Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T21:15",
+      "expected": "2026-11-30T21:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-11-30T20:10",
-      "expected": "2026-11-30T20:10",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Derby",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-11-30T20:14",
-      "expected": "2026-11-30T20:14",
-      "status": "On time",
+      "expected": "2026-11-30T20:11",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -217,7 +203,7 @@
     },
     {
       "scheduled": "2026-11-30T20:33",
-      "expected": "2026-11-30T20:43",
+      "expected": "2026-11-30T20:42",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -239,8 +225,8 @@
     },
     {
       "scheduled": "2026-11-30T21:05",
-      "expected": "2026-11-30T21:05",
-      "status": "On time",
+      "expected": "2026-11-30T21:10",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -256,6 +242,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-11-30T21:14",
+      "expected": "2026-11-30T21:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
