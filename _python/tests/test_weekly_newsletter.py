@@ -153,3 +153,127 @@ def test_prune_candidate_events_leaves_the_file_alone_when_nothing_has_passed(tm
 
 def test_prune_candidate_events_without_a_file(tmp_path):
     assert newsletter.prune_candidate_events(newsletter.date(2026, 11, 16), tmp_path / "missing.json") == 0
+
+
+APPS = {"apps": [
+    {"name": "Opiuml", "line": "A podcast player.", "url": "https://apps.apple.com/gb/app/a/id1"},
+    {"name": "Unsettled", "line": "A spy puzzle game.", "url": "https://apps.apple.com/gb/app/b/id2"},
+    {"name": "ShortKeys", "line": "A text expansion keyboard.", "url": "https://apps.apple.com/gb/app/c/id3"},
+]}
+PAID = {"name": "Acme Bakery", "line": "Fresh bread daily.", "url": "https://acme.example/", "issue_date": "2026-12-07"}
+ISSUE = newsletter.date(2026, 12, 7)
+
+
+class FixedRng:
+    def __init__(self, index):
+        self.index = index
+
+    def choice(self, items):
+        return items[self.index]
+
+
+def fake_data(monkeypatch, apps=APPS, sponsor=None):
+    files = {"newsletter-apps.json": apps, "newsletter-sponsor.json": sponsor}
+    monkeypatch.setattr(newsletter, "load", lambda name: files.get(name))
+    monkeypatch.setattr(newsletter, "SITE_URL", "https://example.org")
+
+
+def test_sponsor_defaults_to_an_app_advert_picked_by_the_rng(monkeypatch):
+    fake_data(monkeypatch)
+    heading, block = newsletter.sponsor_block(ISSUE, FixedRng(1))
+    assert block.splitlines()[0] == "> **[Unsettled](https://apps.apple.com/gb/app/b/id2)** — A spy puzzle game."
+    assert "Opiuml" not in block and "ShortKeys" not in block
+
+
+def test_app_advert_sits_under_from_the_editor(monkeypatch):
+    fake_data(monkeypatch)
+    assert newsletter.sponsor_block(ISSUE, FixedRng(0))[0] == "From the Editor"
+
+
+def test_paid_sponsor_sits_under_sponsor(monkeypatch):
+    fake_data(monkeypatch, sponsor=PAID)
+    assert newsletter.sponsor_block(ISSUE, FixedRng(0))[0] == "Sponsor"
+
+
+def test_every_app_can_be_picked(monkeypatch):
+    fake_data(monkeypatch)
+    names = {newsletter.sponsor_block(ISSUE, FixedRng(i))[1].split("[")[1].split("]")[0] for i in range(3)}
+    assert names == {"Opiuml", "Unsettled", "ShortKeys"}
+
+
+def test_sponsor_block_is_one_quote_with_a_sponsor_invitation(monkeypatch):
+    fake_data(monkeypatch)
+    lines = newsletter.sponsor_block(ISSUE, FixedRng(0))[1].splitlines()
+    assert all(line.startswith(">") for line in lines)
+    assert lines[-1] == "> Want your name here? [Sponsor this newsletter](https://example.org/sponsor)."
+
+
+def test_paid_sponsor_for_the_issue_replaces_the_app_advert(monkeypatch):
+    fake_data(monkeypatch, sponsor=PAID)
+    heading, block = newsletter.sponsor_block(ISSUE, FixedRng(0))
+    assert "Sponsored by **[Acme Bakery](https://acme.example/)** — Fresh bread daily." in block
+    assert "Opiuml" not in block
+    assert block.count("Sponsor this newsletter") == 1
+
+
+def test_paid_sponsor_for_another_issue_is_ignored(monkeypatch):
+    fake_data(monkeypatch, sponsor=dict(PAID, issue_date="2026-11-30"))
+    heading, block = newsletter.sponsor_block(ISSUE, FixedRng(0))
+    assert "Acme Bakery" not in block and "Opiuml" in block
+
+
+def test_sponsor_text_is_escaped(monkeypatch):
+    fake_data(monkeypatch, sponsor=dict(PAID, name="A_B [Ltd]"))
+    assert "[A\\_B \\[Ltd\\]](https://acme.example/)" in newsletter.sponsor_block(ISSUE, FixedRng(0))[1]
+
+
+def test_no_sponsor_data_means_no_block(monkeypatch):
+    fake_data(monkeypatch, apps=None)
+    assert newsletter.sponsor_block(ISSUE, FixedRng(0)) == (None, None)
+    fake_data(monkeypatch, apps={"apps": []})
+    assert newsletter.sponsor_block(ISSUE, FixedRng(0)) == (None, None)
+
+
+def test_committed_data_files_are_valid():
+    apps = newsletter.json.loads((newsletter.DATA / "newsletter-apps.json").read_text(encoding="utf-8"))["apps"]
+    assert {a["name"] for a in apps} == {"Opiuml", "Unsettled", "ShortKeys"}
+    assert all(a["url"].startswith("https://apps.apple.com/") and a["line"] for a in apps)
+    sponsor = newsletter.json.loads((newsletter.DATA / "newsletter-sponsor.json").read_text(encoding="utf-8"))
+    assert set(sponsor) == {"name", "line", "url", "issue_date"}
+
+
+def test_paid_issue_is_headed_sponsor(tmp_path, monkeypatch):
+    fake_data(monkeypatch, sponsor=PAID)
+    monkeypatch.setattr(newsletter, "OUT_DIR", tmp_path)
+    monkeypatch.setattr(newsletter, "DRAFT_PATH", tmp_path / "draft.json")
+    monkeypatch.setattr(newsletter, "DATA", tmp_path)
+    monkeypatch.setattr(newsletter, "ROOT", tmp_path)
+    monkeypatch.setattr(newsletter, "prune_candidate_events", lambda today: 0)
+    monkeypatch.setattr(newsletter, "pick_events", lambda days: None)
+    for name in ("weather_section", "top_stories_section"):
+        monkeypatch.setattr(newsletter, name, lambda *a: None)
+    monkeypatch.setattr(newsletter, "roadworks_section", lambda a, b: None)
+    monkeypatch.setattr(newsletter, "new_on_site_section", lambda a, b: None)
+    monkeypatch.setattr(newsletter, "venue_section", lambda recent: (None, None))
+    newsletter.build(ISSUE, newsletter.date(2026, 11, 30), 28)
+    text = (tmp_path / "2026-12-07.md").read_text(encoding="utf-8")
+    assert "## Sponsor\n\n> Sponsored by" in text and "From the Editor" not in text
+
+
+def test_sponsor_block_comes_before_the_news_sections(tmp_path, monkeypatch):
+    fake_data(monkeypatch)
+    monkeypatch.setattr(newsletter, "OUT_DIR", tmp_path)
+    monkeypatch.setattr(newsletter, "DRAFT_PATH", tmp_path / "draft.json")
+    monkeypatch.setattr(newsletter, "DATA", tmp_path)
+    monkeypatch.setattr(newsletter, "ROOT", tmp_path)
+    monkeypatch.setattr(newsletter, "prune_candidate_events", lambda today: 0)
+    monkeypatch.setattr(newsletter, "pick_events", lambda days: "- an event")
+    monkeypatch.setattr(newsletter, "weather_section", lambda today: "- sunny")
+    monkeypatch.setattr(newsletter, "roadworks_section", lambda a, b: "- none")
+    monkeypatch.setattr(newsletter, "new_on_site_section", lambda a, b: "- a post")
+    monkeypatch.setattr(newsletter, "top_stories_section", lambda: "### story")
+    monkeypatch.setattr(newsletter, "venue_section", lambda recent: ("eat here", "Venue"))
+    newsletter.build(ISSUE, newsletter.date(2026, 11, 30), 28)
+    text = (tmp_path / "2026-12-07.md").read_text(encoding="utf-8")
+    assert text.index("## What's On") < text.index("## From the Editor") < text.index("## New on Cheltenham Open Data")
+    assert "## Sponsor" not in text and text.count("## From the Editor") == 1

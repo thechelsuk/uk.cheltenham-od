@@ -400,6 +400,27 @@ def top_stories_section():
     return "\n\n".join(blocks)
 
 
+def paid_sponsor(issue_date):
+    sponsor = load("newsletter-sponsor.json") or {}
+    if sponsor.get("name") and sponsor.get("url") and sponsor.get("issue_date") == issue_date.isoformat():
+        return sponsor
+    return None
+
+
+def sponsor_block(issue_date, rng=random):
+    sponsor = paid_sponsor(issue_date)
+    heading, lead = "Sponsor", "Sponsored by "
+    if not sponsor:
+        apps = (load("newsletter-apps.json") or {}).get("apps") or []
+        if not apps:
+            return None, None
+        sponsor = rng.choice(apps)
+        heading, lead = "From the Editor", ""
+    advert = f"> {lead}**[{md_escape(sponsor['name'])}]({sponsor['url']})** — {clean_prose(sponsor['line'])}"
+    invite = f"> Want your name here? [Sponsor this newsletter]({SITE_URL}/sponsor)."
+    return heading, f"{advert}\n>\n{invite}"
+
+
 def venue_section(recent_venues):
     data = load("newsletter-venues.json")
     if not data:
@@ -451,6 +472,7 @@ def build(today, since_date, event_days_ahead):
         section("Weather for the Next 7 Days", weather_section(today)),
         section("Roadworks", roadworks_section(today, week_end)),
         section("What's On", whats_on),
+        section(*sponsor_block(today)),
         section("New on Cheltenham Open Data", new_on_site_section(datetime.combine(since_date, PUBLISH_TIME), publish_at)),
         section("This Week's Top Stories", top_stories_section()),
         section("Somewhere to Eat", venue_body),

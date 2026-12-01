@@ -10,9 +10,15 @@
 {% if sponsor_category == nil and item.link == page.url %}
 {% assign sponsor_category = item.group %}
 {% endif %}
+{% if sponsor_category == nil and page.parent and item.link == page.parent %}
+{% assign sponsor_category = item.group %}
+{% endif %}
 {% if sponsor_category == nil and item.children %}
 {% for child in item.children %}
 {% if sponsor_category == nil and child.link == page.url %}
+{% assign sponsor_category = item.group %}
+{% endif %}
+{% if sponsor_category == nil and page.parent and child.link == page.parent %}
 {% assign sponsor_category = item.group %}
 {% endif %}
 {% endfor %}
@@ -39,7 +45,7 @@
         Page supported by
         {% endif %}
     </span>
-    <a href="{{ sponsor.url }}" rel="sponsored noopener">
+    <a href="{{ sponsor.url }}"{% if sponsor.url contains "://" %} rel="sponsored noopener"{% endif %}>
         <img class="sponsor-card__logo" src="{{ sponsor.logo }}" alt="{{ sponsor.name }}">
         <span class="sponsor-card__text">
             <strong>{{ sponsor.name }}</strong>
