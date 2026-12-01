@@ -68,3 +68,62 @@ def test_fixtures_files_still_read_as_before(tmp_path, monkeypatch):
     [ev] = roundup.fetch_json_events("Sport", url, START, HORIZON)
     assert ev.title == "Cheltenham Town vs Exeter City"
     assert ev.description == "League Two — kick-off 15:00"
+
+
+# --------------------------------------------------------------------------
+# iCal (.ics) sources, e.g. The Events Calendar's "?ical=1" export
+# --------------------------------------------------------------------------
+
+ICS = (
+    "BEGIN:VCALENDAR\r\nVERSION:2.0\r\n"
+    "BEGIN:VEVENT\r\n"
+    "DTSTART;TZID=Europe/London:20261207T190000\r\n"
+    "DTEND;TZID=Europe/London:20261207T210000\r\n"
+    "SUMMARY:Crane spotting in Sweden\\, by Ashley Grove\r\n"
+    "DESCRIPTION:A talk about cranes.\\nDoors open 6:45pm. This line is folded\r\n"
+    "  across two lines.\r\n"
+    "LOCATION:Bournside School\\, Cheltenham\r\n"
+    "URL:https://cheltenhambirdclub.org.uk/event/crane-spotting/\r\n"
+    "END:VEVENT\r\n"
+    "BEGIN:VEVENT\r\n"
+    "DTSTART;VALUE=DATE:20261212\r\n"
+    "DTEND;VALUE=DATE:20261214\r\n"
+    "SUMMARY:Weekend trip\r\n"
+    "END:VEVENT\r\n"
+    "BEGIN:VEVENT\r\n"
+    "DTSTART;TZID=Europe/London:20270111T190000\r\n"
+    "SUMMARY:Too far ahead\r\n"
+    "END:VEVENT\r\n"
+    "BEGIN:VEVENT\r\n"
+    "DTSTART;TZID=Europe/London:20261116T190000\r\n"
+    "SUMMARY:Already happened\r\n"
+    "END:VEVENT\r\n"
+    "END:VCALENDAR\r\n"
+)
+ICS_URL = "https://cheltenhambirdclub.org.uk/events/?ical=1"
+
+
+def test_ical_urls_are_recognised():
+    assert roundup.is_ical_url(ICS_URL)
+    assert roundup.is_ical_url("https://example.org/calendar.ics")
+    assert not roundup.is_ical_url("https://example.org/feed/")
+    assert not roundup.is_ical_url("/_data/candidate-events.json")
+
+
+def test_ical_events_in_the_window_are_read_with_their_details():
+    events = roundup.parse_ical_events("Bird Club", ICS_URL, ICS, START, HORIZON)
+    assert [ev.title for ev in events] == ["Crane spotting in Sweden, by Ashley Grove", "Weekend trip"]
+    talk, trip = events
+    assert talk.event_date == date(2026, 12, 7)
+    assert talk.end_date is None
+    assert talk.venue == "Bournside School, Cheltenham"
+    assert talk.link == "https://cheltenhambirdclub.org.uk/event/crane-spotting/"
+    assert talk.description == "19:00 — A talk about cranes. Doors open 6:45pm. This line is folded across two lines."
+
+
+def test_ical_all_day_end_date_is_exclusive_and_link_falls_back_to_feed():
+    trip = roundup.parse_ical_events("Bird Club", ICS_URL, ICS, START, HORIZON)[1]
+    assert trip.event_date == date(2026, 12, 12)
+    assert trip.end_date == date(2026, 12, 13)
+    assert trip.link == ICS_URL
+    assert trip.description == ""

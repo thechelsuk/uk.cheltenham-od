@@ -10,7 +10,9 @@ Jekyll markdown post straight into _posts/.
 A source whose url ends in ".json" (e.g. "/_data/sport-fixtures.json", or the
 hand-added "/_data/candidate-events.json") is
 read as a local fixtures file instead of an RSS feed — see
-fetch_json_events() for the expected shape.
+fetch_json_events() for the expected shape. A url ending in ".ics" or with an
+"ical=" query (e.g. a WordPress Events Calendar "?ical=1" export) is read as
+an iCalendar feed — see parse_ical_events().
 
 Usage:
     python _python/event_roundup.py
@@ -31,7 +33,8 @@ from datetime import datetime, timedelta, date
 from pathlib import Path
 from time import mktime
 from typing import Optional
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
+from urllib.request import Request, urlopen
 
 import feedparser
 import questionary
@@ -383,6 +386,80 @@ def candidate_events(source_id: str, url: str, entries: list[dict], start: date,
     return events
 
 
+def is_ical_url(url: str) -> bool:
+    parsed = urlparse(url)
+    return parsed.path.lower().endswith(".ics") or "ical" in parse_qs(parsed.query)
+
+
+def _ical_unescape(value: str) -> str:
+    value = value.replace("\\n", " ").replace("\\N", " ")
+    for escaped, plain in (("\\,", ","), ("\\;", ";"), ("\\\\", "\\")):
+        value = value.replace(escaped, plain)
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def _ical_value(value: str) -> tuple[Optional[date], str]:
+    """'20261207T190000' -> (date, '19:00'); '20261212' -> (date, '')."""
+    match = re.match(r"(\d{4})(\d{2})(\d{2})(?:T(\d{2})(\d{2}))?", value)
+    if not match:
+        return None, ""
+    y, m, d, hh, mm = match.groups()
+    return date(int(y), int(m), int(d)), (f"{hh}:{mm}" if hh else "")
+
+
+def parse_ical_events(source_id: str, url: str, text: str, start: date, horizon: date) -> list[Event]:
+    """Reads VEVENTs from iCalendar text: SUMMARY, DTSTART/DTEND, DESCRIPTION,
+    LOCATION and URL. Times are taken as written (the feeds we read are local
+    time). An all-day DTEND is exclusive, so it's moved back a day; a timed
+    event ending the day it starts gets no end date."""
+    lines = re.sub(r"\r?\n[ \t]", "", text).splitlines()  # unfold continuation lines
+    events: list[Event] = []
+    current: Optional[dict] = None
+    for line in lines:
+        if line == "BEGIN:VEVENT":
+            current = {}
+            continue
+        if current is None:
+            continue
+        if line == "END:VEVENT":
+            entry, current = current, None
+            title = _ical_unescape(entry.get("SUMMARY", ""))
+            event_date, time_label = _ical_value(entry.get("DTSTART", ""))
+            if not title or not event_date:
+                continue
+            end_date, end_time = _ical_value(entry.get("DTEND", ""))
+            if end_date and not end_time:
+                end_date -= timedelta(days=1)
+            if end_date and end_date <= event_date:
+                end_date = None
+            if (end_date or event_date) < start or event_date > horizon:
+                continue
+            description = " — ".join(b for b in (time_label, _ical_unescape(entry.get("DESCRIPTION", ""))) if b)
+            events.append(Event(
+                source_id=source_id,
+                source_url=url,
+                title=title,
+                event_date=event_date,
+                end_date=end_date,
+                link=entry.get("URL", "").strip() or url,
+                venue=_ical_unescape(entry.get("LOCATION", "")),
+                description=description,
+                raw_entry=entry,
+            ))
+            continue
+        name, sep, value = line.partition(":")
+        if sep:
+            current.setdefault(name.split(";", 1)[0].upper(), value)
+    return events
+
+
+def fetch_ical_events(source_id: str, url: str, start: date, horizon: date) -> list[Event]:
+    request = Request(url, headers={"User-Agent": "Mozilla/5.0 (cheltenham-od.uk event roundup)"})
+    with urlopen(request, timeout=30) as response:
+        text = response.read().decode("utf-8", errors="replace")
+    return parse_ical_events(source_id, url, text, start, horizon)
+
+
 def fetch_events(sources: list[dict], days_ahead: int) -> list[Event]:
     today = date.today()
     start = today + timedelta(days=1)  # exclude today — typically too late to act on
@@ -393,9 +470,10 @@ def fetch_events(sources: list[dict], days_ahead: int) -> list[Event]:
         source_id, url = source["id"], source["url"]
         print(f"  fetching {source_id} ...", end=" ")
 
-        if url.lower().endswith(".json"):
+        if url.lower().endswith(".json") or is_ical_url(url):
+            fetch = fetch_json_events if url.lower().endswith(".json") else fetch_ical_events
             try:
-                new_events = fetch_json_events(source_id, url, start, horizon)
+                new_events = fetch(source_id, url, start, horizon)
             except Exception as exc:
                 print(f"FAILED ({exc})")
                 continue
