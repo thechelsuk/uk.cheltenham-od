@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:15:09+00:00",
+  "generated_at": "2026-12-01T09:20:12+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,45 +12,17 @@
   "departures": [
     {
       "scheduled": "2026-12-01T09:03",
-      "expected": "2026-12-01T09:18",
+      "expected": "2026-12-01T09:20",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Salisbury",
-      "destination": "Worcester Shrub Hill",
-      "reason": "This service has been delayed by a fault with the signalling system",
+      "destination": "Worcester Foregate Street",
+      "reason": "",
       "calling_at": [
         "Ashchurch for Tewkesbury",
         "Worcester Shrub Hill",
         "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-01T09:12",
-      "expected": "2026-12-01T09:15",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Alnmouth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
       ],
       "mode": "train"
     },
@@ -160,28 +132,38 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T09:52",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "York",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-01T09:02",
-      "expected": "2026-12-01T09:17",
+      "expected": "2026-12-01T09:19",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Salisbury",
-      "destination": "Worcester Shrub Hill",
-      "reason": "This service has been delayed by a fault with the signalling system",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-01T09:10",
-      "expected": "2026-12-01T09:14",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
+      "destination": "Worcester Foregate Street",
       "reason": "",
       "mode": "train"
     },
@@ -259,6 +241,17 @@
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T09:50",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "York",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
