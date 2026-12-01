@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:25:08+00:00",
+  "generated_at": "2026-12-01T19:30:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,20 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-01T19:15",
-      "expected": "2026-12-01T19:26",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-01T19:30",
       "expected": "2026-12-01T19:36",
@@ -41,7 +27,7 @@
     },
     {
       "scheduled": "2026-12-01T19:40",
-      "expected": "2026-12-01T19:42",
+      "expected": "2026-12-01T19:43",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -157,23 +143,35 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T20:12",
+      "expected": "2026-12-01T20:12",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Doncaster",
+        "Wakefield Westgate",
+        "Leeds"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-01T19:14",
-      "expected": "2026-12-01T19:25",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-01T19:27",
-      "expected": "2026-12-01T19:31",
+      "expected": "2026-12-01T19:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -245,6 +243,17 @@
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T20:10",
+      "expected": "2026-12-01T20:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Leeds",
       "reason": "",
       "mode": "train"
     }
