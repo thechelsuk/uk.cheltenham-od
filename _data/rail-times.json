@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:05:10+00:00",
+  "generated_at": "2026-12-01T08:15:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,34 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-01T08:12",
-      "expected": "2026-12-01T08:12",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Morpeth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-01T08:15",
       "expected": "2026-12-01T08:15",
@@ -157,11 +129,32 @@
       "scheduled": "2026-12-01T09:03",
       "expected": "2026-12-01T09:03",
       "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "London Paddington",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon",
+        "Didcot Parkway",
+        "Reading",
+        "London Paddington"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T09:03",
+      "expected": "2026-12-01T09:05",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Salisbury",
       "destination": "Worcester Foregate Street",
-      "reason": "",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "calling_at": [
         "Ashchurch for Tewkesbury",
         "Worcester Shrub Hill",
@@ -171,17 +164,6 @@
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-01T08:10",
-      "expected": "2026-12-01T08:10",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-01T08:14",
       "expected": "2026-12-01T08:14",
@@ -261,13 +243,13 @@
     },
     {
       "scheduled": "2026-12-01T09:02",
-      "expected": "2026-12-01T09:02",
-      "status": "On time",
+      "expected": "2026-12-01T09:04",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Salisbury",
       "destination": "Worcester Foregate Street",
-      "reason": "",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "mode": "train"
     }
   ],
