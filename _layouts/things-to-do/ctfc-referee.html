@@ -1,5 +1,5 @@
 {% include header.html %}
-{% assign r = site.data["ctfc-referees"].referees | where: "slug", page.referee | first %}
+{% assign r = site.data["ctfc-referees"].referees[page.referee_index] %}
 {% assign summary = site.data["ctfc-summary"] %}
 {% assign labels = summary.stat_labels %}
 {% assign abbr = summary.stat_abbr %}

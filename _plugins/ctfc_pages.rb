@@ -97,11 +97,14 @@ module CtfcPages
     end
 
     def referees(site)
-      (site.data.dig("ctfc-referees", "referees") || []).each do |r|
+      (site.data.dig("ctfc-referees", "referees") || []).each_with_index do |r, i|
         name = r["name"]
         CtfcPages.page(site, "#{HUB}/referees", r["slug"],
                        "layout" => "things-to-do/ctfc-referee",
                        "referee" => r["slug"],
+                       # The layout looks the referee up by position: Jekyll's `where` filter hashes the
+                       # whole referee list on every call, which cost ~4s across these pages.
+                       "referee_index" => i,
                        "title" => "Cheltenham Town's Record With Referee #{name}",
                        "seo_title" => CtfcPages.fit(["Cheltenham Town's Record With Referee #{name}",
                                                      "Cheltenham Town With Referee #{name}",
