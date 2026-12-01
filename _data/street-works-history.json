@@ -5,9 +5,9 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1346,
-    "unplanned": 281,
-    "road_closures": 180,
+    "count": 1353,
+    "unplanned": 285,
+    "road_closures": 181,
     "by_street": [
       {
         "street": "Cheltenham Road East",
@@ -36,7 +36,7 @@
       },
       {
         "street": "High Street",
-        "works": 14,
+        "works": 15,
         "road_closures": 2
       },
       {
@@ -63,7 +63,7 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 589
+        "works": 593
       },
       {
         "name": "BT",
@@ -71,7 +71,7 @@
       },
       {
         "name": "Gloucestershire County Council",
-        "works": 212
+        "works": 213
       },
       {
         "name": "National Grid Electricity Distribution (West Midlands)",
@@ -87,11 +87,11 @@
       },
       {
         "name": "Unknown",
-        "works": 33
+        "works": 34
       },
       {
         "name": "Gigaclear Limited",
-        "works": 24
+        "works": 25
       },
       {
         "name": "Thames Water",
@@ -169,11 +169,39 @@
       },
       {
         "month": "2026-12",
-        "works": 5
+        "works": 12
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:LB9011303-000077065396B",
+      "first_seen": "2026-12-01",
+      "street": "Moorfield Road",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Severn Trent Water",
+      "start": "2027-03-15",
+      "end": "2027-03-18",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "PERMIT:LB9011303-000060796437",
+      "first_seen": "2026-12-01",
+      "street": "Bath Road",
+      "ward_slug": "park",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Multi-way signals",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-01T09:17",
+      "end": "2026-12-04",
+      "last_seen": "2026-12-01"
+    },
     {
       "id": "PERMIT:LB9011303-000060785589",
       "first_seen": "2026-12-01",
@@ -189,6 +217,20 @@
       "last_seen": "2026-12-01"
     },
     {
+      "id": "PERMIT:LB9011303-000014466449",
+      "first_seen": "2026-12-01",
+      "street": "Windermere Close",
+      "ward_slug": "up-hatherley",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-01T09:08",
+      "end": "2026-12-03",
+      "last_seen": "2026-12-01"
+    },
+    {
       "id": "PERMIT:LB9011303-000014465898",
       "first_seen": "2026-12-01",
       "street": "Russet Road",
@@ -200,6 +242,34 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-01T08:08",
       "end": "2026-12-03",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014457698",
+      "first_seen": "2026-12-01",
+      "street": "Glenfall Way",
+      "ward_slug": "battledown",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Multi-way signals",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-09",
+      "end": "2026-12-10",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "PERMIT:KA250GCM007524",
+      "first_seen": "2026-12-01",
+      "street": "West House Lane",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Gigaclear Limited",
+      "start": "2026-12-01T09:20",
+      "end": "2026-12-01",
       "last_seen": "2026-12-01"
     },
     {
@@ -242,6 +312,34 @@
       "promoter": "Gloucestershire County Council",
       "start": "2026-12-14",
       "end": "2026-12-23",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "PERMIT:EY102GH1902000048139",
+      "first_seen": "2026-12-01",
+      "street": "Cold Pool Lane",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Gloucestershire County Council",
+      "start": "2026-12-01T08:00",
+      "end": "2026-12-03",
+      "last_seen": "2026-12-01"
+    },
+    {
+      "id": "ACTIVITY:ARN-1600-08807355",
+      "first_seen": "2026-12-01",
+      "street": "High Street",
+      "ward_slug": "st-pauls",
+      "kind": "Planned",
+      "category": "crane_mobile_platform",
+      "traffic_management": "no_carriageway_incursion",
+      "road_closure": false,
+      "promoter": "",
+      "start": "2026-12-03",
+      "end": "2026-12-04",
       "last_seen": "2026-12-01"
     },
     {
@@ -1388,7 +1486,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-01",
+      "start": "2026-12-01T10:03",
       "end": "2026-12-03",
       "last_seen": "2026-12-01"
     },
@@ -1528,7 +1626,7 @@
       "traffic_management": "Temp obstruction 15 minute delay",
       "road_closure": false,
       "promoter": "Gigaclear Limited",
-      "start": "2026-12-01",
+      "start": "2026-12-01T09:00",
       "end": "2026-12-03",
       "last_seen": "2026-12-01"
     },
@@ -2116,7 +2214,7 @@
       "traffic_management": "Give and take",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-01",
+      "start": "2026-12-01T10:18",
       "end": "2026-12-02",
       "last_seen": "2026-12-01"
     },
@@ -3950,7 +4048,7 @@
       "traffic_management": "Give and take",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-01",
+      "start": "2026-12-01T09:44",
       "end": "2026-12-03",
       "last_seen": "2026-12-01"
     },
@@ -4216,7 +4314,7 @@
       "traffic_management": "Two-way signals",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-01",
+      "start": "2026-12-01T09:35",
       "end": "2026-12-01",
       "last_seen": "2026-12-01"
     },
@@ -5294,7 +5392,7 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-01",
+      "start": "2026-12-01T09:12",
       "end": "2026-12-03",
       "last_seen": "2026-12-01"
     },
@@ -5598,7 +5696,7 @@
       "street": "Station Road",
       "ward_slug": "",
       "kind": "Planned",
-      "category": "Major (PAA)",
+      "category": "Major",
       "traffic_management": "Road closure",
       "road_closure": true,
       "promoter": "Gloucestershire County Council",
