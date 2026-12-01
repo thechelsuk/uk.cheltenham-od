@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T19:30:08+00:00",
+  "generated_at": "2026-12-01T19:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -61,7 +61,7 @@
     },
     {
       "scheduled": "2026-12-01T19:49",
-      "expected": "2026-12-01T19:59",
+      "expected": "2026-12-01T20:00",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -166,20 +166,25 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T20:15",
+      "expected": "2026-12-01T20:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-01T19:27",
-      "expected": "2026-12-01T19:32",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a speed restriction over defective track",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-01T19:28",
       "expected": "2026-12-01T19:35",
@@ -193,8 +198,8 @@
     },
     {
       "scheduled": "2026-12-01T19:34",
-      "expected": "2026-12-01T19:34",
-      "status": "On time",
+      "expected": "2026-12-01T19:38",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -215,7 +220,7 @@
     },
     {
       "scheduled": "2026-12-01T19:47",
-      "expected": "2026-12-01T19:58",
+      "expected": "2026-12-01T19:59",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -254,6 +259,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-01T20:14",
+      "expected": "2026-12-01T20:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
