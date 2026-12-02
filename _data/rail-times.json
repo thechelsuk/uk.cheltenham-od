@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:45:09+00:00",
+  "generated_at": "2026-12-02T11:50:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,34 +13,13 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-02T10:52",
-      "expected": "2026-12-02T11:44",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Newcastle",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a passenger being taken ill on this train",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-02T11:15",
-      "expected": null,
+      "expected": "2026-12-02T11:56",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
+      "destination": "Newport (South Wales)",
       "reason": "This service has been delayed by a passenger being taken ill on a train",
       "calling_at": [
         "Gloucester",
@@ -106,7 +85,7 @@
     },
     {
       "scheduled": "2026-12-02T11:40",
-      "expected": "2026-12-02T11:51",
+      "expected": "2026-12-02T11:52",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -126,8 +105,8 @@
     },
     {
       "scheduled": "2026-12-02T11:48",
-      "expected": "2026-12-02T11:48",
-      "status": "On time",
+      "expected": "2026-12-02T11:50",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -203,34 +182,60 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:12",
+      "expected": "2026-12-02T12:12",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Aberdeen via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Morpeth",
+        "Berwick-upon-Tweed",
+        "Edinburgh",
+        "Haymarket",
+        "Inverkeithing",
+        "Kirkcaldy",
+        "Markinch",
+        "Ladybank",
+        "Cupar",
+        "Leuchars",
+        "Dundee",
+        "Aberdeen"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-02T10:50",
-      "expected": "2026-12-02T11:12",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Newcastle",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a passenger being taken ill on this train",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-02T11:14",
-      "expected": null,
+      "expected": "2026-12-02T11:55",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
+      "destination": "Newport (South Wales)",
       "reason": "This service has been delayed by a passenger being taken ill on a train",
       "mode": "train"
     },
     {
       "scheduled": "2026-12-02T11:21",
-      "expected": null,
+      "expected": "2026-12-02T11:49",
       "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
@@ -252,7 +257,7 @@
     },
     {
       "scheduled": "2026-12-02T11:38",
-      "expected": "2026-12-02T11:50",
+      "expected": "2026-12-02T11:51",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -263,8 +268,8 @@
     },
     {
       "scheduled": "2026-12-02T11:46",
-      "expected": "2026-12-02T11:46",
-      "status": "On time",
+      "expected": "2026-12-02T11:49",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -292,6 +297,17 @@
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:11",
+      "expected": "2026-12-02T12:11",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Aberdeen via Leeds",
+      "reason": "",
       "mode": "train"
     }
   ],
