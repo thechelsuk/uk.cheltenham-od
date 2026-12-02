@@ -1,9 +1,49 @@
 {
-  "updated_iso": "2026-11-30",
+  "updated_iso": "2026-12-02",
   "source": "National Grid Electricity Distribution",
   "source_url": "https://connecteddata.nationalgrid.co.uk/dataset/live-power-cuts",
   "licence": "WPD Open Data Licence",
   "refresh": "every 5 minutes",
-  "count": 0,
-  "incidents": []
+  "count": 1,
+  "incidents": [
+    {
+      "fault_id": "INCD-78657-p",
+      "status": "In Progress",
+      "planned": false,
+      "category": "Hv Generic",
+      "confirmed_off": 269,
+      "predicted_off": 0,
+      "restored": 0,
+      "affected": 269,
+      "voltage": "HV",
+      "date_of_reported_fault": "2026-12-02T11:35:00",
+      "last_updated": "2026-12-02T13:01:00",
+      "date_of_restoration": "",
+      "etr": "2026-12-02T17:00:00",
+      "planned_start": "",
+      "planned_end": "",
+      "planned_off": 0,
+      "lat": 51.91402,
+      "lon": -2.053192,
+      "postcodes": [
+        "GL52 3NQ",
+        "GL52 3BS",
+        "GL52 3BP",
+        "GL52 3NF",
+        "GL52 5DD",
+        "GL52 3BN",
+        "GL52 3BL",
+        "GL52 3BH",
+        "GL52 3BJ",
+        "GL52 3NG",
+        "GL52 5DE",
+        "GL52 3BW",
+        "GL54 4EU",
+        "GL52 3BG",
+        "GL52 3DL",
+        "GL52 3NE",
+        "GL52 3DN"
+      ]
+    }
+  ]
 }
