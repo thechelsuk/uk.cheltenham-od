@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:10:42+00:00",
+  "generated_at": "2026-12-02T12:15:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,30 +9,9 @@
     "crs": "CNM"
   },
   "messages": [
-    "Poor weather to affect some routes across England and Wales. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website ."
+    "Poor weather to affect Transport for Wales services. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-02T11:52",
-      "expected": "2026-12-02T12:11",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a passenger being taken ill on a train",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-02T12:12",
       "expected": "2026-12-02T12:15",
@@ -72,7 +51,7 @@
     },
     {
       "scheduled": "2026-12-02T12:15",
-      "expected": "2026-12-02T12:39",
+      "expected": "2026-12-02T12:41",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -89,8 +68,8 @@
     },
     {
       "scheduled": "2026-12-02T12:29",
-      "expected": "2026-12-02T12:29",
-      "status": "On time",
+      "expected": "2026-12-02T12:32",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -108,13 +87,13 @@
     },
     {
       "scheduled": "2026-12-02T12:35",
-      "expected": "2026-12-02T12:35",
-      "status": "On time",
+      "expected": "2026-12-02T12:38",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Bristol Temple Meads",
-      "reason": "",
+      "reason": "This service has been delayed by a passenger being taken ill on a train",
       "calling_at": [
         "Bristol Parkway",
         "Bristol Temple Meads"
@@ -176,20 +155,41 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-02T11:51",
-      "expected": "2026-12-02T12:08",
-      "status": "Delayed",
+      "scheduled": "2026-12-02T12:52",
+      "expected": "2026-12-02T12:52",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a passenger being taken ill on a train",
+      "destination": "Penzance",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth",
+        "Liskeard",
+        "Bodmin Parkway",
+        "Lostwithiel",
+        "Par",
+        "St Austell",
+        "Truro",
+        "Redruth",
+        "Camborne",
+        "Hayle",
+        "St Erth",
+        "Penzance"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-02T12:11",
       "expected": "2026-12-02T12:14",
@@ -203,7 +203,7 @@
     },
     {
       "scheduled": "2026-12-02T12:14",
-      "expected": "2026-12-02T12:38",
+      "expected": "2026-12-02T12:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -225,8 +225,8 @@
     },
     {
       "scheduled": "2026-12-02T12:28",
-      "expected": "2026-12-02T12:28",
-      "status": "On time",
+      "expected": "2026-12-02T12:31",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -247,13 +247,13 @@
     },
     {
       "scheduled": "2026-12-02T12:33",
-      "expected": "2026-12-02T12:35",
+      "expected": "2026-12-02T12:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Bristol Temple Meads",
-      "reason": "",
+      "reason": "This service has been delayed by a passenger being taken ill on a train",
       "mode": "train"
     },
     {
@@ -275,6 +275,17 @@
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:50",
+      "expected": "2026-12-02T12:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Penzance",
       "reason": "",
       "mode": "train"
     }
