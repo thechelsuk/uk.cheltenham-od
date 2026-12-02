@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:20:38+00:00",
+  "generated_at": "2026-12-02T19:25:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,7 +15,7 @@
   "departures": [
     {
       "scheduled": "2026-12-02T19:12",
-      "expected": "2026-12-02T19:34",
+      "expected": "2026-12-02T19:33",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -31,20 +31,6 @@
         "Sheffield",
         "Wakefield Westgate",
         "Leeds"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T19:15",
-      "expected": "2026-12-02T19:20",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester"
       ],
       "mode": "train"
     },
@@ -118,13 +104,13 @@
     },
     {
       "scheduled": "2026-12-02T19:49",
-      "expected": "2026-12-02T19:53",
+      "expected": null,
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Great Malvern",
-      "reason": "",
+      "reason": "This service has been delayed by a fault on this train",
       "calling_at": [
         "Ashchurch for Tewkesbury",
         "Worcester Shrub Hill",
@@ -154,29 +140,43 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T19:59",
+      "expected": "2026-12-02T19:59",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Wilnecote",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Willington",
+        "Derby",
+        "Spondon",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-02T19:10",
-      "expected": "2026-12-02T19:33",
+      "expected": "2026-12-02T19:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
       "reason": "This service has been delayed by a fault with barriers at a level crossing",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T19:14",
-      "expected": "2026-12-02T19:18",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
       "mode": "train"
     },
     {
@@ -236,13 +236,13 @@
     },
     {
       "scheduled": "2026-12-02T19:47",
-      "expected": "2026-12-02T19:52",
+      "expected": null,
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Great Malvern",
-      "reason": "",
+      "reason": "This service has been delayed by a fault on this train",
       "mode": "train"
     },
     {
@@ -253,6 +253,17 @@
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Plymouth",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T19:58",
+      "expected": "2026-12-02T19:58",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
       "reason": "",
       "mode": "train"
     }
