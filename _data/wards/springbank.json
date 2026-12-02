@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T18:41:48.686961+00:00",
+  "generated_at": "2026-12-02T13:07:49.402872+00:00",
   "name": "Springbank",
   "slug": "springbank",
   "code": "E05015717",
@@ -202,9 +202,9 @@
     "tier": 4,
     "tier_label": "Gigabit-capable (1000Mbps+)",
     "sfbb_pct": 100.0,
-    "ufbb100_pct": 98.8,
-    "ufbb300_pct": 98.7,
-    "gigabit_pct": 98.7
+    "ufbb100_pct": 98.7,
+    "ufbb300_pct": 98.6,
+    "gigabit_pct": 98.6
   },
   "child_poverty": {
     "year": 2025,
@@ -488,13 +488,13 @@
     ]
   },
   "house_prices": {
-    "latest_sale": "2026-09-14",
+    "latest_sale": "2026-10-16",
     "first_year": "1995",
-    "sales_total": 4160,
-    "sales_total_display": "4,160",
-    "last12_sales": 86,
-    "last12_median": 262750,
-    "last12_median_display": "£262,750",
+    "sales_total": 4169,
+    "sales_total_display": "4,169",
+    "last12_sales": 84,
+    "last12_median": 260000,
+    "last12_median_display": "£260,000",
     "by_year": [
       {
         "year": "1995",
@@ -672,7 +672,7 @@
       },
       {
         "year": "2024",
-        "sales": 114,
+        "sales": 115,
         "median": 258000,
         "median_display": "£258,000"
       },
@@ -684,57 +684,76 @@
       },
       {
         "year": "2026",
-        "sales": 51,
-        "median": 267000,
-        "median_display": "£267,000"
+        "sales": 59,
+        "median": 260000,
+        "median_display": "£260,000"
       }
     ],
     "by_type": [
       {
         "type": "Semi-detached",
         "sales": 38,
-        "median": 281000,
-        "median_display": "£281,000",
-        "min_display": "£170,000",
+        "median": 283500,
+        "median_display": "£283,500",
+        "min_display": "£166,000",
         "max_display": "£350,000"
       },
       {
         "type": "Terraced",
-        "sales": 32,
-        "median": 240000,
-        "median_display": "£240,000",
+        "sales": 33,
+        "median": 230000,
+        "median_display": "£230,000",
         "min_display": "£150,000",
         "max_display": "£300,000"
       },
       {
+        "type": "Flat or maisonette",
+        "sales": 7,
+        "median": 150000,
+        "median_display": "£150,000",
+        "min_display": "£96,000",
+        "max_display": "£260,000"
+      },
+      {
         "type": "Detached",
-        "sales": 8,
-        "median": 366000,
-        "median_display": "£366,000",
-        "min_display": "£222,500",
+        "sales": 5,
+        "median": 382500,
+        "median_display": "£382,500",
+        "min_display": "£280,000",
         "max_display": "£450,000"
       },
       {
-        "type": "Flat or maisonette",
-        "sales": 6,
-        "median": 145000,
-        "median_display": "£145,000",
-        "min_display": "£96,000",
-        "max_display": "£255,000"
-      },
-      {
         "type": "Other",
-        "sales": 2,
-        "median": 708297,
-        "median_display": "£708,298",
+        "sales": 1,
+        "median": 260000,
+        "median_display": "£260,000",
         "min_display": "£260,000",
-        "max_display": "£1,156,595"
+        "max_display": "£260,000"
       }
     ]
   },
   "local_issues": {
-    "fix_my_street": [],
+    "fix_my_street": [
+      {
+        "title": "Roadworks not logged on Highways website",
+        "group": "Roadworks & utilities",
+        "published": "2026-12-02",
+        "url": "https://www.fixmystreet.com/report/10442981",
+        "lat": 51.916321,
+        "lon": -2.121515
+      }
+    ],
     "planning": [
+      {
+        "ref": "26/01843/FUL",
+        "address": "1 Dunbar Close Cheltenham Gloucestershire GL51 0NG",
+        "description": "Demolition of existing garage and erection of 1 bedroom annex.",
+        "status": "Pending Consideration",
+        "received": "2026-11-19",
+        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TOQM6BELMLL00&activeTab=summary",
+        "lat": 51.910831,
+        "lon": -2.123412
+      },
       {
         "ref": "26/01365/FUL",
         "address": "2 Triscombe Way Cheltenham Gloucestershire GL51 0HW",
@@ -1606,8 +1625,18 @@
       "group": "Everyday Services",
       "label": "Parcel Pick-up Points",
       "mode": "nearest",
-      "in_ward": 0,
+      "in_ward": 2,
       "items": [
+        {
+          "name": "Nisa Beaumont Road",
+          "address": "4 Beaumont Road",
+          "postcode": "GL51 0LA",
+          "detail": "InPost locker",
+          "lat": 51.90989,
+          "lon": -2.11747,
+          "in_ward": true,
+          "distance_miles": 0.16
+        },
         {
           "name": "Hesters Way Post Office",
           "address": "8-10 Hesters Way Road",
@@ -1617,6 +1646,16 @@
           "lon": -2.1125,
           "in_ward": false,
           "distance_miles": 0.32
+        },
+        {
+          "name": "YEEP! Premier Springbank Store",
+          "address": "124 Springbank Road",
+          "postcode": "GL51 0PG",
+          "detail": "DPD Pickup",
+          "lat": 51.905334,
+          "lon": -2.125066,
+          "in_ward": true,
+          "distance_miles": 0.53
         },
         {
           "name": "YEEP! The Umbrella",

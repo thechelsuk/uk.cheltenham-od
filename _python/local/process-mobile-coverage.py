@@ -14,12 +14,12 @@ import sys
 from datetime import datetime, timezone
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SOURCE_CSV = os.path.join(HERE, "..", "..", "_data-sources", "202601_mobile_coverage_pcon_r01.csv")
+SOURCE_CSV = os.path.join(HERE, "..", "..", "_data-sources", "202607_mobile_coverage_pcon_r01.csv")
 OUT = os.path.join(HERE, "..", "..", "_data", "mobile-coverage.json")
 
-SOURCE_URL = "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-update-spring-2026"
+SOURCE_URL = "https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-2026"
 CONSTITUENCY_NAME = "Cheltenham"
-REFERENCE_DATE = "2026-01-01"  # Ofcom's stated reference date for this release
+REFERENCE_DATE = "2026-07-01"  # Ofcom's stated reference date for this release
 
 # (key, label, has_indoor)
 SERVICES = [
@@ -65,6 +65,10 @@ def all_operators(row, prefix, service_key):
 def build_services(row):
     services = []
     for key, label, has_indoor in SERVICES:
+        # A service Ofcom no longer reports (3G from Connected Nations 2026) has
+        # no columns; skip it rather than read the blanks as 100% coverage.
+        if f"{key}_prem_out_0" not in row:
+            continue
         entry = {
             "key": key,
             "label": label,

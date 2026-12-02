@@ -64,8 +64,8 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 ### Ofcom Connected Nations (Mobile and Fixed Broadband)
 
 - **Download:** the mobile coverage CSV and the fixed broadband postcode coverage CSV from the [Connected Nations hub](https://www.ofcom.org.uk/phones-and-broadband/coverage-and-speeds/connected-nations-and-infrastructure-reports).
-- **Run:** `process-mobile-coverage.py` for mobile, and `process-wardband.py` for fixed broadband by ward, then `process-wards.py` so each ward page picks up the new broadband figures. Update the filename constants at the top of `process-mobile-coverage.py` and `process-wardband.py` first (both currently January 2026 files).
-- **When it publishes:** twice a year. A spring update usually in early May (13 May 2026, with January 2026 data) and the full annual report in late autumn (19 November 2025). Neither 2026–27 date is confirmed.
+- **Run:** `process-mobile-coverage.py` for mobile, and `process-wardband.py` for fixed broadband by ward, then `process-wards.py` so each ward page picks up the new broadband figures. Update the filename constants at the top of `process-mobile-coverage.py` and `process-wardband.py` first (both currently July 2026 files, from Connected Nations 2026). The mobile file no longer has 3G columns; the script skips any service a release leaves out.
+- **When it publishes:** twice a year. A spring update usually in early May (13 May 2026, with January 2026 data) and the full annual report in late autumn (1 December 2026, with July 2026 data). The spring 2027 date isn't announced yet.
 - **Feeds:** the broadband and mobile coverage pages, and the broadband figures on each ward page.
 
 ### Ward Boundaries

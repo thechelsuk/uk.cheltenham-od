@@ -37,7 +37,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent.parent
 SOURCE_DIR = root / "_data-sources"
 
-COVERAGE_CSV = SOURCE_DIR / "202601_fixed_pc_coverage_r2_GL.csv"
+COVERAGE_CSV = SOURCE_DIR / "202607_fixed_pc_coverage_r1_GL.csv"
 WARD_BOUNDARY_FILE = SOURCE_DIR / "wards.geojson"
 WARD_CACHE = SOURCE_DIR / "_ward-cache.json"
 

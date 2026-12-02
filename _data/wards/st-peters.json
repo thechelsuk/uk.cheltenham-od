@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T18:41:49.448539+00:00",
+  "generated_at": "2026-12-02T13:07:50.141471+00:00",
   "name": "St Peter's",
   "slug": "st-peters",
   "code": "E05015720",
@@ -95,9 +95,9 @@
     "tier": 4,
     "tier_label": "Gigabit-capable (1000Mbps+)",
     "sfbb_pct": 100.0,
-    "ufbb100_pct": 96.8,
-    "ufbb300_pct": 96.7,
-    "gigabit_pct": 96.6
+    "ufbb100_pct": 97.9,
+    "ufbb300_pct": 97.7,
+    "gigabit_pct": 97.7
   },
   "child_poverty": {
     "year": 2025,
@@ -381,11 +381,11 @@
     ]
   },
   "house_prices": {
-    "latest_sale": "2026-09-18",
+    "latest_sale": "2026-10-13",
     "first_year": "1995",
-    "sales_total": 4710,
-    "sales_total_display": "4,710",
-    "last12_sales": 122,
+    "sales_total": 4727,
+    "sales_total_display": "4,727",
+    "last12_sales": 129,
     "last12_median": 245000,
     "last12_median_display": "£245,000",
     "by_year": [
@@ -571,63 +571,90 @@
       },
       {
         "year": "2025",
-        "sales": 152,
+        "sales": 154,
         "median": 260000,
         "median_display": "£260,000"
       },
       {
         "year": "2026",
-        "sales": 77,
-        "median": 255000,
-        "median_display": "£255,000"
+        "sales": 92,
+        "median": 245000,
+        "median_display": "£245,000"
       }
     ],
     "by_type": [
       {
         "type": "Flat or maisonette",
-        "sales": 48,
+        "sales": 49,
         "median": 145000,
         "median_display": "£145,000",
-        "min_display": "£97,500",
+        "min_display": "£60,000",
         "max_display": "£325,000"
       },
       {
         "type": "Terraced",
-        "sales": 43,
-        "median": 300000,
-        "median_display": "£300,000",
+        "sales": 46,
+        "median": 297500,
+        "median_display": "£297,500",
         "min_display": "£125,000",
-        "max_display": "£675,000"
+        "max_display": "£450,000"
       },
       {
         "type": "Semi-detached",
-        "sales": 22,
-        "median": 361625,
-        "median_display": "£361,625",
-        "min_display": "£160,000",
+        "sales": 25,
+        "median": 361250,
+        "median_display": "£361,250",
+        "min_display": "£135,000",
         "max_display": "£705,000"
       },
       {
-        "type": "Detached",
-        "sales": 5,
-        "median": 330000,
-        "median_display": "£330,000",
-        "min_display": "£132,000",
-        "max_display": "£552,500"
-      },
-      {
         "type": "Other",
-        "sales": 4,
-        "median": 172500,
-        "median_display": "£172,500",
+        "sales": 5,
+        "median": 170000,
+        "median_display": "£170,000",
         "min_display": "£100,000",
         "max_display": "£255,000"
+      },
+      {
+        "type": "Detached",
+        "sales": 4,
+        "median": 329500,
+        "median_display": "£329,500",
+        "min_display": "£132,000",
+        "max_display": "£363,000"
       }
     ]
   },
   "local_issues": {
-    "fix_my_street": [],
+    "fix_my_street": [
+      {
+        "title": "Broken fence post",
+        "group": "Trees & vegetation",
+        "published": "2026-12-02",
+        "url": "https://www.fixmystreet.com/report/10444023",
+        "lat": 51.907652,
+        "lon": -2.096144
+      },
+      {
+        "title": "Abandoned sign",
+        "group": "Roadworks & utilities",
+        "published": "2026-12-02",
+        "url": "https://www.fixmystreet.com/report/10444001",
+        "lat": 51.90593,
+        "lon": -2.096456
+      }
+    ],
     "planning": [
+      {
+        "ref": "26/01857/PDE",
+        "address": "2 Brickfield Drive Cheltenham Gloucestershire GL51 8PN",
+        "description": "Single-storey side extension to a semi-detached house, 3.5m deep and 5.38m wide, with a flat roof and brickwork to match the existing house, and a skylight measuring 2m x 1m.",
+        "status": "Pending Consideration",
+        "received": "2026-11-23",
+        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TOY0Y1ELMMT00&activeTab=summary",
+        "lat": 51.899926,
+        "lon": -2.093311
+      },
       {
         "ref": "26/01751/PIP",
         "address": "75 Queens Road Cheltenham Gloucestershire GL50 2NH",
@@ -641,8 +668,8 @@
       {
         "ref": "26/01727/CLPUD",
         "address": "78 Netherwood Gardens Cheltenham Gloucestershire GL51 8LG",
-        "description": "Partial conversion of garage, to create Utility / Cloakroom.",
-        "status": "Pending Consideration",
+        "description": "Partial conversion of garage, to create utility /cloakroom.",
+        "status": "Issued",
         "received": "2026-10-30",
         "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TNPQOJEL0M300&activeTab=summary",
         "lat": 51.907122,
@@ -1559,8 +1586,18 @@
       "group": "Everyday Services",
       "label": "Parcel Pick-up Points",
       "mode": "nearest",
-      "in_ward": 3,
+      "in_ward": 1,
       "items": [
+        {
+          "name": "Post Office Tewkesbury Road",
+          "address": "93 Tewkesbury Road",
+          "postcode": "GL51 9DB",
+          "detail": "DPD Pickup",
+          "lat": 51.909538,
+          "lon": -2.091068,
+          "in_ward": false,
+          "distance_miles": 0.32
+        },
         {
           "name": "Alstone Local Cheltenham",
           "address": "93 Gloucester Road",
@@ -1572,24 +1609,44 @@
           "distance_miles": 0.33
         },
         {
-          "name": "Tesco Superstore Cheltenham",
-          "address": "Colletts Drive, Lansdown",
-          "postcode": "GL51 8JQ",
-          "detail": "InPost locker",
-          "lat": 51.90558,
-          "lon": -2.08707,
-          "in_ward": true,
-          "distance_miles": 0.36
+          "name": "YEEP! The Umbrella",
+          "address": "Orchard Way",
+          "postcode": "GL51 7LD",
+          "detail": "DPD Pickup",
+          "lat": 51.908485,
+          "lon": -2.107552,
+          "in_ward": false,
+          "distance_miles": 0.54
         },
         {
-          "name": "Shell Arle Service Station",
-          "address": "24 Princess Elizabeth Way, Arle",
-          "postcode": "GL51 7PA",
+          "name": "Hesters Way Post Office",
+          "address": "8-10 Hesters Way Road",
+          "postcode": "GL51 0DA",
+          "detail": "DPD Pickup",
+          "lat": 51.90963,
+          "lon": -2.1125,
+          "in_ward": false,
+          "distance_miles": 0.77
+        },
+        {
+          "name": "Family Shopper",
+          "address": "278-282 High Street",
+          "postcode": "GL50 3HQ",
+          "detail": "DPD Pickup",
+          "lat": 51.902645,
+          "lon": -2.078019,
+          "in_ward": false,
+          "distance_miles": 0.78
+        },
+        {
+          "name": "Wymans Brook Shopping Centre",
+          "address": "Wyman's Brook",
+          "postcode": "GL50 4RA",
           "detail": "InPost locker",
-          "lat": 51.91234,
-          "lon": -2.1003,
-          "in_ward": true,
-          "distance_miles": 0.49
+          "lat": 51.91603,
+          "lon": -2.08702,
+          "in_ward": false,
+          "distance_miles": 0.79
         }
       ]
     },
@@ -2113,6 +2170,14 @@
           "distance_miles": 0.83
         },
         {
+          "name": "Tingle Stone",
+          "detail": "Attraction",
+          "lat": 51.906195,
+          "lon": -2.074131,
+          "in_ward": false,
+          "distance_miles": 0.91
+        },
+        {
           "name": "Holst Victorian House",
           "detail": "Museum",
           "lat": 51.904007,
@@ -2127,14 +2192,6 @@
           "lon": -2.069809,
           "in_ward": false,
           "distance_miles": 1.11
-        },
-        {
-          "name": "Completely-Suzuki Stadium",
-          "detail": "Stadium",
-          "lat": 51.906175,
-          "lon": -2.060189,
-          "in_ward": false,
-          "distance_miles": 1.51
         }
       ]
     },
