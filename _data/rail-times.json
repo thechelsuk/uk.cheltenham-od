@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:40:08+00:00",
+  "generated_at": "2026-12-02T10:45:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,27 +14,7 @@
   "departures": [
     {
       "scheduled": "2026-12-02T10:40",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central",
-      "reason": "This service has been cancelled because of train crew being delayed by service disruption",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T10:40",
-      "expected": "2026-12-02T10:42",
+      "expected": "2026-12-02T10:44",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -54,7 +34,7 @@
     },
     {
       "scheduled": "2026-12-02T10:45",
-      "expected": "2026-12-02T10:48",
+      "expected": "2026-12-02T10:49",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -171,7 +151,7 @@
     },
     {
       "scheduled": "2026-12-02T11:15",
-      "expected": null,
+      "expected": "2026-12-02T11:26",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -204,12 +184,27 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T11:29",
+      "expected": "2026-12-02T11:29",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-02T10:38",
-      "expected": "2026-12-02T10:41",
+      "expected": "2026-12-02T10:42",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -220,7 +215,7 @@
     },
     {
       "scheduled": "2026-12-02T10:44",
-      "expected": "2026-12-02T10:47",
+      "expected": "2026-12-02T10:48",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -264,7 +259,7 @@
     },
     {
       "scheduled": "2026-12-02T11:14",
-      "expected": null,
+      "expected": "2026-12-02T11:25",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -286,13 +281,24 @@
     },
     {
       "scheduled": "2026-12-02T11:26",
-      "expected": "2026-12-02T11:28",
+      "expected": "2026-12-02T11:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by flooding",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T11:27",
+      "expected": "2026-12-02T11:27",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
       "mode": "train"
     }
   ],
