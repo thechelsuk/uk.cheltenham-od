@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:40:07+00:00",
+  "generated_at": "2026-12-02T11:45:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,7 +14,7 @@
   "departures": [
     {
       "scheduled": "2026-12-02T10:52",
-      "expected": null,
+      "expected": "2026-12-02T11:44",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -106,7 +106,7 @@
     },
     {
       "scheduled": "2026-12-02T11:40",
-      "expected": "2026-12-02T11:49",
+      "expected": "2026-12-02T11:51",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -182,6 +182,27 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:03",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "London Paddington",
+      "reason": "This service has been cancelled because of a tree blocking the railway",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon",
+        "Didcot Parkway",
+        "Reading",
+        "London Paddington"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -219,17 +240,6 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-02T11:26",
-      "expected": "2026-12-02T11:42",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by flooding",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-02T11:27",
       "expected": null,
       "status": "Delayed",
@@ -242,7 +252,7 @@
     },
     {
       "scheduled": "2026-12-02T11:38",
-      "expected": "2026-12-02T11:48",
+      "expected": "2026-12-02T11:50",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
