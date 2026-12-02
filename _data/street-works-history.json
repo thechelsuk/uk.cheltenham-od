@@ -5,9 +5,9 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1388,
-    "unplanned": 290,
-    "road_closures": 183,
+    "count": 1392,
+    "unplanned": 294,
+    "road_closures": 185,
     "by_street": [
       {
         "street": "Cheltenham Road East",
@@ -55,15 +55,15 @@
         "road_closures": 0
       },
       {
-        "street": "Church Road",
-        "works": 11,
-        "road_closures": 5
+        "street": "Stockwell Lane",
+        "works": 12,
+        "road_closures": 9
       }
     ],
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 614
+        "works": 617
       },
       {
         "name": "BT",
@@ -95,7 +95,7 @@
       },
       {
         "name": "Thames Water",
-        "works": 16
+        "works": 17
       },
       {
         "name": "National Highways",
@@ -169,11 +169,67 @@
       },
       {
         "month": "2026-12",
-        "works": 47
+        "works": 51
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:MU70501273382-0001",
+      "first_seen": "2026-12-02",
+      "street": "Road From Cross Road Cottages To Shipton Solers",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Thames Water",
+      "start": "2026-12-02T00:21",
+      "end": "2026-12-04",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014466141",
+      "first_seen": "2026-12-02",
+      "street": "Townsend Street",
+      "ward_slug": "st-pauls",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-02T08:17",
+      "end": "2026-12-04",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014437846",
+      "first_seen": "2026-12-02",
+      "street": "Stockwell Lane",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-02T08:29",
+      "end": "2026-12-07",
+      "last_seen": "2026-12-02"
+    },
+    {
+      "id": "PERMIT:LB7012302-000014468117",
+      "first_seen": "2026-12-02",
+      "street": "Old Gloucester Road",
+      "ward_slug": "springbank",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Two-way signals",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-01T19:25",
+      "end": "2026-12-09",
+      "last_seen": "2026-12-02"
+    },
     {
       "id": "PERMIT:NX513OCU_CM-00234",
       "first_seen": "2026-12-01",
@@ -1090,7 +1146,7 @@
       "street": "Arle Drive",
       "ward_slug": "st-peters",
       "kind": "Planned",
-      "category": "Major (PAA)",
+      "category": "Major",
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "National Grid Electricity Distribution (West Midlands)",
