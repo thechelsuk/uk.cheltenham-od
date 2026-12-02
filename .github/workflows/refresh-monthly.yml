@@ -17,8 +17,11 @@ jobs:
 
             - name: Fetch holidays data
               continue-on-error: true
+              # last_checked tells HQ's Data Freshness the list was fetched even when gov.uk changed nothing.
               run: |
-                  curl -f https://www.gov.uk/bank-holidays.json | jq . > /tmp/holidays.json \
+                  set -o pipefail
+                  curl -f https://www.gov.uk/bank-holidays.json \
+                    | jq --arg d "$(date -u +%F)" '{last_checked: $d} + .' > /tmp/holidays.json \
                     && mv /tmp/holidays.json _data/holidays.json \
                     || echo "::warning::Failed to fetch holidays.json, keeping existing data"
 
