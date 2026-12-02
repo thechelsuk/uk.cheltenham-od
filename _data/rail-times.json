@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:00:48+00:00",
+  "generated_at": "2026-12-02T19:06:36+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,22 +13,6 @@
     "Poor weather is affecting Transport for Wales services. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-02T18:48",
-      "expected": "2026-12-02T19:00",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by the train departing late to maintain customer connections",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-02T19:02",
       "expected": null,
@@ -51,7 +35,7 @@
     },
     {
       "scheduled": "2026-12-02T19:12",
-      "expected": "2026-12-02T19:29",
+      "expected": "2026-12-02T19:31",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -72,7 +56,7 @@
     },
     {
       "scheduled": "2026-12-02T19:15",
-      "expected": "2026-12-02T19:19",
+      "expected": "2026-12-02T19:20",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -151,23 +135,30 @@
         "Birmingham New Street"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-02T18:46",
-      "expected": "2026-12-02T18:59",
+      "scheduled": "2026-12-02T19:49",
+      "expected": null,
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by the train departing late to maintain customer connections",
+      "destination": "Great Malvern",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street",
+        "Malvern Link",
+        "Great Malvern"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-02T19:10",
-      "expected": "2026-12-02T19:28",
+      "expected": "2026-12-02T19:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -178,7 +169,7 @@
     },
     {
       "scheduled": "2026-12-02T19:14",
-      "expected": "2026-12-02T19:18",
+      "expected": "2026-12-02T19:19",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -239,6 +230,17 @@
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
       "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T19:47",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Great Malvern",
       "reason": "",
       "mode": "train"
     }
