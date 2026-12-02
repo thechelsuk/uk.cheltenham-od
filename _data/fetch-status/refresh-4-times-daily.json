@@ -23,8 +23,8 @@
     },
     "_python/forecast.py": {
       "last_ok": "2026-12-02",
-      "failing_since": null,
-      "last_error": null
+      "failing_since": "2026-12-02T13:48Z",
+      "last_error": "requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.openweathermap.org', port=443): Read timed out. (read timeout=60)"
     },
     "_python/fuel-uk-weekly.py": {
       "last_ok": "2026-12-02",
@@ -34,7 +34,7 @@
     "_python/jobs.py": {
       "last_ok": "2026-11-26",
       "failing_since": "2026-11-27T03:53Z",
-      "last_error": "requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='www.jobs.service.gov.uk', port=443): Read timed out. (read timeout=30)"
+      "last_error": "requests.exceptions.HTTPError: 403 Client Error: Forbidden for url: https://www.jobs.service.gov.uk/jobs/search?…"
     },
     "_python/nhs-ae.py": {
       "last_ok": "2026-11-13",
@@ -52,9 +52,9 @@
       "last_error": null
     },
     "_python/post-office.py": {
-      "last_ok": "2026-12-01",
-      "failing_since": "2026-12-02T03:50Z",
-      "last_error": "RuntimeError: All Overpass endpoints failed: HTTPSConnectionPool(host='overpass.openstreetmap.ru', port=443): Max retries exceeded with url: /api/interpreter (Caused by ConnectTimeoutError(<HTTPSConnection(host='overpass.openstreetmap.ru', port=443) at 0x7e9143c7bed0>, 'Connection to overpass.openst"
+      "last_ok": "2026-12-02",
+      "failing_since": null,
+      "last_error": null
     },
     "_python/roadworks.py": {
       "last_ok": "2026-12-02",
