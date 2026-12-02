@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T19:06:36+00:00",
+  "generated_at": "2026-12-02T19:11:35+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,28 +14,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-02T19:02",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "This service has been cancelled because of a fault with the signalling system",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-02T19:12",
-      "expected": "2026-12-02T19:31",
+      "expected": "2026-12-02T19:33",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -56,7 +36,7 @@
     },
     {
       "scheduled": "2026-12-02T19:15",
-      "expected": "2026-12-02T19:20",
+      "expected": "2026-12-02T19:22",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -138,7 +118,7 @@
     },
     {
       "scheduled": "2026-12-02T19:49",
-      "expected": null,
+      "expected": "2026-12-02T19:54",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -153,12 +133,33 @@
         "Great Malvern"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T19:52",
+      "expected": "2026-12-02T19:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-02T19:10",
-      "expected": "2026-12-02T19:30",
+      "expected": "2026-12-02T19:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -169,7 +170,7 @@
     },
     {
       "scheduled": "2026-12-02T19:14",
-      "expected": "2026-12-02T19:19",
+      "expected": "2026-12-02T19:21",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -180,8 +181,8 @@
     },
     {
       "scheduled": "2026-12-02T19:21",
-      "expected": "2026-12-02T19:21",
-      "status": "On time",
+      "expected": "2026-12-02T19:23",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -235,12 +236,23 @@
     },
     {
       "scheduled": "2026-12-02T19:47",
-      "expected": null,
+      "expected": "2026-12-02T19:53",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Great Malvern",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T19:51",
+      "expected": "2026-12-02T19:51",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
