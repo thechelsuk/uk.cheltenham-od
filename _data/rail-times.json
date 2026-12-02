@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:55:08+00:00",
+  "generated_at": "2026-12-02T12:00:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,7 +14,7 @@
   "departures": [
     {
       "scheduled": "2026-12-02T11:15",
-      "expected": "2026-12-02T11:57",
+      "expected": "2026-12-02T12:00",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -26,21 +26,6 @@
         "Chepstow",
         "Newport (South Wales)",
         "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T11:29",
-      "expected": "2026-12-02T11:55",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a passenger being taken ill on a train",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
       ],
       "mode": "train"
     },
@@ -61,26 +46,6 @@
         "Severn Tunnel Junction",
         "Newport (South Wales)",
         "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T11:40",
-      "expected": "2026-12-02T11:55",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "calling_at": [
-        "Birmingham New Street",
-        "Wolverhampton",
-        "Stafford",
-        "Stoke-on-Trent",
-        "Macclesfield",
-        "Stockport",
-        "Manchester Piccadilly"
       ],
       "mode": "train"
     },
@@ -187,7 +152,7 @@
     },
     {
       "scheduled": "2026-12-02T12:15",
-      "expected": "2026-12-02T12:35",
+      "expected": "2026-12-02T12:36",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -201,40 +166,37 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:29",
+      "expected": "2026-12-02T12:29",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-02T11:14",
-      "expected": "2026-12-02T11:56",
+      "expected": "2026-12-02T11:59",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Newport (South Wales)",
       "reason": "This service has been delayed by a passenger being taken ill on a train",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T11:27",
-      "expected": "2026-12-02T11:54",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a passenger being taken ill on a train",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-02T11:38",
-      "expected": "2026-12-02T11:53",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "This service has been delayed by a late running train being in front of this one",
       "mode": "train"
     },
     {
@@ -272,7 +234,7 @@
     },
     {
       "scheduled": "2026-12-02T12:14",
-      "expected": "2026-12-02T12:34",
+      "expected": "2026-12-02T12:35",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -288,6 +250,28 @@
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
+      "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:28",
+      "expected": "2026-12-02T12:28",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-02T12:32",
+      "expected": "2026-12-02T12:32",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
