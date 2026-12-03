@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:50:08+00:00",
+  "generated_at": "2026-12-03T14:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,32 +9,13 @@
     "crs": "CNM"
   },
   "messages": [
+    "Between London Paddington and Hayes & Harlington all lines are blocked. Train services running between stations may be cancelled, delayed by up to 15 minutes or revised. Latest information can be found in the Disruptions area of the National Rail website .",
     "Poor weather is affecting Transport for Wales services. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
     {
-      "scheduled": "2026-12-03T14:40",
-      "expected": "2026-12-03T14:49",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "",
-      "calling_at": [
-        "Birmingham New Street",
-        "Wolverhampton",
-        "Stafford",
-        "Stoke-on-Trent",
-        "Macclesfield",
-        "Stockport",
-        "Manchester Piccadilly"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-03T14:47",
-      "expected": null,
+      "expected": "2026-12-03T15:03",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -50,7 +31,7 @@
     },
     {
       "scheduled": "2026-12-03T14:52",
-      "expected": "2026-12-03T15:03",
+      "expected": "2026-12-03T15:04",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -180,34 +161,27 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-03T15:29",
+      "expected": "2026-12-03T15:29",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-03T14:31",
-      "expected": "2026-12-03T14:49",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "London Paddington",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by congestion",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-03T14:38",
-      "expected": "2026-12-03T14:46",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-03T14:45",
-      "expected": null,
+      "expected": "2026-12-03T15:02",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -218,7 +192,7 @@
     },
     {
       "scheduled": "2026-12-03T14:50",
-      "expected": "2026-12-03T15:02",
+      "expected": "2026-12-03T15:03",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -278,6 +252,28 @@
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
+      "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-03T15:28",
+      "expected": "2026-12-03T15:28",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-03T15:31",
+      "expected": "2026-12-03T15:31",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
