@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T11:25:08+00:00",
+  "generated_at": "2026-12-03T11:30:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,25 +12,6 @@
     "Poor weather is affecting Transport for Wales services. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-03T11:23",
-      "expected": "2026-12-03T11:26",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-03T11:29",
       "expected": "2026-12-03T11:32",
@@ -48,13 +29,13 @@
     },
     {
       "scheduled": "2026-12-03T11:40",
-      "expected": "2026-12-03T11:44",
+      "expected": "2026-12-03T11:46",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
       "destination": "Cardiff Central via Gloucester",
-      "reason": "",
+      "reason": "This service has been delayed by a speed restriction over defective track",
       "calling_at": [
         "Gloucester",
         "Lydney",
@@ -68,7 +49,7 @@
     },
     {
       "scheduled": "2026-12-03T11:40",
-      "expected": "2026-12-03T11:54",
+      "expected": "2026-12-03T11:58",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -104,7 +85,7 @@
     },
     {
       "scheduled": "2026-12-03T11:52",
-      "expected": "2026-12-03T12:21",
+      "expected": "2026-12-03T12:22",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -165,23 +146,49 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-03T12:12",
+      "expected": "2026-12-03T12:12",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Aberdeen via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Morpeth",
+        "Berwick-upon-Tweed",
+        "Edinburgh",
+        "Haymarket",
+        "Inverkeithing",
+        "Kirkcaldy",
+        "Markinch",
+        "Ladybank",
+        "Cupar",
+        "Leuchars",
+        "Dundee",
+        "Aberdeen"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-03T11:21",
-      "expected": "2026-12-03T11:25",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-03T11:26",
-      "expected": "2026-12-03T11:33",
+      "expected": "2026-12-03T11:35",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -203,18 +210,18 @@
     },
     {
       "scheduled": "2026-12-03T11:31",
-      "expected": "2026-12-03T11:33",
+      "expected": "2026-12-03T11:36",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by congestion",
       "mode": "train"
     },
     {
       "scheduled": "2026-12-03T11:38",
-      "expected": "2026-12-03T11:53",
+      "expected": "2026-12-03T11:57",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -236,7 +243,7 @@
     },
     {
       "scheduled": "2026-12-03T11:51",
-      "expected": "2026-12-03T12:20",
+      "expected": "2026-12-03T12:21",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -253,6 +260,17 @@
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-03T12:11",
+      "expected": "2026-12-03T12:11",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Aberdeen via Leeds",
       "reason": "",
       "mode": "train"
     }
