@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:35:08+00:00",
+  "generated_at": "2026-12-04T13:40:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,40 +11,8 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-04T12:52",
-      "expected": "2026-12-04T13:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth",
-        "Liskeard",
-        "Bodmin Parkway",
-        "Lostwithiel",
-        "Par",
-        "St Austell",
-        "Truro",
-        "Redruth",
-        "Camborne",
-        "Hayle",
-        "St Erth",
-        "Penzance"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-04T13:29",
-      "expected": "2026-12-04T13:36",
+      "expected": "2026-12-04T13:41",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -59,8 +27,8 @@
     },
     {
       "scheduled": "2026-12-04T13:40",
-      "expected": "2026-12-04T13:40",
-      "status": "On time",
+      "expected": "2026-12-04T13:44",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
@@ -206,23 +174,29 @@
         "Glasgow Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-04T14:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-04T12:50",
-      "expected": "2026-12-04T13:33",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-04T13:27",
-      "expected": "2026-12-04T13:35",
+      "expected": "2026-12-04T13:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -233,7 +207,7 @@
     },
     {
       "scheduled": "2026-12-04T13:31",
-      "expected": "2026-12-04T13:34",
+      "expected": "2026-12-04T13:38",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -244,8 +218,8 @@
     },
     {
       "scheduled": "2026-12-04T13:38",
-      "expected": "2026-12-04T13:38",
-      "status": "On time",
+      "expected": "2026-12-04T13:40",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -295,6 +269,17 @@
       "origin": "Plymouth",
       "destination": "Glasgow Central via Leeds",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-04T14:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
