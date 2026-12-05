@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:05:07+00:00",
+  "generated_at": "2026-12-05T17:10:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,27 +13,6 @@
     "Trains between Birmingham New Street and Redditch / Bromsgrove / Cheltenham Spa may be cancelled, delayed or revised. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-05T14:52",
-      "expected": "2026-12-05T17:04",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Glasgow Central",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-05T15:52",
       "expected": null,
@@ -119,8 +98,8 @@
     },
     {
       "scheduled": "2026-12-05T17:03",
-      "expected": "2026-12-05T17:03",
-      "status": "On time",
+      "expected": "2026-12-05T17:08",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
@@ -183,7 +162,7 @@
     },
     {
       "scheduled": "2026-12-05T17:23",
-      "expected": "2026-12-05T17:29",
+      "expected": "2026-12-05T17:33",
       "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
@@ -199,20 +178,24 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-05T14:50",
-      "expected": "2026-12-05T17:01",
+      "scheduled": "2026-12-05T17:29",
+      "expected": "2026-12-05T17:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Glasgow Central",
-      "destination": "Plymouth",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
       "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-05T15:50",
       "expected": null,
@@ -281,7 +264,7 @@
     },
     {
       "scheduled": "2026-12-05T17:22",
-      "expected": "2026-12-05T17:28",
+      "expected": "2026-12-05T17:32",
       "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
@@ -299,6 +282,17 @@
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by a passenger being taken ill on a train earlier today",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T17:27",
+      "expected": "2026-12-05T17:36",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
       "mode": "train"
     }
   ],
