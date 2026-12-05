@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T05:55:08+00:00",
+  "generated_at": "2026-12-05T06:00:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,24 +12,6 @@
     "CrossCountry trains between Cardiff Central and Nottingham may be cancelled. Further information can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-05T05:30",
-      "expected": null,
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Gloucester",
-      "destination": "Great Malvern",
-      "reason": "This service has been delayed by train crew being delayed",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street",
-        "Malvern Link",
-        "Great Malvern"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-05T06:02",
       "expected": "2026-12-05T06:02",
@@ -215,20 +197,30 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T07:29",
+      "expected": "2026-12-05T07:29",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Paignton",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Torquay",
+        "Paignton"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-05T05:28",
-      "expected": null,
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Gloucester",
-      "destination": "Great Malvern",
-      "reason": "This service has been delayed by train crew being delayed",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-05T06:01",
       "expected": "2026-12-05T06:01",
@@ -292,6 +284,17 @@
       "operator": "Great Western Railway",
       "origin": "Great Malvern",
       "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T07:27",
+      "expected": "2026-12-05T07:27",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Paignton",
       "reason": "",
       "mode": "train"
     },
