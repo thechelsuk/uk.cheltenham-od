@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:35:09+00:00",
+  "generated_at": "2026-12-05T18:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,7 +15,7 @@
   "departures": [
     {
       "scheduled": "2026-12-05T18:12",
-      "expected": "2026-12-05T18:37",
+      "expected": "2026-12-05T18:39",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -36,23 +36,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-05T18:29",
-      "expected": "2026-12-05T18:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Macclesfield",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-05T18:40",
-      "expected": "2026-12-05T19:11",
+      "expected": "2026-12-05T19:14",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -66,7 +51,7 @@
     },
     {
       "scheduled": "2026-12-05T18:40",
-      "expected": "2026-12-05T18:49",
+      "expected": "2026-12-05T18:50",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -166,8 +151,8 @@
     },
     {
       "scheduled": "2026-12-05T19:12",
-      "expected": "2026-12-05T19:12",
-      "status": "On time",
+      "expected": "2026-12-05T19:15",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -184,12 +169,28 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T19:15",
+      "expected": "2026-12-05T19:21",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-05T18:10",
-      "expected": "2026-12-05T18:36",
+      "expected": "2026-12-05T18:37",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -200,7 +201,7 @@
     },
     {
       "scheduled": "2026-12-05T18:25",
-      "expected": "2026-12-05T18:39",
+      "expected": "2026-12-05T18:40",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -210,19 +211,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-05T18:28",
-      "expected": "2026-12-05T18:33",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Macclesfield",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-05T18:38",
-      "expected": "2026-12-05T19:10",
+      "expected": "2026-12-05T19:13",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -266,12 +256,23 @@
     },
     {
       "scheduled": "2026-12-05T19:10",
-      "expected": "2026-12-05T19:12",
+      "expected": "2026-12-05T19:14",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T19:14",
+      "expected": "2026-12-05T19:20",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
