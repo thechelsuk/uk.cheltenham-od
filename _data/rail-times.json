@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:00:09+00:00",
+  "generated_at": "2026-12-05T16:05:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -53,7 +53,7 @@
     },
     {
       "scheduled": "2026-12-05T15:52",
-      "expected": "2026-12-05T16:36",
+      "expected": "2026-12-05T16:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -69,46 +69,6 @@
         "Newton Abbot",
         "Totnes",
         "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-05T15:59",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "University",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Long Eaton",
-        "Beeston",
-        "Nottingham"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-05T16:03",
-      "expected": "2026-12-05T16:03",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "Swindon",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon"
       ],
       "mode": "train"
     },
@@ -201,6 +161,26 @@
         "Paignton"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T16:40",
+      "expected": "2026-12-05T16:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -228,24 +208,13 @@
     },
     {
       "scheduled": "2026-12-05T15:50",
-      "expected": "2026-12-05T16:35",
+      "expected": "2026-12-05T16:39",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Plymouth",
       "reason": "This service has been delayed by a fault on a train",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-05T15:58",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     },
     {
@@ -283,13 +252,13 @@
     },
     {
       "scheduled": "2026-12-05T16:25",
-      "expected": "2026-12-05T16:39",
-      "status": "Delayed",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a passenger being taken ill on a train earlier today",
+      "reason": "This service has been cancelled because of trespassers on the railway earlier today",
       "mode": "train"
     },
     {
@@ -300,6 +269,28 @@
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Bristol Temple Meads",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T16:31",
+      "expected": "2026-12-05T16:31",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Swindon",
+      "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-05T16:38",
+      "expected": "2026-12-05T16:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "",
       "mode": "train"
     }
