@@ -7,7 +7,7 @@ Run manually, once — pi/fuel.py adds a row for each new day from then on.
 Running it again is safe: it takes the last snapshot of each day and replaces
 the row for that day, leaving days with no snapshot in git untouched.
 
-  python _python/local/fuel-history-backfill.py
+  python _python/backfill/backfill-fuel-history.py
 """
 import json
 import subprocess

@@ -26,7 +26,7 @@ monthly reminder issue asks for a run only after an election, by-election or
 change of councillor.
 
 Run from the repository root:
-    .venv/bin/python _python/local/ward-politics.py
+    .venv/bin/python _python/local/process-ward-politics.py
 """
 import json
 import os

@@ -12,7 +12,7 @@ Runs four times a day (refresh-4-times-daily.yml), before cheltenham-town-fc.py:
 downloads the current season's file to
 _data-sources/football/, rewrites that season and rebuilds the records from
 every season file. To rebuild every season from the local copies made by
-_python/local/football-data-download.py, run with --all.
+_python/backfill/backfill-football-results.py, run with --all.
 
 Match statistics, half-time scores and referees start in 2000-01, so the
 opponent and referee records start there too; 1999-2000 appears only in the

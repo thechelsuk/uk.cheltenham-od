@@ -32,7 +32,7 @@ Derive a value from what it has to fit, measured at the element's own font size,
 ## Headings
 
 - AP title case: capitalise the first and last word and every word of four or more letters ("From", "With", "Near"); keep articles, conjunctions and prepositions of three letters or fewer lower case ("a", "and", "of", "off", "on", "to"). "over" is the site's one exception and stays lower case.
-- `_python/local/x-heading-auditor.py _site` checks every heading against this rule, using `helper.title_case()`, which the jobs fetcher also uses for GOV.UK job titles.
+- `_python/tools/audit-headings.py _site` checks every heading against this rule, using `helper.title_case()`, which the jobs fetcher also uses for GOV.UK job titles.
 - Phrasal verbs keep their particle capitalised ("Back Up", "Add Up", "Turn On"), as AP does.
 - Other people's text keeps its own case: headlines quoted from other publishers (a heading that is wholly a link to their article), and registered names such as schools, care homes and football referees. The auditor skips them.
 - One `h1` per page, from the layout. Sections are `h2`, which take the accent underline; FAQ questions are `h3`.

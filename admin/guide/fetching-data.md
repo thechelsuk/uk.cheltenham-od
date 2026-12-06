@@ -60,7 +60,7 @@ What's already shared, so don't write your own:
 - `helper.ods_get()`, `helper.ods_address()`, `helper.geocode_postcodes()`: the NHS organisation directory and postcodes.io bulk lookups.
 - `helper.write_json(path, payload)`: writes the file (creating its folder) with 2-space indents and unescaped Unicode.
 
-Scripts in `_python/local/` and `_python/pi/` add the parent folder to the import path first: `sys.path.insert(0, str(Path(__file__).resolve().parents[1]))`, then `import config` and `import helper`. Offline tests for the shared code are in `_python/tests/`; run them with `.venv/bin/python -m pytest _python/tests` (`pip install -r _python/requirements-dev.txt` once).
+Scripts in `_python/local/` (manual refreshes, `process-<source>.py`), `_python/backfill/` (one-off history builds, `backfill-<source>.py`), `_python/tools/` (editorial and site tools) and `_python/pi/` add the parent folder to the import path first: `sys.path.insert(0, str(Path(__file__).resolve().parents[1]))`, then `import config` and `import helper`. Offline tests for the shared code are in `_python/tests/`; run them with `.venv/bin/python -m pytest _python/tests` (`pip install -r _python/requirements-dev.txt` once).
 
 Notes:
 

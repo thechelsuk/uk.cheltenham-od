@@ -13,7 +13,7 @@ exactly as pi/fuel.py does, through fuel.build_payload and
 fuel_history.summarise_snapshot. Running it again is safe: it replaces the
 same days' rows.
 
-  python _python/local/fuel-archive-backfill.py SNAPSHOT_DIR --from 2026-10-13 --to 2026-11-01
+  python _python/backfill/backfill-fuel-archive.py SNAPSHOT_DIR --from 2026-10-13 --to 2026-11-01
 
 SNAPSHOT_DIR holds the downloaded copies, one <commit>.csv each, so a rerun
 doesn't download them again. Keep it outside the repository.

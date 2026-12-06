@@ -93,7 +93,7 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 ### Ward Election Results and Councillors
 
 - **Download:** nothing. The script reads the council's modern.gov site itself, but only from your own machine, because the council's server refuses GitHub's runners.
-- **Run:** after a borough election, a by-election or a change of councillor. Add any new election to `ELECTIONS` in `ward-politics.py` (its ID is the "ID=" in its link on the council's [election results page](https://democracy.cheltenham.gov.uk/mgManageElectionResults.aspx)), run the script, then commit `_data/ward-politics.json`. Results already saved are kept, so only the new election is fetched.
+- **Run:** after a borough election, a by-election or a change of councillor. Add any new election to `ELECTIONS` in `process-ward-politics.py` (its ID is the "ID=" in its link on the council's [election results page](https://democracy.cheltenham.gov.uk/mgManageElectionResults.aspx)), run the script, then commit `_data/ward-politics.json`. Results already saved are kept, so only the new election is fetched.
 - **When it publishes:** borough elections in May, by-elections as they happen. Skip this item otherwise.
 - **Feeds:** the local elections page, the ward pages and the turnout analysis.
 
@@ -113,8 +113,8 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 
 ### COVID-19 History (UKHSA Data Dashboard)
 
-- **Download:** none. `process-covid.py` fetches everything from the UKHSA data dashboard API itself.
-- **Run:** `process-covid.py`, then commit `_data/covid.json`.
+- **Download:** none. `backfill-covid.py` fetches everything from the UKHSA data dashboard API itself.
+- **Run:** `backfill-covid.py`, then commit `_data/covid.json`.
 - **When it publishes:** never, for this page. It is a fixed record of February 2020 to December 2023 and is not in any workflow or the monthly reminder. Only re-run it if UKHSA revises figures for that period. The key dates in the timeline are hand-curated in `_data/covid-timeline.json`.
 - **Feeds:** `/cheltenham-covid-19`.
 
@@ -143,7 +143,7 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 ### Council Spending Before 2020 (Web Archive)
 
 - **Download:** none. The council's current site lists January 2020 onwards. April 2016 to December 2019 came once from the web archive's copies of its old "Payments to suppliers" pages, and the original files are in `uk.cheltenham-od.raw` under `sources/cbc-payments-to-suppliers/`.
-- **Run:** `council-spending-backfill.py <that folder>` only to rebuild those months. It reads February 2019 from the council's `.xls`, which needs `xlrd` from `requirements-dev.txt`.
+- **Run:** `backfill-council-spending.py <that folder>` only to rebuild those months. It reads February 2019 from the council's `.xls`, which needs `xlrd` from `requirements-dev.txt`.
 - **Feeds:** the yearly totals on `/cheltenham-council-spending`. Those years have no pages of their own.
 
 ## Analysis Posts and Their Sources
@@ -169,7 +169,7 @@ The dated events live in `admin/data-releases.json`, one entry per release or re
 To change the calendar, edit the JSON, then rebuild the file and import it again:
 
 ```bash
-python _python/local/release-calendar.py
+python _python/tools/release-calendar.py
 ```
 
 Every event keeps a stable ID made from its date and title, so importing again updates existing events rather than duplicating them. Before changing an event's date or title, for example when a housing release day is confirmed, give it an `id` field with its current ID (`YYYYMMDD-title-in-lowercase-with-hyphens`), so it moves rather than being copied. When an expected date is confirmed, change its `status` to `confirmed` and add the `time`. NHS England's current plan runs to the March 2027 release, so add the next A&E dates when the calendar is extended.

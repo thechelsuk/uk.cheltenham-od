@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-event_roundup.py
+event-roundup.py
 
 Pulls events from RSS feeds listed in /_data/event-sources.yml, filters to
 the next ~30 days, fuzzy-dedupes near-identical listings across feeds, lets
@@ -15,9 +15,9 @@ fetch_json_events() for the expected shape. A url ending in ".ics" or with an
 an iCalendar feed — see parse_ical_events().
 
 Usage:
-    python _python/event_roundup.py
-    python _python/event_roundup.py --days 45
-    python _python/event_roundup.py --sources _data/event-sources.yml --posts-dir _posts
+    python _python/tools/event-roundup.py
+    python _python/tools/event-roundup.py --days 45
+    python _python/tools/event-roundup.py --sources _data/event-sources.yml --posts-dir _posts
 
 Run from the repo root (or pass --sources / --posts-dir explicitly).
 """

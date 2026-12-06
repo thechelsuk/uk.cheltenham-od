@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:07:48.460062+00:00",
+  "generated_at": "2026-12-06T07:17:13.015147+00:00",
   "name": "Park",
   "slug": "park",
   "code": "E05015714",
@@ -644,25 +644,38 @@
     ]
   },
   "local_issues": {
-    "fix_my_street": [
+    "fix_my_street": [],
+    "planning": [
       {
-        "title": "Highways defect: Potholes",
-        "group": "Potholes & road surface",
-        "published": "2026-12-02",
-        "url": "https://www.fixmystreet.com/report/10444513",
-        "lat": 51.8909244,
-        "lon": -2.09424709999999
+        "ref": "26/01911/FUL",
+        "address": "18 Merestones Drive Cheltenham Gloucestershire GL50 2SS",
+        "description": "Ground floor link extension, conversion of existing garage to annexe, internal alterations to existing dwelling and garden landscaping.",
+        "status": "Pending Consideration",
+        "received": "2026-12-02",
+        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TPEOV5ELMQO00&activeTab=summary",
+        "lat": 51.88386,
+        "lon": -2.092261
       },
       {
-        "title": "Highways defect: other CW6",
-        "group": "Potholes & road surface",
-        "published": "2026-12-02",
-        "url": "https://www.fixmystreet.com/report/10444331",
-        "lat": 51.8922505,
-        "lon": -2.09012709999999
-      }
-    ],
-    "planning": [
+        "ref": "26/01905/DISCON",
+        "address": "The Lypiatts Lansdown Road Cheltenham Gloucestershire GL50 2JA",
+        "description": "Discharge of Conditions 5 (cycle store) and 7 (replacement trees) of planning permission 19/01442/FUL.",
+        "status": "Pending Consideration",
+        "received": "2026-12-01",
+        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TPCX1TEL08300&activeTab=summary",
+        "lat": 51.893483,
+        "lon": -2.08811
+      },
+      {
+        "ref": "26/01907/CONDIT",
+        "address": "52 Bournside Road Cheltenham Gloucestershire GL51 3AH",
+        "description": "Variation of Condition 2 (approved plans) of granted permission 24/01363/FUL.",
+        "status": "Pending Consideration",
+        "received": "2026-12-01",
+        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TPD4J2EL0M300&activeTab=summary",
+        "lat": 51.888685,
+        "lon": -2.095976
+      },
       {
         "ref": "26/01899/FUL",
         "address": "36 St Stephens Road Cheltenham Gloucestershire GL51 3AA",
@@ -1232,16 +1245,6 @@
         "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TJJI4OELLJ800&activeTab=summary",
         "lat": 51.887789,
         "lon": -2.092022
-      },
-      {
-        "ref": "26/01267/CACN",
-        "address": "44 Gratton Road Cheltenham Gloucestershire GL50 2BY",
-        "description": "T1 Cherry Plum - complete removal by sectional dismantling to ground level. Over mature specimen located within striking distance of static infrastructure and pedestrian right of way. With a history of heavy pruning works. Stem base and buttress roots are severely decayed (75%). Probed around stem base to 500mm, with fungal fruiting bodies. Primary limbs have been colonised by fungal fruiting bodies (Pomaceus sp).",
-        "status": "No objection",
-        "received": "2026-08-07",
-        "url": "https://publicaccess.cheltenham.gov.uk/online-applications/applicationDetails.do?keyVal=TJEBY5ELLIN00&activeTab=summary",
-        "lat": 51.887518,
-        "lon": -2.081545
       }
     ],
     "serious_collisions": [
@@ -2115,18 +2118,8 @@
       "group": "Everyday Services",
       "label": "Parcel Pick-up Points",
       "mode": "nearest",
-      "in_ward": 1,
+      "in_ward": 0,
       "items": [
-        {
-          "name": "University Of Gloucestershire The Park",
-          "address": "The Park",
-          "postcode": "GL50 2RH",
-          "detail": "InPost locker",
-          "lat": 51.8883,
-          "lon": -2.08908,
-          "in_ward": true,
-          "distance_miles": 0.07
-        },
         {
           "name": "Bath Road Post Office",
           "address": "170 Bath Road",
@@ -2136,16 +2129,6 @@
           "lon": -2.07865,
           "in_ward": false,
           "distance_miles": 0.4
-        },
-        {
-          "name": "Midcounties Co Op",
-          "address": "Salisbury Avenue",
-          "postcode": "GL51 3BY",
-          "detail": "InPost locker",
-          "lat": 51.88275,
-          "lon": -2.10043,
-          "in_ward": false,
-          "distance_miles": 0.68
         },
         {
           "name": "Post Office Salisbury Avenue",
@@ -2176,6 +2159,16 @@
           "lon": -2.074432,
           "in_ward": false,
           "distance_miles": 0.75
+        },
+        {
+          "name": "YEEP! MFG Morrisons Caenarvon Road",
+          "address": "Caernarvon Road",
+          "postcode": "GL51 3BW",
+          "detail": "DPD Pickup",
+          "lat": 51.88097,
+          "lon": -2.106591,
+          "in_ward": false,
+          "distance_miles": 0.97
         }
       ]
     },

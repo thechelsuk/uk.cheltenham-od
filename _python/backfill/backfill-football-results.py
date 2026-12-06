@@ -6,7 +6,7 @@ asking the site again.
 
 Run manually, once, before building the history:
 
-  python _python/local/football-data-download.py
+  python _python/backfill/backfill-football-results.py
   python _python/ctfc-results.py --all
 
 Files already downloaded are skipped, so re-running only fetches what is

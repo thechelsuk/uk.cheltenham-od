@@ -34,7 +34,7 @@ Record every figure, its `_data` file and field, and whether it matched, in a fa
 
 ## 2. Build the Chart and Data
 
-Charts come from `_python/local/build-findings.py`. Each chart has a small builder function that reads `_data`, writes the CSV with `write_csv()` and draws with the shared helpers:
+Charts come from `_python/tools/build-findings.py`. Each chart has a small builder function that reads `_data`, writes the CSV with `write_csv()` and draws with the shared helpers:
 
 - `hbars()`: horizontal bars, one per row, for rankings by category
 - `vbars()`: vertical bars, optionally stacked, for counts by year or band
@@ -45,8 +45,8 @@ Charts come from `_python/local/build-findings.py`. Each chart has a small build
 Mark the series the finding is about with the `s1` class and everything else with `mute`. Use `s2` for a comparison group: it is hatched as well as coloured, so the chart never relies on colour alone. Add the function to the `BUILDERS` list at the bottom of the script, keyed by the chart's slug, then build it:
 
 ```bash
-python _python/local/build-findings.py --list
-python _python/local/build-findings.py <slug>
+python _python/tools/build-findings.py --list
+python _python/tools/build-findings.py <slug>
 ```
 
 This writes `assets/findings/<slug>.csv`, `.svg`, `.png` (2x, for newsroom systems that will not take SVG) and `<slug>-social.png` (1200 x 630). PNGs need `rsvg-convert` (`brew install librsvg`). Open the PNG and check for overlapping labels before going on.

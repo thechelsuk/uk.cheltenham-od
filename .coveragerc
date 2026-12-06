@@ -2,12 +2,14 @@
 #   .venv/bin/python -m pytest -q _python/tests --cov --cov-report=term --cov-report=html
 # then open htmlcov/index.html.
 [run]
-# source_dirs (not source), listing _python/pi and _python/local too: they have no
+# source_dirs (not source), listing every _python subfolder too: they have no
 # __init__.py, so they would otherwise be missing until a test imports them.
 source_dirs =
     _python
     _python/pi
     _python/local
+    _python/backfill
+    _python/tools
 omit =
     _python/tests/*
 

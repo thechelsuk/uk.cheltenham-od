@@ -1,4 +1,4 @@
-"""Offline tests for local/fuel-archive-backfill.py, which rebuilds days of the
+"""Offline tests for backfill/backfill-fuel-archive.py, which rebuilds days of the
 fuel price history from copies of the official Fuel Finder CSV kept in
 matthewgall/fuelfinder-archive.
 
@@ -13,7 +13,7 @@ from datetime import date
 
 SPEC = importlib.util.spec_from_file_location(
     "fuel_archive_backfill",
-    pathlib.Path(__file__).resolve().parents[1] / "local" / "fuel-archive-backfill.py",
+    pathlib.Path(__file__).resolve().parents[1] / "backfill" / "backfill-fuel-archive.py",
 )
 assert SPEC is not None and SPEC.loader is not None
 backfill = importlib.util.module_from_spec(SPEC)

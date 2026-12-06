@@ -1,5 +1,5 @@
 """The daily fuel price history around Cheltenham, shared by pi/fuel.py (which
-adds today's row on every run) and local/fuel-history-backfill.py (which
+adds today's row on every run) and backfill/backfill-fuel-history.py (which
 rebuilds past days from the git history of _data/fuel-prices.json).
 
 Each row summarises one day's prices as last checked that day: the cheapest,

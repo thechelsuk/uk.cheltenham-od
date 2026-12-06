@@ -6,7 +6,7 @@
   Council Tax Listings and Bedspaces (MHCLG Live Table 124)
 - Total number of properties by year (VOA Council Tax stock of properties,
   CTSOP1.1) — the 1993-2024 run is a one-off backfill kept in
-  _data/council-tax-stock-history.json (see local/council-tax-stock-history-backfill.py);
+  _data/council-tax-stock-history.json (see backfill/backfill-council-tax-stock-history.py);
   this script fetches the latest single-year snapshot and saves its year into
   that file too, so each year stays once the next release replaces it
 

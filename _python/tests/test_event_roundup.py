@@ -1,4 +1,4 @@
-"""Offline tests for local/event-roundup.py's local JSON sources.
+"""Offline tests for tools/event-roundup.py's local JSON sources.
 
 Run from the repository root:
     .venv/bin/python -m pytest _python/tests
@@ -10,7 +10,7 @@ import sys
 from datetime import date
 
 SPEC = importlib.util.spec_from_file_location(
-    "event_roundup", pathlib.Path(__file__).resolve().parents[1] / "local" / "event-roundup.py"
+    "event_roundup", pathlib.Path(__file__).resolve().parents[1] / "tools" / "event-roundup.py"
 )
 assert SPEC is not None and SPEC.loader is not None
 roundup = importlib.util.module_from_spec(SPEC)

@@ -8,7 +8,7 @@ The council publishes one CSV a month, about six weeks after the month ends,
 so this runs weekly. Months already kept are read from disk; only months that
 are new on the council's page, and the latest three (which the council
 sometimes reissues), are downloaded. April 2016 to December 2019 came from the
-web archive once, through _python/local/council-spending-backfill.py.
+web archive once, through _python/backfill/backfill-council-spending.py.
 """
 import collections
 import csv

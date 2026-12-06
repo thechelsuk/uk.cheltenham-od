@@ -7,7 +7,7 @@ requirement) has since gone offline, so this reads chrismytton's mirror of
 the original CSVs on GitHub. Run manually, not on a schedule, since these are
 historical snapshots rather than a live feed; the data will not change again:
 
-  python _python/local/council-land-and-assets.py"""
+  python _python/local/process-council-land-and-assets.py"""
 import sys
 import csv
 import io

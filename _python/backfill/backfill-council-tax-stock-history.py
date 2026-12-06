@@ -2,7 +2,7 @@
 """One-off backfill for Cheltenham's historical Council Tax stock of
 properties total (1993-2024), written to _data/council-tax-stock-history.json.
 
-Run manually with `python _python/local/council-tax-stock-history-backfill.py`.
+Run manually with `python _python/backfill/backfill-council-tax-stock-history.py`.
 This is NOT part of any scheduled workflow. The VOA's CTSOP1.1 time-series
 archive is a ~130MB zip of one ~4MB CSV per year for the whole of England and
 Wales, which is too heavy to re-download on every scheduled run just to read

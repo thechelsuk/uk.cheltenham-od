@@ -253,7 +253,7 @@ def test_write_json_creates_the_folder_and_keeps_unicode(tmp_path):
 # --- every script can reach helper and config ------------------------------
 
 PYTHON_DIR = pathlib.Path(__file__).resolve().parents[1]
-SCRIPTS = sorted(p for folder in ("", "local", "pi") for p in (PYTHON_DIR / folder).glob("*.py"))
+SCRIPTS = sorted(p for folder in ("", "local", "backfill", "tools", "pi") for p in (PYTHON_DIR / folder).glob("*.py"))
 SUBFOLDER_SCRIPTS = [p for p in SCRIPTS if p.parent != PYTHON_DIR]
 
 
@@ -264,7 +264,7 @@ def test_script_compiles(script):
 
 @pytest.mark.parametrize("script", SUBFOLDER_SCRIPTS, ids=lambda p: str(p.relative_to(PYTHON_DIR)))
 def test_subfolder_script_puts_python_dir_on_the_path_before_importing_helper(script):
-    """_python/local and _python/pi scripts import helper/config from the
+    """Scripts in _python's subfolders import helper/config from the
     parent folder, so they must add it to sys.path before those imports."""
     tree = ast.parse(script.read_text())
     lines = [n.lineno for n in ast.walk(tree)
@@ -278,9 +278,9 @@ def test_subfolder_script_puts_python_dir_on_the_path_before_importing_helper(sc
     assert inserts and min(inserts) < min(lines), "sys.path.insert(0, <_python>) must come before import helper/config"
 
 
-@pytest.mark.parametrize("folder", ["local", "pi"])
+@pytest.mark.parametrize("folder", ["local", "backfill", "tools", "pi"])
 def test_helper_and_config_import_from_a_subfolder(folder):
-    """As a local or Pi script sees it: _python on the path, run from elsewhere."""
+    """As a script in a subfolder sees it: _python on the path, run from elsewhere."""
     code = f"import sys; sys.path.insert(0, {str(PYTHON_DIR)!r}); import helper, config; print(config.CENTRE)"
     result = subprocess.run([sys.executable, "-c", code], cwd=PYTHON_DIR / folder, capture_output=True, text=True)
     assert result.returncode == 0, result.stderr

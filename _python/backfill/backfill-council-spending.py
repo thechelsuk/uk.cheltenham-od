@@ -13,7 +13,7 @@ Each month is read exactly as council-spending.py reads a current month, and
 the yearly index is rebuilt afterwards. Running it again is safe: it rewrites
 the same months.
 
-  python _python/local/council-spending-backfill.py ../uk.cheltenham-od.raw/sources/cbc-payments-to-suppliers
+  python _python/backfill/backfill-council-spending.py ../uk.cheltenham-od.raw/sources/cbc-payments-to-suppliers
 """
 import argparse
 import importlib.util

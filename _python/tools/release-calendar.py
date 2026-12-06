@@ -10,7 +10,7 @@ needs refreshing before it publishes. Each event keeps a stable UID (its
 instead of duplicating them.
 
 Usage:
-    python _python/local/release-calendar.py
+    python _python/tools/release-calendar.py
 
 Then import admin/data-releases.ics into your calendar. The process for each
 source is in admin/guide/data-releases.md.

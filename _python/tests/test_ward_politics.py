@@ -1,4 +1,4 @@
-"""Offline tests for ward-politics.py: election results already saved are
+"""Offline tests for process-ward-politics.py: election results already saved are
 reused (they never change), so only a new election is scraped.
 
 Run from the repository root:
@@ -11,7 +11,7 @@ import pathlib
 import pytest
 
 SPEC = importlib.util.spec_from_file_location(
-    "ward_politics", pathlib.Path(__file__).resolve().parents[1] / "local" / "ward-politics.py")
+    "ward_politics", pathlib.Path(__file__).resolve().parents[1] / "local" / "process-ward-politics.py")
 assert SPEC is not None and SPEC.loader is not None
 wp = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(wp)

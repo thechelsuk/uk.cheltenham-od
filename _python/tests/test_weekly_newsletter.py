@@ -1,4 +1,4 @@
-"""Offline tests for the weekly newsletter draft (local/weekly-newsletter.py).
+"""Offline tests for the weekly newsletter draft (tools/weekly-newsletter.py).
 The issue is pasted into Buttondown, so every link has to work off the site.
 
 Run from the repository root:
@@ -9,7 +9,7 @@ import pathlib
 import pytest
 
 SPEC = importlib.util.spec_from_file_location(
-    "weekly_newsletter", pathlib.Path(__file__).resolve().parents[1] / "local" / "weekly-newsletter.py"
+    "weekly_newsletter", pathlib.Path(__file__).resolve().parents[1] / "tools" / "weekly-newsletter.py"
 )
 assert SPEC is not None and SPEC.loader is not None
 newsletter = importlib.util.module_from_spec(SPEC)

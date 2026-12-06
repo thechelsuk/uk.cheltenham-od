@@ -21,7 +21,7 @@ _python/ofsted.py keeps any outcome already in _data/ofsted.json, so the
 filled-in grades survive its monthly runs. Inspections before September 2005
 had no single overall grade and stay blank.
 
-Needs openpyxl: uv run --with openpyxl python _python/local/ofsted-backfill.py
+Needs openpyxl: uv run --with openpyxl python _python/backfill/backfill-ofsted.py
 """
 import csv
 import io

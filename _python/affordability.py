@@ -9,7 +9,7 @@ offer one borrower. Sales are every Land Registry price-paid record in Cheltenha
 excluding the "other" property type, the same as house-summary.py.
 
 Two scripts add to the one file, and neither removes the other's years:
-  - _python/local/process-land-registry-history.py writes 2008 to 2022, from the full Land Registry
+  - _python/backfill/backfill-house-price-history.py writes 2008 to 2022, from the full Land Registry
     files that only exist on the owner's machine.
   - this script, run monthly, adds each complete year from 2023 from the sales in
     _data/cheltenham-house-prices.json. That feed only holds the last 48 months, so a year

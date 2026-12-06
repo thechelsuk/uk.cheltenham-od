@@ -233,7 +233,7 @@ def period_label(year: int, start_month: int, end_month: int) -> str:
 
 
 def load_history_years() -> dict[int, dict]:
-    """The history file's yearly figures (see _python/local/process-land-registry-history.py),
+    """The history file's yearly figures (see _python/backfill/backfill-house-price-history.py),
     keyed by year - empty if there is no history file."""
     if not HISTORY_DATA_PATH.exists():
         return {}
@@ -271,7 +271,7 @@ def build_by_year(transactions: list[dict]) -> list[dict]:
 
 def build_overall_since_history(transactions: list[dict]) -> dict | None:
     """Every sale since the first year of the history file (see
-    _python/local/process-land-registry-history.py): its yearly figures up to
+    _python/backfill/backfill-house-price-history.py): its yearly figures up to
     its last year, plus every live transaction after that. None if there is no
     history file, so the page falls back gracefully."""
     if not HISTORY_DATA_PATH.exists():

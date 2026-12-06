@@ -6,13 +6,13 @@ Run manually — not part of any scheduled workflow, since the gitignored
 input file only exists locally. The 1995-2022 figures never change, so run
 this once; the scheduled land-registry.py fetcher covers 2022 onwards.
 
-  python _python/local/process-land-registry-history.py --download
+  python _python/backfill/backfill-house-price-history.py --download
       Streams HM Land Registry's yearly Price Paid Data files (1995-2022,
       ~150MB each), keeps only the Cheltenham rows and saves them to
       _data-sources/pp-cheltenham-1995-2022.csv. The complete files are not
       kept — only the few tens of MB of Cheltenham rows.
 
-  python _python/local/process-land-registry-history.py
+  python _python/backfill/backfill-house-price-history.py
       Summarises that file into _data/cheltenham-house-price-history.json.
 
 The area matches land-registry.py exactly: Town/City of CHELTENHAM with a

@@ -7,7 +7,7 @@ free testing ended in April 2022, ONS stopped publishing weekly COVID-19 deaths
 by local area at the end of 2023, and the page stops there. Run it again only if
 UKHSA revises the figures for that period:
 
-  python _python/local/process-covid.py
+  python _python/backfill/backfill-covid.py
 
 Cases, tests, positivity and deaths are for Cheltenham borough (lower tier
 local authority E07000078). Hospital admissions and occupied beds are for

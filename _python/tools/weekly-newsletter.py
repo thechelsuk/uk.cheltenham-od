@@ -8,7 +8,7 @@ Monday at 08:45. Every section (weather, roadworks, title, front matter) is
 anchored to that one issue date. Most sections read data the site's own fetchers already
 maintain (weather, roadworks, the news archive) plus the hand-picked venue
 shortlist in newsletter-venues.json. "What's On" reuses
-_python/local/event-roundup.py's own fetch/dedupe/review pipeline (loaded
+_python/tools/event-roundup.py's own fetch/dedupe/review pipeline (loaded
 directly, not reimplemented — it already does real text-based event-date
 extraction, fuzzy deduplication across feeds and a proper terminal checkbox
 review) to fetch _data/event-sources.yml live and ask you which events to
@@ -64,11 +64,11 @@ PUBLISH_TIME = time(8, 45)               # issues go out at 08:45 on their issue
 
 
 def load_event_roundup():
-    """_python/local/event-roundup.py, imported by path — its filename has a hyphen, so it can't
+    """_python/tools/event-roundup.py, imported by path — its filename has a hyphen, so it can't
     be a normal `import`."""
     import sys
 
-    path = ROOT / "_python" / "local" / "event-roundup.py"
+    path = ROOT / "_python" / "tools" / "event-roundup.py"
     spec = importlib.util.spec_from_file_location("event_roundup", path)
     module = importlib.util.module_from_spec(spec)
     # dataclasses looks itself up via sys.modules[cls.__module__] while the class body runs, so

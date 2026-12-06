@@ -1,5 +1,5 @@
 """Offline tests for the one-off COVID-19 history generator
-(local/process-covid.py).
+(backfill/backfill-covid.py).
 
 Run from the repository root:
     .venv/bin/python -m pytest _python/tests
@@ -8,7 +8,7 @@ import importlib.util
 import pathlib
 
 SPEC = importlib.util.spec_from_file_location(
-    "process_covid", pathlib.Path(__file__).resolve().parents[1] / "local" / "process-covid.py"
+    "process_covid", pathlib.Path(__file__).resolve().parents[1] / "backfill" / "backfill-covid.py"
 )
 covid = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(covid)

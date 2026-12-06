@@ -13,9 +13,9 @@ Outputs: assets/findings/<slug>.csv, .svg and .png (the PNG is a 2x render
          rsvg-convert, from `brew install librsvg`.
 
 Usage:
-    python _python/local/build-findings.py --list
-    python _python/local/build-findings.py <slug> [<slug> ...]
-    python _python/local/build-findings.py <slug> --force   # refresh a chart
+    python _python/tools/build-findings.py --list
+    python _python/tools/build-findings.py <slug> [<slug> ...]
+    python _python/tools/build-findings.py <slug> --force   # refresh a chart
 
 Charts are frozen snapshots that match their post's text, so existing ones
 are never replaced without --force. Only use --force when the post's figures
