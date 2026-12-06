@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:00:08+00:00",
+  "generated_at": "2026-12-06T15:05:40+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,27 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-06T14:52",
-      "expected": "2026-12-06T15:01",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-06T14:59",
       "expected": "2026-12-06T15:08",
@@ -53,8 +32,8 @@
     },
     {
       "scheduled": "2026-12-06T15:00",
-      "expected": "2026-12-06T15:00",
-      "status": "On time",
+      "expected": "2026-12-06T15:07",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
@@ -71,7 +50,7 @@
     },
     {
       "scheduled": "2026-12-06T15:11",
-      "expected": "2026-12-06T15:14",
+      "expected": "2026-12-06T15:13",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -98,7 +77,7 @@
     },
     {
       "scheduled": "2026-12-06T15:26",
-      "expected": "2026-12-06T15:31",
+      "expected": "2026-12-06T15:30",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -184,20 +163,29 @@
         "Swindon"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T16:09",
+      "expected": "2026-12-06T16:09",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Transport for Wales",
+      "origin": "Cheltenham Spa",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-06T14:50",
-      "expected": "2026-12-06T15:00",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-06T14:58",
       "expected": "2026-12-06T15:07",
@@ -211,7 +199,7 @@
     },
     {
       "scheduled": "2026-12-06T15:08",
-      "expected": "2026-12-06T15:13",
+      "expected": "2026-12-06T15:12",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -222,7 +210,7 @@
     },
     {
       "scheduled": "2026-12-06T15:21",
-      "expected": "2026-12-06T15:30",
+      "expected": "2026-12-06T15:29",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
