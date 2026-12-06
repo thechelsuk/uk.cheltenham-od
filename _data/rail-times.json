@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:00:08+00:00",
+  "generated_at": "2026-12-06T21:05:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,7 +12,7 @@
   "departures": [
     {
       "scheduled": "2026-12-06T20:59",
-      "expected": "2026-12-06T21:04",
+      "expected": "2026-12-06T21:05",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -29,24 +29,6 @@
         "Narborough",
         "South Wigston",
         "Leicester"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-06T21:00",
-      "expected": "2026-12-06T21:00",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "Swindon",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon"
       ],
       "mode": "train"
     },
@@ -151,12 +133,27 @@
         "Bristol Temple Meads"
       ],
       "mode": "bus"
+    },
+    {
+      "scheduled": "2026-12-06T22:52",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-06T20:58",
-      "expected": "2026-12-06T21:03",
+      "expected": "2026-12-06T21:04",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -229,6 +226,17 @@
       "origin": "Bristol Temple Meads",
       "destination": "Birmingham New Street",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T22:50",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     },
     {
