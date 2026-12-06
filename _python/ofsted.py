@@ -66,6 +66,23 @@ CARD_AREAS = (
     ("Post-16 provision", "Post-16 provision (where applicable)"),
     ("Leadership and governance", "Leadership and governance"),
 )
+# Ofsted renamed this column in October 2026 (it dropped "the").
+UNGRADED_URN_COLUMNS = ("URN at time of ungraded inspection", "URN at time of the ungraded inspection")
+# Every MI column mi_summary() reads, each as a tuple of the names it has had.
+MI_COLUMNS = (
+    ("URN",),
+    ("Inspection start date",),
+    ("Publication date",),
+    ("Safeguarding standards",),
+    *((key,) for _, key in CARD_AREAS),
+    *((key,) for _, key in OEIF_AREAS),
+    ("Inspection start date of latest OEIF graded inspection",),
+    ("Latest OEIF overall effectiveness",),
+    ("URN at time of latest OEIF graded inspection",),
+    ("Ungraded inspection overall outcome",),
+    ("Date of latest ungraded inspection",),
+    UNGRADED_URN_COLUMNS,
+)
 # Single-word overall grades, as the reports site and the MI word them
 # ("Satisfactory" was the third grade until 2012).
 OVERALL_GRADES = ("Outstanding", "Good", "Satisfactory", "Requires improvement", "Inadequate")
@@ -91,9 +108,14 @@ def mi_date(text):
     return datetime.strptime(text, "%d/%m/%Y").date().isoformat()
 
 
-def mi_value(row, key):
-    value = (row.get(key) or "").strip()
-    return None if value in ("", "NULL", "Not applicable", "9") else value
+def mi_value(row, *keys):
+    """The first real value under any of the column names given: Ofsted
+    sometimes renames a column between monthly files."""
+    for key in keys:
+        value = (row.get(key) or "").strip()
+        if value not in ("", "NULL", "Not applicable", "9"):
+            return value
+    return None
 
 
 # --- Management information ---------------------------------------------------
@@ -113,10 +135,21 @@ def latest_mi_url():
     return max(matches, key=as_at)
 
 
+def check_mi_columns(fieldnames):
+    """Fail loudly if Ofsted renames or drops a column the summary reads,
+    rather than writing blanks for every school."""
+    present = set(fieldnames or [])
+    missing = [names[0] for names in MI_COLUMNS if not present.intersection(names)]
+    if missing:
+        raise ValueError(f"Ofsted MI file is missing columns {missing}: check for a rename")
+
+
 def load_mi(urns):
     attachment = latest_mi_url()
     text = helper.get(attachment["url"], timeout=120).content.decode("latin-1")
-    rows = {row["URN"]: row for row in csv.DictReader(io.StringIO(text)) if row["URN"] in urns}
+    reader = csv.DictReader(io.StringIO(text))
+    check_mi_columns(reader.fieldnames)
+    rows = {row["URN"]: row for row in reader if row["URN"] in urns}
     return attachment["title"], rows
 
 
@@ -164,7 +197,7 @@ def mi_summary(row):
         ungraded = {
             "date": mi_date(row.get("Date of latest ungraded inspection")),
             "outcome": ungraded_outcome(mi_value(row, "Ungraded inspection overall outcome")),
-            "urn": mi_value(row, "URN at time of the ungraded inspection"),
+            "urn": mi_value(row, *UNGRADED_URN_COLUMNS),
         }
 
     return report_card, graded, ungraded

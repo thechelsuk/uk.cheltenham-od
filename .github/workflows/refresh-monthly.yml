@@ -53,7 +53,6 @@ jobs:
                   python _python/fetch_status.py refresh-monthly _python/economy.py || echo "::warning::economy.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-monthly _python/parkrun.py || echo "::warning::parkrun.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-monthly _python/listed-buildings.py || echo "::warning::listed-buildings.py failed, continuing with other scripts"
-                  python _python/fetch_status.py refresh-monthly _python/ward-politics.py || echo "::warning::ward-politics.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-monthly _python/water-quality.py || echo "::warning::water-quality.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-monthly _python/council-tax.py || echo "::warning::council-tax.py failed, continuing with other scripts"
                   python _python/fetch_status.py refresh-monthly _python/housing-supply.py || echo "::warning::housing-supply.py failed, continuing with other scripts"

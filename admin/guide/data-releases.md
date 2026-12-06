@@ -90,6 +90,13 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 - **When it publishes:** a few weeks after a general election. Skip this item otherwise.
 - **Feeds:** the party history page.
 
+### Ward Election Results and Councillors
+
+- **Download:** nothing. The script reads the council's modern.gov site itself, but only from your own machine, because the council's server refuses GitHub's runners.
+- **Run:** after a borough election, a by-election or a change of councillor. Add any new election to `ELECTIONS` in `ward-politics.py` (its ID is the "ID=" in its link on the council's [election results page](https://democracy.cheltenham.gov.uk/mgManageElectionResults.aspx)), run the script, then commit `_data/ward-politics.json`. Results already saved are kept, so only the new election is fetched.
+- **When it publishes:** borough elections in May, by-elections as they happen. Skip this item otherwise.
+- **Feeds:** the local elections page, the ward pages and the turnout analysis.
+
 ### Flood Zones
 
 - **Download:** nothing. The script fetches the Environment Agency's latest Flood Zone 2 and 3 outlines itself.

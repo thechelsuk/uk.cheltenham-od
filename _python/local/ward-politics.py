@@ -18,23 +18,32 @@ The council elects by halves, so most ward contests after 2024 are for one seat.
 Results already saved in the output are reused: only an election not yet in
 the file is scraped (see saved_results). The results pages are HTML, not an API, so the parser is deliberately strict
 and fails loudly if a page's tables change shape. Requests are spaced out to be
-kind to the council's server. Councillors change rarely and elections happen
-in May, so a monthly refresh is plenty.
+kind to the council's server.
+
+Run it by hand from your own machine: the council's server refuses GitHub's
+runners (403). Councillors change rarely and elections happen in May, so the
+monthly reminder issue asks for a run only after an election, by-election or
+change of councillor.
+
+Run from the repository root:
+    .venv/bin/python _python/local/ward-politics.py
 """
 import json
 import os
 import pathlib
 import re
+import sys
 import time
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 from bs4 import BeautifulSoup
 
-import helper
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+import helper  # noqa: E402
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(HERE, "..", "_data", "ward-politics.json")
+OUT = os.path.join(HERE, "..", "..", "_data", "ward-politics.json")
 
 BASE = "https://democracy.cheltenham.gov.uk/"
 RESULTS_INDEX = BASE + "mgManageElectionResults.aspx"

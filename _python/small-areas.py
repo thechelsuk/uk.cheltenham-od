@@ -29,7 +29,10 @@ WARD_TYPE = "TYPE182"
 FIRST_YEAR = 2021  # the dataset is 2021-census based
 
 ARCGIS = "https://services1.arcgis.com/ESMARspQHYMw9BZ9/arcgis/rest/services"
-BOUNDARIES_URL = f"{ARCGIS}/Lower_layer_Super_Output_Areas_December_2021_Boundaries_EW_BGC_V5/FeatureServer/0/query"
+# The full-extent layer, simplified by ArcGIS to about 20 metres (the detail of
+# the generalised BGC layer, which ONS no longer serves without a token).
+BOUNDARIES_URL = f"{ARCGIS}/LSOA_2021_EW_BFE_V10_RUC/FeatureServer/3/query"
+SIMPLIFY_DEGREES = 0.0002
 LOOKUP_URL = f"{ARCGIS}/LSOA21_WD25_LAD25_EW_LU_v2/FeatureServer/0/query"
 
 SOURCE_URL = "https://www.nomisweb.co.uk/datasets/pestoa2021"
@@ -78,6 +81,7 @@ def fetch_boundaries(codes):
 	payload = arcgis_query(
 		BOUNDARIES_URL, where=f"LSOA21CD IN ({quoted})",
 		outFields="LSOA21CD", outSR=4326, returnGeometry="true",
+		maxAllowableOffset=SIMPLIFY_DEGREES,
 	)
 	boundaries = {}
 	for feature in payload["features"]:
