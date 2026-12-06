@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:50:39+00:00",
+  "generated_at": "2026-12-06T20:55:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,29 +11,8 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-06T20:52",
-      "expected": "2026-12-06T20:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-06T20:59",
-      "expected": "2026-12-06T21:01",
+      "expected": "2026-12-06T21:03",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -142,23 +121,42 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T22:50",
+      "expected": "2026-12-06T22:50",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T22:50",
+      "expected": "2026-12-06T22:50",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "bus"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-06T20:50",
-      "expected": "2026-12-06T20:50",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-06T20:58",
-      "expected": "2026-12-06T21:00",
+      "expected": "2026-12-06T21:02",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -221,6 +219,28 @@
       "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T22:47",
+      "expected": "2026-12-06T22:47",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T22:50",
+      "expected": "2026-12-06T22:50",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "bus"
     }
   ],
   "replacement_buses_only": false
