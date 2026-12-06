@@ -1,0 +1,15 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Cheltenham Spa Station Passenger Numbers",
+  "description": "Estimated passenger entries, exits and interchanges at Cheltenham Spa railway station each year since April 1997, from the Office of Rail and Road's estimates of station usage.",
+  "url": "{{ page.url | absolute_url }}",
+  "dateModified": "{{ site.data['station-usage'].generated_at }}",
+  "isAccessibleForFree": true,
+  "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/",
+  "creator": { "@type": "Organization", "name": "{{ site.title }}", "url": "{{ site.url }}" },
+  "spatialCoverage": { "@type": "Place", "name": "Cheltenham, Gloucestershire, UK" },
+  "variableMeasured": ["Entries and exits", "Entries and exits by ticket type", "Interchanges"]
+}
+</script>

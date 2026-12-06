@@ -2,7 +2,7 @@
 layout: getting-around/rail-times
 title: "Cheltenham Train Times"
 seo_title: "Cheltenham Spa Train Times: Live Departures and Arrivals"
-seo: "Cheltenham Spa station train times: the next departures and arrivals with platforms, delays and cancellations, plus annual passenger numbers."
+seo: "Cheltenham Spa station train times: the next departures and arrivals with platforms, delays and cancellations, and the stations each train calls at."
 permalink: /cheltenham-train-times
 description: "The next trains departing from and arriving at Cheltenham Spa station, with platforms, delays and cancellations."
 type: "travel"
@@ -12,7 +12,7 @@ type: "travel"
 
 Cheltenham Spa is Cheltenham's main railway station, on the Bristol to Birmingham main line. It is managed by Great Western Railway, although most services are run by CrossCountry, and it has two platforms.
 
-This page shows the next departures from and arrivals at the station, with the platform, operator and any delay or cancellation. For departures it also lists the stations each train calls at, so you can check your stop before you set off. Further down, the station usage figures show how many passengers use Cheltenham Spa each year.
+This page shows the next departures from and arrivals at the station, with the platform, operator and any delay or cancellation. For departures it also lists the stations each train calls at, so you can check your stop before you set off. To see how many passengers use the station each year, and how that has changed since 1997, see [Cheltenham Spa passenger numbers](/cheltenham-train-times/passenger-numbers).
 
 Heading to the station by road? Check the [roadworks](/cheltenham-roadworks) and [street works](/cheltenham-street-works) pages for closures on the way, and [car parks](/cheltenham-car-parks) for somewhere to leave the car. [Cycle routes](/cheltenham-cycle-routes) and [bus data](/cheltenham-bus-data) cover the other ways of getting there, and [taxi ranks](/cheltenham-taxi-ranks) shows where to find a taxi, including at the station.
 

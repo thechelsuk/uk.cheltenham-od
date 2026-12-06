@@ -1,0 +1,163 @@
+{% include header.html %}
+{% assign usage = site.data["station-usage"] %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ usage.station.entries_exits_display.all }}</strong> entries and exits, {{ usage.year }}</li>
+                <li><strong>{% if usage.change.direction == "up" %}+{% else %}&minus;{% endif %}{{ usage.change.percent_display }}%</strong> on {{ usage.change.from_year }}</li>
+                <li><strong>{{ usage.station.rank_display }}</strong> rank among Great Britain's stations</li>
+            </ul>
+        </header>
+        {% include section-links.html %}
+
+        {% include sponsor.html %}
+
+        {{ content }}
+
+        {% if usage %}
+        <h2>Passengers in {{ usage.year }}</h2>
+        <p>The Office of Rail and Road estimates that {{ usage.station.name }} recorded
+            {{ usage.station.entries_exits_display.all }} passenger entries and exits in the year from {{ usage.period }},
+            {{ usage.change.direction }} {{ usage.change.percent_display }}% on {{ usage.change.from_year }}{% if usage.peak.year == usage.year %}
+            and the highest figure in estimates going back to {{ usage.first_year }}, although the method changed in 2023-24{% endif %}. That makes it number
+            {{ usage.station.rank_display }} of the stations in Great Britain. The busiest journey to or from the
+            station is with {{ usage.station.main_destination }}, at
+            {{ usage.station.main_destination_journeys_display }} journeys.
+        </p>
+
+        <div class="table-scroll">
+            <table class="station-usage-table data-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Measure</th>
+                        <th scope="col" class="number">Passengers, {{ usage.year }}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Entries and exits, all tickets</td>
+                        <td class="number">{{ usage.station.entries_exits_display.all }}</td>
+                    </tr>
+                    <tr>
+                        <td>Entries and exits, full price tickets</td>
+                        <td class="number">{{ usage.station.entries_exits_display.full_price }}</td>
+                    </tr>
+                    <tr>
+                        <td>Entries and exits, reduced price tickets</td>
+                        <td class="number">{{ usage.station.entries_exits_display.reduced_price }}</td>
+                    </tr>
+                    <tr>
+                        <td>Entries and exits, season tickets</td>
+                        <td class="number">{{ usage.station.entries_exits_display.season }}</td>
+                    </tr>
+                    <tr>
+                        <td>Interchanges</td>
+                        <td class="number">{{ usage.station.interchanges_display }}</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**Entries and exits** journeys starting or ending at the station, **Interchanges** passengers changing trains there" %}
+
+        {% if usage.history.size > 1 %}
+        <h2>Passengers Each Year</h2>
+        <p>Entries and exits at {{ usage.station.name }} each year from {{ usage.first_year }} to {{ usage.year }}.
+            Years run from April to March.</p>
+
+        <div class="chart-canvas"><canvas id="station-usage-chart" aria-label="Bar chart of passenger entries and exits at {{ usage.station.name }} each year from {{ usage.first_year }} to {{ usage.year }}"></canvas></div>
+
+        <div class="table-scroll">
+            <table class="station-usage-history-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Year</th>
+                        <th scope="col" class="number">Entries and Exits</th>
+                        <th scope="col" class="number">Interchanges</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for y in usage.history reversed %}
+                    <tr>
+                        <td class="date" data-val="{{ y.year }}">{{ y.year }}</td>
+                        <td class="number" data-val="{{ y.entries_exits }}">{% if y.entries_exits %}{{ y.entries_exits_display }}{% else %}&ndash;{% endif %}</td>
+                        <td class="number" data-val="{{ y.interchanges }}">{% if y.interchanges %}{{ y.interchanges_display }}{% else %}&ndash;{% endif %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**&ndash;** no estimate published for that year" %}
+        {% endif %}
+        {% else %}
+        <blockquote>
+            <p>Passenger numbers for Cheltenham Spa are not available at the moment. See the
+                <a href="https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage">Office of Rail and
+                    Road's estimates of station usage</a>.</p>
+        </blockquote>
+        {% endif %}
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>What Are Entries and Exits?</h3>
+        <ul>
+            <li>Each journey that starts at Cheltenham Spa counts as one entry, and each journey that ends there as one
+                exit, so a return trip from Cheltenham counts twice.</li>
+            <li>Passengers who only change trains at the station are counted separately, as interchanges.</li>
+        </ul>
+
+        <h3>Why Are the Figures Estimates?</h3>
+        <ul>
+            <li>They are worked out mainly from ticket sales, because not every station in Great Britain has ticket
+                gates or reliable passenger counts.</li>
+            <li>Some tickets and ticketless travel aren't included, so the figures can understate how many people use a
+                station.</li>
+        </ul>
+
+        {% if usage.history.size > 1 %}
+        <h3>Why Did Passenger Numbers Fall in 2020-21?</h3>
+        <ul>
+            <li>April 2020 to March 2021 was the first full year of the coronavirus pandemic, including the
+                lockdowns, when people were told to avoid travel that wasn't essential. Entries and exits at
+                Cheltenham Spa fell by more than four fifths on the year before.</li>
+            <li>Numbers recovered over the following years, and by April 2025 to March 2026 were slightly above the
+                level of April 2019 to March 2020, though changes to the method mean the two are not exactly
+                comparable.</li>
+        </ul>
+
+        <h3>Can I Compare Every Year?</h3>
+        <ul>
+            <li>Not exactly. The Office of Rail and Road improves its method from time to time, so it advises care when
+                comparing years.</li>
+            <li>The largest change came from April 2023 to March 2024, when it added an adjustment for split tickets
+                and changed how tickets to London terminals are counted at each station.</li>
+            <li>No estimates were collected for April 2003 to March 2004, and interchange figures start in 1999-00,
+                with some years missing before 2004-05.</li>
+        </ul>
+        {% endif %}
+
+        <h3>How Often Are the Figures Updated?</h3>
+        <ul>
+            <li>Once a year. The Office of Rail and Road publishes each year's estimates, for April to March, in the
+                November after the year ends.</li>
+            <li>For the next trains at the station, see <a href="/cheltenham-train-times">Cheltenham train
+                    times</a>.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            {% if usage %}Data from the <a href="{{ usage.source_url }}">{{ usage.source }}</a>{% if usage.licence %}, published under the {{ usage.licence }}{% endif %}.
+            {% include freshness.html file="_data/station-usage.json" %}{% endif %}
+        </small></p>
+    </div>
+</div>
+
+{% if usage.history.size > 1 %}
+{% include chartjs.html %}
+<script id="station-usage-data" type="application/json">{{ usage.history | jsonify }}</script>
+<script src="/assets/scripts/station-usage-chart.js"></script>
+{% endif %}
+{% include footer.html %}

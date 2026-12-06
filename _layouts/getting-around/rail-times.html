@@ -1,6 +1,5 @@
 {% include header.html %}
 {% assign data = site.data["rail-times"] %}
-{% assign usage = site.data["station-usage"] %}
 {% assign dep_count = data.departures | size %}
 {% assign arr_count = data.arrivals | size %}
 {% assign departures_url = "https://www.nationalrail.co.uk/live-trains/departures/cheltenham-spa/" %}
@@ -136,50 +135,6 @@
             {% endif %}
         </div>
 
-        {% if usage %}
-        <h2>Station Usage</h2>
-        <p>The Office of Rail and Road estimates that {{ usage.station.name }} recorded
-            {{ usage.station.entries_exits_display.all }} passenger entries and exits for the year
-            {{ usage.period }}, ranking it number {{ usage.station.rank_display }} in Great Britain. The busiest journey
-            to or
-            from the station is with {{ usage.station.main_destination }}, at
-            {{ usage.station.main_destination_journeys_display }} journeys.
-        </p>
-
-        <div class="table-scroll">
-            <table class="station-usage-table data-table">
-                <thead>
-                    <tr>
-                        <th scope="col">Measure</th>
-                        <th scope="col" class="number">Passengers, {{ usage.period }}</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Entries and exits, all tickets</td>
-                        <td class="number">{{ usage.station.entries_exits_display.all }}</td>
-                    </tr>
-                    <tr>
-                        <td>Entries and exits, full price tickets</td>
-                        <td class="number">{{ usage.station.entries_exits_display.full_price }}</td>
-                    </tr>
-                    <tr>
-                        <td>Entries and exits, reduced price tickets</td>
-                        <td class="number">{{ usage.station.entries_exits_display.reduced_price }}</td>
-                    </tr>
-                    <tr>
-                        <td>Entries and exits, season tickets</td>
-                        <td class="number">{{ usage.station.entries_exits_display.season }}</td>
-                    </tr>
-                    <tr>
-                        <td>Interchanges</td>
-                        <td class="number">{{ usage.station.interchanges_display }}</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div>
-        {% endif %}
-
         <h2>Frequently Asked Questions</h2>
 
         <h3>Which Trains Does This Page Show?</h3>
@@ -212,16 +167,14 @@
 
         <h3>Where Does the Train Data Come From?</h3>
         <ul>
-            <li>Train times come from National Rail Enquiries' live departure boards. Passenger figures are estimates
-                from the Office of Rail and Road.</li>
+            <li>Train times come from National Rail Enquiries' live departure boards. Annual passenger numbers are on
+                the <a href="/cheltenham-train-times/passenger-numbers">Cheltenham Spa passenger numbers</a> page.</li>
         </ul>
 
         <h2 id="about-this-data">About This Data</h2>
         <p class="attribution"><small>
             Data from <a href="{{ data.source_url }}">{{ data.source }}</a>{% if data.licence %}, published under the {{ data.licence }}{% endif %}.
             {% include freshness.html file="_data/rail-times.json" %}
-            {% if usage %}Passenger figures from the <a href="{{ usage.source_url }}">{{ usage.source }}</a>.
-            {% include freshness.html file="_data/station-usage.json" %}{% endif %}
             Cheltenham Open Data is independent and is not endorsed by National Rail or the Rail Delivery Group.
             Times can change at short notice, so check the station screens when you arrive.
         </small></p>

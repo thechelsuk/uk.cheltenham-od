@@ -813,6 +813,54 @@ def crime_missing() -> None:
     )
 
 
+def station_usage() -> None:
+    """Station usage post: Cheltenham Spa entries and exits each year, with the
+    latest year and the last year before the pandemic highlighted."""
+    data = load("station-usage.json")
+    years = data["history"]
+    rows = [
+        {
+            "year": y["year"],
+            "entries_and_exits": y["entries_exits"] if y["entries_exits"] is not None else "",
+            "interchanges": y["interchanges"] if y["interchanges"] is not None else "",
+        }
+        for y in years
+    ]
+    write_csv("cheltenham-spa-passengers-recovery", rows)
+    latest, before = data["year"], "2019-20"  # 2019-20: the last year before the pandemic
+    labelled = {before, "2020-21", latest}
+    cats = [y["year"] if i % 4 == 0 else "" for i, y in enumerate(years)]
+    stacks = [
+        [(float(y["entries_exits"] or 0),
+          "s1" if y["year"] == latest else "s2" if y["year"] == before else "mute")]
+        for y in years
+    ]
+    marks, height = vbars(cats, stacks, value_labels=False)
+    # Label the three bars the post talks about, in millions, so the numbers
+    # rather than the colours carry the comparison.
+    top = max(y["entries_exits"] or 0 for y in years)
+    slot = (WIDTH - 68) / len(years)
+    for i, y in enumerate(years):
+        if y["year"] in labelled:
+            x = 48 + i * slot + slot / 2
+            bar_top = 76 + 220 - 220 * y["entries_exits"] / top
+            marks.append(f'<text class="val" x="{x:.1f}" y="{bar_top - 6:.1f}" '
+                         f'text-anchor="middle">{y["entries_exits"] / 1e6:.2f}m</text>')
+    marks += legend([("s1", latest), ("s2", f"{before}, before the pandemic"),
+                     ("mute", "Other years")], height - 30)
+    frame(
+        "cheltenham-spa-passengers-recovery",
+        height + 10,
+        (
+            "Passenger entries and exits at Cheltenham Spa",
+            f"Each year from April to March, {years[0]['year']} to {latest}; "
+            "no estimate for 2003-04",
+            "Source: Office of Rail and Road, estimates of station usage (OGL v3.0)",
+        ),
+        marks,
+    )
+
+
 OFSTED_GRADES = ("Outstanding", "Good", "Requires improvement", "Inadequate")
 ABSENCE_YEAR = ("2024-09-01", "2025-08-31")  # the 2024/25 school year
 
@@ -1007,6 +1055,7 @@ BUILDERS: dict[str, Callable[[], None]] = {
     "cheltenham-crime-data-missing": crime_missing,
     "cheltenham-school-absence-deprivation": school_absence_deprivation,
     "cheltenham-school-ofsted-deprivation": school_ofsted_deprivation,
+    "cheltenham-spa-passengers-recovery": station_usage,
 }
 
 
