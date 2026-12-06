@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:35:08+00:00",
+  "generated_at": "2026-12-06T17:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,33 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-06T17:11",
-      "expected": "2026-12-06T17:35",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "This service has been delayed by a fault on this train",
-      "calling_at": [
-        "Birmingham New Street",
-        "Tamworth",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Alnmouth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-06T17:52",
       "expected": "2026-12-06T18:04",
@@ -78,7 +51,7 @@
     },
     {
       "scheduled": "2026-12-06T18:11",
-      "expected": "2026-12-06T18:31",
+      "expected": "2026-12-06T18:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -165,20 +138,29 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T18:40",
+      "expected": "2026-12-06T18:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-06T17:08",
-      "expected": "2026-12-06T17:34",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "This service has been delayed by a fault on this train",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-06T17:45",
       "expected": "2026-12-06T17:48",
@@ -203,7 +185,7 @@
     },
     {
       "scheduled": "2026-12-06T18:08",
-      "expected": "2026-12-06T18:30",
+      "expected": "2026-12-06T18:29",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -253,6 +235,17 @@
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T18:38",
+      "expected": "2026-12-06T18:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "",
       "mode": "train"
     }
