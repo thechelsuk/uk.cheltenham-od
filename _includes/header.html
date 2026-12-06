@@ -92,6 +92,7 @@
         <!-- Feeds, from the feeds list in _config.yml -->
         {% for feed in site.feeds %}
         <link rel="alternate" type="application/atom+xml" title="Cheltenham Open Data - {{ feed.name }}" href="{{ feed.link }}">
+        {% if feed.rss %}<link rel="alternate" type="application/rss+xml" title="Cheltenham Open Data - {{ feed.name }} (RSS 2.0)" href="{{ feed.rss }}">{% endif %}
         {% endfor %}
 
         <!-- Linking socials -->

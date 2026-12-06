@@ -135,10 +135,12 @@ newsletter:
 
 # Every Atom feed the site publishes, for the /feeds page and the press page.
 # `key: true` marks the few the press page lists; the footer's Feeds column
-# links those by hand, plus /feeds.
+# links those by hand, plus /feeds. `rss:` is the feed's RSS 2.0 version,
+# where it has one, linked beside the Atom feed.
 feeds:
   - name: Our Feed
     link: /feeds/main.xml
+    rss: /feeds/main-rss.xml
     group: From Cheltenham Open Data
     key: true
     description: "New pages, site updates, monthly roundups and our own analysis of local data."

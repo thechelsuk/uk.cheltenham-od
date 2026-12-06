@@ -19,7 +19,7 @@ New to feeds? Start with the [all-in-one alerts feed](/feeds/alerts.xml) for any
 
 {% for feed in group.items %}
 
-- [{{ feed.name }}]({{ feed.link }}): {{ feed.description }}
+- [{{ feed.name }}]({{ feed.link }}){% if feed.rss %} (also as [RSS 2.0]({{ feed.rss }})){% endif %}: {{ feed.description }}
 
 {% endfor %}
 {% endfor %}
@@ -38,7 +38,7 @@ If you use [Drafts](https://getdrafts.com/) on iPhone, iPad or Mac, these free a
 ### What Is a Feed?
 
 - A feed is a web address that a feed reader checks for new updates, so you see them as they are published without visiting the site.
-- These are Atom feeds, which every RSS reader supports.
+- These are Atom feeds, which every RSS reader supports. Our own feed also comes as [RSS 2.0](/feeds/main-rss.xml), for readers and tools that do not support Atom.
 
 ### Do Feeds Cost Anything?
 

@@ -103,7 +103,7 @@ Subscribe in any RSS or feed reader. These are the main ones; every feed we publ
 {% assign key_feeds = site.feeds | where: "key", true %}
 {% for feed in key_feeds %}
 
-- {{ feed.name }}: [{{ feed.link }}]({{ feed.link }})
+- {{ feed.name }}: [{{ feed.link }}]({{ feed.link }}){% if feed.rss %} (RSS 2.0: [{{ feed.rss }}]({{ feed.rss }})){% endif %}
 
 {% endfor %}
 

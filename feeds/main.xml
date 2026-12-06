@@ -26,6 +26,10 @@ collection: posts
     <title type="html">{{ title | smartify | xml_escape }}</title>
   {% endif %}
 
+  {% if site.icon %}
+    <icon>{{ site.icon | absolute_url | xml_escape }}</icon>
+  {% endif %}
+
   {% if site.description %}
     <subtitle>{{ site.description | xml_escape }}</subtitle>
   {% endif %}

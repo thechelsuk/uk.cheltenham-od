@@ -23,7 +23,7 @@ permalink: /llms.txt
 - [Sitemap](https://cheltenham-od.uk/sitemap.xml): Full list of site URLs.
 - [All feeds](https://cheltenham-od.uk/feeds): Every feed the site publishes.
 {% for feed in site.feeds -%}
-- [{{ feed.name }}]({{ site.url }}{{ feed.link }}): {{ feed.description }} (Atom)
+- [{{ feed.name }}]({{ site.url }}{{ feed.link }}): {{ feed.description }} (Atom{% if feed.rss %}; RSS 2.0: {{ site.url }}{{ feed.rss }}{% endif %})
 {% endfor -%}
 
 ## Other
