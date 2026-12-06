@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T16:45:08+00:00",
+  "generated_at": "2026-12-06T16:50:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,25 +11,9 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-06T16:45",
-      "expected": "2026-12-06T16:45",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-06T16:52",
-      "expected": "2026-12-06T16:54",
-      "status": "Delayed",
+      "expected": "2026-12-06T16:52",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
@@ -49,8 +33,8 @@
     },
     {
       "scheduled": "2026-12-06T16:59",
-      "expected": "2026-12-06T16:59",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -165,23 +149,32 @@
         "Swindon"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T18:11",
+      "expected": "2026-12-06T18:27",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Leeds",
+      "reason": "This service has been delayed by a passenger being taken ill on this train",
+      "calling_at": [
+        "Birmingham New Street",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-06T16:43",
-      "expected": "2026-12-06T16:43",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-06T16:50",
-      "expected": "2026-12-06T16:53",
+      "expected": "2026-12-06T16:52",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -192,8 +185,8 @@
     },
     {
       "scheduled": "2026-12-06T16:58",
-      "expected": "2026-12-06T16:58",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -254,6 +247,17 @@
       "origin": "Glasgow Central",
       "destination": "Plymouth",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T18:08",
+      "expected": "2026-12-06T18:26",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Leeds",
+      "reason": "This service has been delayed by a passenger being taken ill on this train",
       "mode": "train"
     }
   ],
