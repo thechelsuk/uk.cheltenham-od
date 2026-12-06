@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:15:08+00:00",
+  "generated_at": "2026-12-06T14:20:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,22 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-06T14:15",
-      "expected": "2026-12-06T14:15",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-06T14:23",
       "expected": "2026-12-06T14:23",
@@ -98,7 +82,7 @@
     },
     {
       "scheduled": "2026-12-06T14:52",
-      "expected": "2026-12-06T14:54",
+      "expected": "2026-12-06T14:56",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -119,7 +103,7 @@
     },
     {
       "scheduled": "2026-12-06T14:59",
-      "expected": "2026-12-06T15:03",
+      "expected": "2026-12-06T15:04",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -181,20 +165,32 @@
         "Edinburgh"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-06T14:14",
-      "expected": "2026-12-06T14:14",
+      "scheduled": "2026-12-06T15:26",
+      "expected": "2026-12-06T15:26",
       "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
       "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Dawlish",
+        "Teignmouth",
+        "Newton Abbot",
+        "Torquay",
+        "Paignton"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-06T14:22",
       "expected": "2026-12-06T14:22",
@@ -252,7 +248,7 @@
     },
     {
       "scheduled": "2026-12-06T14:50",
-      "expected": "2026-12-06T14:53",
+      "expected": "2026-12-06T14:55",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -263,7 +259,7 @@
     },
     {
       "scheduled": "2026-12-06T14:58",
-      "expected": "2026-12-06T15:02",
+      "expected": "2026-12-06T15:03",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -274,12 +270,23 @@
     },
     {
       "scheduled": "2026-12-06T15:08",
-      "expected": "2026-12-06T15:10",
-      "status": "Delayed",
+      "expected": "2026-12-06T15:08",
+      "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-06T15:21",
+      "expected": "2026-12-06T15:21",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
       "reason": "",
       "mode": "train"
     }
