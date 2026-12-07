@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T19:30:09+00:00",
+  "generated_at": "2026-12-07T19:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,21 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-07T19:30",
-      "expected": "2026-12-07T19:30",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-07T19:40",
       "expected": "2026-12-07T19:45",
@@ -79,7 +64,7 @@
     },
     {
       "scheduled": "2026-12-07T19:52",
-      "expected": "2026-12-07T20:02",
+      "expected": "2026-12-07T20:03",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -166,6 +151,22 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T20:15",
+      "expected": "2026-12-07T20:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -177,24 +178,13 @@
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-07T19:28",
-      "expected": "2026-12-07T19:30",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
+      "reason": "This service has been delayed by congestion",
       "mode": "train"
     },
     {
       "scheduled": "2026-12-07T19:34",
-      "expected": "2026-12-07T19:34",
-      "status": "On time",
+      "expected": "2026-12-07T19:36",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -226,7 +216,7 @@
     },
     {
       "scheduled": "2026-12-07T19:51",
-      "expected": "2026-12-07T20:01",
+      "expected": "2026-12-07T20:02",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -254,6 +244,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T20:14",
+      "expected": "2026-12-07T20:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Gloucester",
       "reason": "",
       "mode": "train"
     }
