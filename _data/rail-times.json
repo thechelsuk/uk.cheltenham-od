@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:05:08+00:00",
+  "generated_at": "2026-12-07T12:10:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,38 +8,19 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [],
+  "messages": [
+    "Trains between Birmingham New Street and Redditch / Bromsgrove / Cheltenham Spa may be cancelled, delayed or revised. Latest information can be found in the Disruptions area of the National Rail website ."
+  ],
   "departures": [
     {
-      "scheduled": "2026-12-07T12:03",
-      "expected": "2026-12-07T12:03",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Didcot Parkway",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-07T12:12",
-      "expected": "2026-12-07T12:22",
+      "expected": null,
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Aberdeen via Leeds",
-      "reason": "",
+      "reason": "This service has been delayed by the emergency services dealing with an incident",
       "calling_at": [
         "Worcestershire Parkway",
         "Birmingham New Street",
@@ -141,8 +122,8 @@
     },
     {
       "scheduled": "2026-12-07T12:40",
-      "expected": "2026-12-07T12:40",
-      "status": "On time",
+      "expected": "2026-12-07T12:44",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Paignton",
@@ -174,18 +155,50 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T12:52",
+      "expected": "2026-12-07T12:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Penzance",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth",
+        "Liskeard",
+        "Bodmin Parkway",
+        "Lostwithiel",
+        "Par",
+        "St Austell",
+        "Truro",
+        "Redruth",
+        "Camborne",
+        "Hayle",
+        "St Erth",
+        "Penzance"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-07T12:11",
-      "expected": "2026-12-07T12:21",
+      "expected": null,
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Aberdeen via Leeds",
-      "reason": "",
+      "reason": "This service has been delayed by the emergency services dealing with an incident",
       "mode": "train"
     },
     {
@@ -245,8 +258,8 @@
     },
     {
       "scheduled": "2026-12-07T12:38",
-      "expected": "2026-12-07T12:38",
-      "status": "On time",
+      "expected": "2026-12-07T12:43",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Paignton",
@@ -262,6 +275,17 @@
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T12:50",
+      "expected": "2026-12-07T12:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Penzance",
       "reason": "",
       "mode": "train"
     }
