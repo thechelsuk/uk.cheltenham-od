@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:25:08+00:00",
+  "generated_at": "2026-12-07T16:30:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,24 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-07T16:15",
-      "expected": "2026-12-07T16:24",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-07T16:31",
       "expected": "2026-12-07T16:31",
@@ -108,7 +90,7 @@
     },
     {
       "scheduled": "2026-12-07T16:52",
-      "expected": "2026-12-07T17:04",
+      "expected": "2026-12-07T17:05",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -170,23 +152,39 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T17:12",
+      "expected": "2026-12-07T17:12",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Tamworth",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Alnmouth",
+        "Edinburgh"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-07T16:15",
-      "expected": "2026-12-07T16:24",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-07T16:27",
-      "expected": "2026-12-07T16:29",
+      "expected": "2026-12-07T16:31",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -208,8 +206,8 @@
     },
     {
       "scheduled": "2026-12-07T16:31",
-      "expected": "2026-12-07T16:31",
-      "status": "On time",
+      "expected": "2026-12-07T16:33",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -241,7 +239,7 @@
     },
     {
       "scheduled": "2026-12-07T16:50",
-      "expected": "2026-12-07T17:03",
+      "expected": "2026-12-07T17:04",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -259,6 +257,17 @@
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-07T17:10",
+      "expected": "2026-12-07T17:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
       "mode": "train"
     }
   ],
