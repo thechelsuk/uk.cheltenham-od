@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:55:09+00:00",
+  "generated_at": "2026-12-08T20:00:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,45 +12,6 @@
     "Trains running between Cardiff Central and Bridgend may be delayed by up to 40 minutes or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-08T19:49",
-      "expected": "2026-12-08T19:54",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Great Malvern",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street",
-        "Malvern Link",
-        "Great Malvern"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-08T19:52",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-08T19:59",
       "expected": "2026-12-08T20:04",
@@ -175,31 +136,44 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
-    {
-      "scheduled": "2026-12-08T19:47",
-      "expected": "2026-12-08T19:53",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Great Malvern",
-      "reason": "",
-      "mode": "train"
     },
     {
-      "scheduled": "2026-12-08T19:51",
-      "expected": null,
-      "status": "Cancelled",
+      "scheduled": "2026-12-08T20:52",
+      "expected": "2026-12-08T21:08",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "destination": "Bristol Temple Meads",
+      "reason": "This service has been delayed by a shortage of train drivers",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
       "mode": "train"
     },
+    {
+      "scheduled": "2026-12-08T20:55",
+      "expected": "2026-12-08T20:55",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Parkway",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway"
+      ],
+      "mode": "bus"
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-08T19:58",
       "expected": "2026-12-08T20:03",
@@ -265,6 +239,28 @@
       "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T20:50",
+      "expected": "2026-12-08T21:07",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
+      "reason": "This service has been delayed by a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T20:55",
+      "expected": "2026-12-08T20:55",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Parkway",
+      "reason": "",
+      "mode": "bus"
     }
   ],
   "replacement_buses_only": false
