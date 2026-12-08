@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T08:50:08+00:00",
+  "generated_at": "2026-12-08T08:55:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,27 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-08T08:52",
-      "expected": "2026-12-08T08:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Leeds",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-08T08:59",
       "expected": "2026-12-08T09:05",
@@ -120,8 +99,8 @@
     },
     {
       "scheduled": "2026-12-08T09:15",
-      "expected": "2026-12-08T09:15",
-      "status": "On time",
+      "expected": "2026-12-08T09:17",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -156,32 +135,41 @@
     },
     {
       "scheduled": "2026-12-08T09:32",
-      "expected": "2026-12-08T09:32",
-      "status": "On time",
+      "expected": "2026-12-08T09:36",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Bristol Temple Meads",
-      "reason": "",
+      "reason": "This service has been delayed by a points failure",
       "calling_at": [
         "Bristol Parkway",
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T09:40",
+      "expected": "2026-12-08T09:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-08T08:50",
-      "expected": "2026-12-08T08:50",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Leeds",
-      "destination": "Plymouth",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-08T08:57",
       "expected": "2026-12-08T09:04",
@@ -217,8 +205,8 @@
     },
     {
       "scheduled": "2026-12-08T09:14",
-      "expected": "2026-12-08T09:14",
-      "status": "On time",
+      "expected": "2026-12-08T09:16",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -261,12 +249,23 @@
     },
     {
       "scheduled": "2026-12-08T09:31",
-      "expected": "2026-12-08T09:31",
-      "status": "On time",
+      "expected": "2026-12-08T09:35",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Bristol Temple Meads",
+      "reason": "This service has been delayed by a points failure",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T09:39",
+      "expected": "2026-12-08T09:39",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "",
       "mode": "train"
     }
