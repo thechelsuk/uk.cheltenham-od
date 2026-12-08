@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:30:09+00:00",
+  "generated_at": "2026-12-08T11:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,7 +12,7 @@
   "departures": [
     {
       "scheduled": "2026-12-08T11:29",
-      "expected": "2026-12-08T11:41",
+      "expected": "2026-12-08T11:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -182,23 +182,29 @@
         "Aberdeen"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T12:15",
+      "expected": "2026-12-08T12:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-08T11:26",
-      "expected": "2026-12-08T11:28",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a speed restriction over defective track",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-08T11:27",
-      "expected": "2026-12-08T11:40",
+      "expected": "2026-12-08T11:39",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -209,13 +215,13 @@
     },
     {
       "scheduled": "2026-12-08T11:31",
-      "expected": "2026-12-08T11:31",
-      "status": "On time",
+      "expected": "2026-12-08T11:33",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by congestion",
       "mode": "train"
     },
     {
@@ -270,6 +276,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Aberdeen via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T12:14",
+      "expected": "2026-12-08T12:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
