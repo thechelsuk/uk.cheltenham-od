@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:35:08+00:00",
+  "generated_at": "2026-12-08T16:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,31 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-08T16:31",
-      "expected": "2026-12-08T16:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Dawlish",
-        "Teignmouth",
-        "Newton Abbot",
-        "Torquay",
-        "Paignton"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-08T16:40",
-      "expected": "2026-12-08T16:49",
+      "expected": "2026-12-08T16:51",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -113,7 +90,7 @@
     },
     {
       "scheduled": "2026-12-08T16:55",
-      "expected": "2026-12-08T17:05",
+      "expected": "2026-12-08T17:07",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -159,8 +136,8 @@
     },
     {
       "scheduled": "2026-12-08T17:12",
-      "expected": "2026-12-08T17:12",
-      "status": "On time",
+      "expected": "2026-12-08T17:14",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -201,29 +178,37 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T17:25",
+      "expected": "2026-12-08T17:25",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-08T16:27",
-      "expected": "2026-12-08T16:39",
+      "expected": "2026-12-08T16:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by a road vehicle colliding with a bridge",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-08T16:30",
-      "expected": "2026-12-08T16:32",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
       "mode": "train"
     },
     {
@@ -261,7 +246,7 @@
     },
     {
       "scheduled": "2026-12-08T16:54",
-      "expected": "2026-12-08T17:04",
+      "expected": "2026-12-08T17:06",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -272,8 +257,8 @@
     },
     {
       "scheduled": "2026-12-08T17:10",
-      "expected": "2026-12-08T17:10",
-      "status": "On time",
+      "expected": "2026-12-08T17:13",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -289,6 +274,17 @@
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T17:24",
+      "expected": "2026-12-08T17:24",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
