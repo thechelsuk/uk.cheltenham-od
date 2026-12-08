@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:00:08+00:00",
+  "generated_at": "2026-12-08T22:05:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,40 +12,6 @@
     "Trains running between Cardiff Central and Bridgend may be delayed by up to 40 minutes or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-08T22:00",
-      "expected": "2026-12-08T22:00",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Great Malvern",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-08T22:03",
-      "expected": "2026-12-08T22:03",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-08T22:16",
       "expected": "2026-12-08T22:16",
@@ -127,31 +93,41 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-08T21:59",
-      "expected": "2026-12-08T21:59",
+      "scheduled": "2026-12-08T23:02",
+      "expected": "2026-12-08T23:02",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Gloucester",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Birmingham New Street"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T23:04",
+      "expected": "2026-12-08T23:04",
       "status": "On time",
       "platform": "1",
       "operator": "Great Western Railway",
-      "origin": "Great Malvern",
+      "origin": "Worcester Shrub Hill",
       "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
       "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-08T22:01",
-      "expected": "2026-12-08T22:01",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-08T22:06",
       "expected": "2026-12-08T22:06",
@@ -176,7 +152,7 @@
     },
     {
       "scheduled": "2026-12-08T22:27",
-      "expected": "2026-12-08T22:36",
+      "expected": "2026-12-08T22:37",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -215,6 +191,28 @@
       "operator": "CrossCountry",
       "origin": "Penzance",
       "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T23:00",
+      "expected": "2026-12-08T23:00",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Gloucester",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T23:02",
+      "expected": "2026-12-08T23:02",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Shrub Hill",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
