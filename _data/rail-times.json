@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:35:08+00:00",
+  "generated_at": "2026-12-08T18:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,23 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-08T18:31",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-08T18:40",
-      "expected": "2026-12-08T18:44",
+      "expected": "2026-12-08T18:46",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -43,7 +28,7 @@
     },
     {
       "scheduled": "2026-12-08T18:40",
-      "expected": "2026-12-08T18:45",
+      "expected": "2026-12-08T18:46",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -158,31 +143,42 @@
         "Leeds"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
-    {
-      "scheduled": "2026-12-08T18:27",
-      "expected": "2026-12-08T18:35",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a road vehicle colliding with a bridge",
-      "mode": "train"
     },
     {
-      "scheduled": "2026-12-08T18:29",
+      "scheduled": "2026-12-08T19:15",
       "expected": null,
       "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
+      "origin": "Nottingham",
+      "destination": "Gloucester",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester"
+      ],
       "mode": "train"
     },
+    {
+      "scheduled": "2026-12-08T19:23",
+      "expected": "2026-12-08T19:23",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-08T18:31",
       "expected": "2026-12-08T18:51",
@@ -196,7 +192,7 @@
     },
     {
       "scheduled": "2026-12-08T18:38",
-      "expected": "2026-12-08T18:43",
+      "expected": "2026-12-08T18:45",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -246,6 +242,28 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T19:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T19:21",
+      "expected": "2026-12-08T19:21",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
