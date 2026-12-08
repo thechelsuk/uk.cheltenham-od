@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:55:08+00:00",
+  "generated_at": "2026-12-08T18:00:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,47 +12,6 @@
     "Trains running between Cardiff Central and Bridgend may be delayed by up to 40 minutes or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-08T17:40",
-      "expected": "2026-12-08T17:54",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "This service has been delayed by train crew being delayed by service disruption",
-      "calling_at": [
-        "Birmingham New Street",
-        "Wolverhampton",
-        "Stafford",
-        "Stoke-on-Trent",
-        "Macclesfield",
-        "Stockport",
-        "Manchester Piccadilly"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-08T17:52",
-      "expected": "2026-12-08T17:54",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-08T17:59",
       "expected": "2026-12-08T17:59",
@@ -124,7 +83,7 @@
     },
     {
       "scheduled": "2026-12-08T18:19",
-      "expected": "2026-12-08T18:24",
+      "expected": "2026-12-08T18:23",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -171,31 +130,43 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-08T17:38",
-      "expected": "2026-12-08T17:52",
-      "status": "Delayed",
+      "scheduled": "2026-12-08T18:40",
+      "expected": "2026-12-08T18:40",
+      "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "This service has been delayed by train crew being delayed by service disruption",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-08T17:50",
-      "expected": "2026-12-08T17:52",
-      "status": "Delayed",
+      "scheduled": "2026-12-08T18:40",
+      "expected": "2026-12-08T18:40",
+      "status": "On time",
       "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
+      "operator": "Transport for Wales",
+      "origin": "Cheltenham Spa",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-08T17:58",
       "expected": "2026-12-08T17:58",
@@ -220,7 +191,7 @@
     },
     {
       "scheduled": "2026-12-08T18:18",
-      "expected": "2026-12-08T18:23",
+      "expected": "2026-12-08T18:22",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -242,7 +213,7 @@
     },
     {
       "scheduled": "2026-12-08T18:27",
-      "expected": "2026-12-08T18:29",
+      "expected": "2026-12-08T18:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -264,13 +235,24 @@
     },
     {
       "scheduled": "2026-12-08T18:31",
-      "expected": "2026-12-08T18:36",
+      "expected": "2026-12-08T18:33",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by congestion",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-08T18:38",
+      "expected": "2026-12-08T18:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
       "mode": "train"
     }
   ],
