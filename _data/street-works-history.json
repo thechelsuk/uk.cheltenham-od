@@ -5,9 +5,9 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1522,
-    "unplanned": 330,
-    "road_closures": 204,
+    "count": 1537,
+    "unplanned": 333,
+    "road_closures": 209,
     "by_street": [
       {
         "street": "Cheltenham Road East",
@@ -40,14 +40,14 @@
         "road_closures": 2
       },
       {
+        "street": "London Road",
+        "works": 15,
+        "road_closures": 0
+      },
+      {
         "street": "Station Road",
         "works": 15,
         "road_closures": 5
-      },
-      {
-        "street": "London Road",
-        "works": 14,
-        "road_closures": 0
       },
       {
         "street": "Hucclecote Road",
@@ -63,11 +63,11 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 682
+        "works": 691
       },
       {
         "name": "Gloucestershire County Council",
-        "works": 243
+        "works": 244
       },
       {
         "name": "BT",
@@ -95,11 +95,11 @@
       },
       {
         "name": "Thames Water",
-        "works": 17
+        "works": 18
       },
       {
         "name": "National Highways",
-        "works": 12
+        "works": 16
       },
       {
         "name": "Cityfibre Metro Networks Ltd",
@@ -173,11 +173,123 @@
       },
       {
         "month": "2026-12",
-        "works": 181
+        "works": 196
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:MU70501043175-0001",
+      "first_seen": "2026-12-08",
+      "street": "Syreford Road",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Thames Water",
+      "start": "2027-03-08",
+      "end": "2027-03-10",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9060000-000042038983",
+      "first_seen": "2026-12-08",
+      "street": "Sterling Court",
+      "ward_slug": "st-peters",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-14",
+      "end": "2026-12-16",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9060000-000042029705",
+      "first_seen": "2026-12-08",
+      "street": "London Road",
+      "ward_slug": "charlton-park",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "No carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-13",
+      "end": "2026-12-15",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9060000-000041852038",
+      "first_seen": "2026-12-08",
+      "street": "Oxford Parade",
+      "ward_slug": "all-saints",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-13",
+      "end": "2026-12-15",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000060797973",
+      "first_seen": "2026-12-08",
+      "street": "Fulbrook Close",
+      "ward_slug": "springbank",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "No carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-08T09:01",
+      "end": "2026-12-09",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000060794629",
+      "first_seen": "2026-12-08",
+      "street": "O'brien Road",
+      "ward_slug": "springbank",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-08T09:24",
+      "end": "2026-12-10",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000060744105",
+      "first_seen": "2026-12-08",
+      "street": "Bath Road",
+      "ward_slug": "park",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2027-01-06",
+      "end": "2027-01-07",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014471832",
+      "first_seen": "2026-12-08",
+      "street": "Shelley Road",
+      "ward_slug": "st-marks",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-21",
+      "end": "2026-12-23",
+      "last_seen": "2026-12-08"
+    },
     {
       "id": "PERMIT:LB9011303-000014471309",
       "first_seen": "2026-12-08",
@@ -204,6 +316,104 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-15",
       "end": "2026-12-16",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014465558B",
+      "first_seen": "2026-12-08",
+      "street": "Broadstone Close",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-15",
+      "end": "2026-12-16",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014462219",
+      "first_seen": "2026-12-08",
+      "street": "Tom Price Close",
+      "ward_slug": "all-saints",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2026-12-08T09:14",
+      "end": "2026-12-10",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:FN40278002963",
+      "first_seen": "2026-12-08",
+      "street": "A436 From South Of Seven Springs Play And Support Centre To Air Balloon",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "National Highways",
+      "start": "2027-01-05",
+      "end": "2027-01-08",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:FN40234272739",
+      "first_seen": "2026-12-08",
+      "street": "A436 From South Of Seven Springs Play And Support Centre To Air Balloon",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "National Highways",
+      "start": "2027-01-11",
+      "end": "2027-01-23",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:FN40214756589",
+      "first_seen": "2026-12-08",
+      "street": "A436 From South Of Seven Springs Play And Support Centre To Air Balloon",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "National Highways",
+      "start": "2027-01-08",
+      "end": "2027-01-11",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:FN40208298807",
+      "first_seen": "2026-12-08",
+      "street": "Crickley Hill",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "National Highways",
+      "start": "2027-01-11",
+      "end": "2027-02-07",
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "PERMIT:EY40091729390",
+      "first_seen": "2026-12-08",
+      "street": "Old Bath Road",
+      "ward_slug": "charlton-park",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Multi-way signals",
+      "road_closure": false,
+      "promoter": "Gloucestershire County Council",
+      "start": "2026-12-11",
+      "end": "2026-12-11",
       "last_seen": "2026-12-08"
     },
     {
@@ -2192,7 +2402,7 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-07T10:07",
       "end": "2026-12-09",
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "PERMIT:LB9060000-000042042273",
@@ -4010,8 +4220,8 @@
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "National Grid Electricity Distribution (West Midlands)",
-      "start": "2026-12-07",
-      "end": "2026-12-09",
+      "start": "2026-12-08T07:30",
+      "end": "2026-12-10",
       "last_seen": "2026-12-08"
     },
     {
@@ -4150,7 +4360,7 @@
       "traffic_management": "Multi-way signals",
       "road_closure": false,
       "promoter": "Severn Trent Water",
-      "start": "2026-12-08",
+      "start": "2026-12-08T10:44",
       "end": "2026-12-08",
       "last_seen": "2026-12-08"
     },
@@ -15476,7 +15686,7 @@
       "traffic_management": "Multi-way signals",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-12-07",
+      "start": "2026-12-08T09:45",
       "end": "2026-12-09",
       "last_seen": "2026-12-08"
     },
