@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:45:08+00:00",
+  "generated_at": "2026-12-09T15:50:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,32 +9,12 @@
     "crs": "CNM"
   },
   "messages": [
-    "Trains between Newport (South Wales) and Cardiff Central may be delayed. Latest information can be found in the Disruptions area of the National Rail website ."
+    "Trains between Newport (South Wales) and Cardiff Central may be delayed by up to 30 minutes, revised or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
     {
-      "scheduled": "2026-12-09T15:40",
-      "expected": "2026-12-09T15:46",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "",
-      "calling_at": [
-        "Birmingham New Street",
-        "Wolverhampton",
-        "Stafford",
-        "Stoke-on-Trent",
-        "Macclesfield",
-        "Stockport",
-        "Manchester Piccadilly"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-09T15:48",
-      "expected": "2026-12-09T15:54",
+      "expected": "2026-12-09T15:56",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -204,19 +184,8 @@
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-09T15:38",
-      "expected": "2026-12-09T15:45",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Manchester Piccadilly via Stoke-on-Trent",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-09T15:47",
-      "expected": "2026-12-09T15:53",
+      "expected": "2026-12-09T15:55",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -282,13 +251,13 @@
     },
     {
       "scheduled": "2026-12-09T16:27",
-      "expected": "2026-12-09T16:27",
-      "status": "On time",
+      "expected": "2026-12-09T16:30",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by a points failure",
       "mode": "train"
     },
     {
@@ -299,6 +268,17 @@
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
       "destination": "Paignton",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T16:31",
+      "expected": "2026-12-09T16:31",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
     }
