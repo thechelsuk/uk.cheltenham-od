@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T15:40:08+00:00",
+  "generated_at": "2026-12-09T15:45:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,26 +12,6 @@
     "Trains between Newport (South Wales) and Cardiff Central may be delayed. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-09T15:40",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been cancelled because of a fault with the signalling system",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-09T15:40",
       "expected": "2026-12-09T15:46",
@@ -54,7 +34,7 @@
     },
     {
       "scheduled": "2026-12-09T15:48",
-      "expected": "2026-12-09T15:52",
+      "expected": "2026-12-09T15:54",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -197,6 +177,29 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T16:31",
+      "expected": "2026-12-09T16:31",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Paignton",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Dawlish",
+        "Teignmouth",
+        "Newton Abbot",
+        "Torquay",
+        "Paignton"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -213,7 +216,7 @@
     },
     {
       "scheduled": "2026-12-09T15:47",
-      "expected": "2026-12-09T15:51",
+      "expected": "2026-12-09T15:53",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -285,6 +288,17 @@
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T16:30",
+      "expected": "2026-12-09T16:30",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Paignton",
       "reason": "",
       "mode": "train"
     }
