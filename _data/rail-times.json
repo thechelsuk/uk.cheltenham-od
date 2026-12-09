@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:55:09+00:00",
+  "generated_at": "2026-12-09T20:00:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,13 +8,11 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [
-    "Trains running in the Exeter St Davids area may be delayed or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
-  ],
+  "messages": [],
   "departures": [
     {
       "scheduled": "2026-12-09T19:43",
-      "expected": "2026-12-09T20:12",
+      "expected": "2026-12-09T20:13",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -23,27 +21,6 @@
       "reason": "",
       "calling_at": [
         "Birmingham New Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-09T19:52",
-      "expected": "2026-12-09T19:55",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
       ],
       "mode": "train"
     },
@@ -96,7 +73,7 @@
     },
     {
       "scheduled": "2026-12-09T20:12",
-      "expected": "2026-12-09T20:23",
+      "expected": "2026-12-09T20:25",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -171,28 +148,38 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T20:52",
+      "expected": "2026-12-09T20:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-09T19:42",
-      "expected": "2026-12-09T20:11",
+      "expected": "2026-12-09T20:12",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
       "destination": "Birmingham New Street",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-09T19:51",
-      "expected": "2026-12-09T19:54",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     },
@@ -209,7 +196,7 @@
     },
     {
       "scheduled": "2026-12-09T20:10",
-      "expected": "2026-12-09T20:22",
+      "expected": "2026-12-09T20:24",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -259,6 +246,17 @@
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T20:50",
+      "expected": "2026-12-09T20:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
