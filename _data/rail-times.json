@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:30:09+00:00",
+  "generated_at": "2026-12-09T20:35:07+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -100,7 +100,7 @@
     },
     {
       "scheduled": "2026-12-09T21:12",
-      "expected": "2026-12-09T21:16",
+      "expected": "2026-12-09T21:19",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -115,8 +115,8 @@
     },
     {
       "scheduled": "2026-12-09T21:15",
-      "expected": "2026-12-09T21:15",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -163,24 +163,30 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T21:53",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Birmingham New Street",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-09T20:27",
-      "expected": "2026-12-09T20:30",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-09T20:33",
-      "expected": "2026-12-09T20:33",
-      "status": "On time",
+      "expected": "2026-12-09T20:35",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -212,7 +218,7 @@
     },
     {
       "scheduled": "2026-12-09T21:10",
-      "expected": "2026-12-09T21:15",
+      "expected": "2026-12-09T21:18",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -223,8 +229,8 @@
     },
     {
       "scheduled": "2026-12-09T21:14",
-      "expected": "2026-12-09T21:14",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -252,6 +258,17 @@
       "origin": "Edinburgh",
       "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T21:51",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Birmingham New Street",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
