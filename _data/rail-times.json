@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:50:09+00:00",
+  "generated_at": "2026-12-09T21:55:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,26 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-09T21:15",
-      "expected": "2026-12-09T21:48",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-09T21:52",
       "expected": "2026-12-09T22:01",
@@ -128,20 +108,24 @@
         "Gloucester"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T22:52",
+      "expected": "2026-12-09T22:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-09T21:14",
-      "expected": "2026-12-09T21:46",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-09T21:50",
       "expected": "2026-12-09T22:00",
@@ -228,6 +212,17 @@
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by trespassers on the railway",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-09T22:50",
+      "expected": "2026-12-09T22:52",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
       "mode": "train"
     }
   ],
