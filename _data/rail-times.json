@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:50:08+00:00",
+  "generated_at": "2026-12-10T09:55:12+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,27 +12,7 @@
   "departures": [
     {
       "scheduled": "2026-12-10T09:40",
-      "expected": "2026-12-10T09:49",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been delayed by a fault on a train earlier",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T09:40",
-      "expected": "2026-12-10T09:59",
+      "expected": "2026-12-10T10:00",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -47,27 +27,6 @@
         "Macclesfield",
         "Stockport",
         "Manchester Piccadilly"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T09:52",
-      "expected": "2026-12-10T09:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "York",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
       ],
       "mode": "train"
     },
@@ -144,7 +103,7 @@
     },
     {
       "scheduled": "2026-12-10T10:15",
-      "expected": null,
+      "expected": "2026-12-10T10:31",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -201,29 +160,38 @@
         "Paignton"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T10:40",
+      "expected": "2026-12-10T10:40",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Transport for Wales",
+      "origin": "Cheltenham Spa",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-10T09:39",
-      "expected": "2026-12-10T09:58",
+      "expected": "2026-12-10T09:59",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
       "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "This service has been delayed by a fault on this train",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T09:50",
-      "expected": "2026-12-10T09:50",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "York",
-      "destination": "Plymouth",
-      "reason": "",
       "mode": "train"
     },
     {
@@ -250,7 +218,7 @@
     },
     {
       "scheduled": "2026-12-10T10:14",
-      "expected": null,
+      "expected": "2026-12-10T10:30",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -290,6 +258,17 @@
       "origin": "Manchester Piccadilly",
       "destination": "Paignton",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T10:31",
+      "expected": "2026-12-10T10:34",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Cheltenham Spa",
+      "reason": "This service has been delayed by congestion",
       "mode": "train"
     }
   ],
