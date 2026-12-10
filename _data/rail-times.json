@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:30:08+00:00",
+  "generated_at": "2026-12-10T10:35:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,11 +8,13 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [],
+  "messages": [
+    "Trains between Leeds and York may be delayed. Latest information can be found in the Disruptions area of the National Rail website ."
+  ],
   "departures": [
     {
       "scheduled": "2026-12-10T10:15",
-      "expected": "2026-12-10T10:32",
+      "expected": "2026-12-10T10:33",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -24,30 +26,6 @@
         "Lydney",
         "Newport (South Wales)",
         "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T10:29",
-      "expected": "2026-12-10T10:29",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Paignton",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Weston-super-Mare",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Dawlish",
-        "Teignmouth",
-        "Newton Abbot",
-        "Torquay",
-        "Paignton"
       ],
       "mode": "train"
     },
@@ -73,7 +51,7 @@
     },
     {
       "scheduled": "2026-12-10T10:40",
-      "expected": "2026-12-10T10:44",
+      "expected": "2026-12-10T10:43",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -207,12 +185,29 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T11:15",
+      "expected": "2026-12-10T11:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-10T10:14",
-      "expected": "2026-12-10T10:31",
+      "expected": "2026-12-10T10:32",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -222,19 +217,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-10T10:28",
-      "expected": "2026-12-10T10:28",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Paignton",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-10T10:31",
-      "expected": "2026-12-10T10:39",
+      "expected": "2026-12-10T10:42",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -245,7 +229,7 @@
     },
     {
       "scheduled": "2026-12-10T10:38",
-      "expected": "2026-12-10T10:43",
+      "expected": "2026-12-10T10:42",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -295,6 +279,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T11:14",
+      "expected": "2026-12-10T11:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
