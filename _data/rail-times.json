@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:40:09+00:00",
+  "generated_at": "2026-12-10T18:45:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,23 +11,8 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-10T18:31",
-      "expected": "2026-12-10T18:39",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-10T18:40",
-      "expected": "2026-12-10T18:43",
+      "expected": "2026-12-10T18:44",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -36,26 +21,6 @@
       "reason": "",
       "calling_at": [
         "Birmingham New Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T18:40",
-      "expected": "2026-12-10T18:40",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
       ],
       "mode": "train"
     },
@@ -77,7 +42,7 @@
     },
     {
       "scheduled": "2026-12-10T18:52",
-      "expected": "2026-12-10T19:13",
+      "expected": "2026-12-10T19:15",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -170,23 +135,31 @@
         "Gloucester"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T19:23",
+      "expected": "2026-12-10T19:23",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-10T18:29",
-      "expected": "2026-12-10T18:37",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-10T18:31",
-      "expected": "2026-12-10T18:58",
+      "expected": "2026-12-10T18:57",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -219,7 +192,7 @@
     },
     {
       "scheduled": "2026-12-10T18:50",
-      "expected": "2026-12-10T19:12",
+      "expected": "2026-12-10T19:14",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -259,6 +232,28 @@
       "origin": "Nottingham",
       "destination": "Gloucester",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T19:21",
+      "expected": "2026-12-10T19:21",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T19:27",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "Transport for Wales",
+      "origin": "Cardiff Central",
+      "destination": "Cheltenham Spa",
+      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
       "mode": "train"
     }
   ],
