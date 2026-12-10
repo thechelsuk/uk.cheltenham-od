@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:05:08+00:00",
+  "generated_at": "2026-12-10T15:10:10+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -100,7 +100,7 @@
     },
     {
       "scheduled": "2026-12-10T15:29",
-      "expected": "2026-12-10T15:49",
+      "expected": "2026-12-10T15:52",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -152,20 +152,25 @@
         "Manchester Piccadilly"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T15:48",
+      "expected": "2026-12-10T15:48",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-10T14:31",
-      "expected": "2026-12-10T15:05",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "London Paddington",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-10T15:10",
       "expected": "2026-12-10T15:10",
@@ -201,7 +206,7 @@
     },
     {
       "scheduled": "2026-12-10T15:26",
-      "expected": "2026-12-10T15:30",
+      "expected": "2026-12-10T15:31",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -212,7 +217,7 @@
     },
     {
       "scheduled": "2026-12-10T15:28",
-      "expected": "2026-12-10T15:48",
+      "expected": "2026-12-10T15:51",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -223,13 +228,13 @@
     },
     {
       "scheduled": "2026-12-10T15:31",
-      "expected": "2026-12-10T15:48",
-      "status": "Delayed",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by passengers causing a disturbance on a train earlier today",
+      "reason": "This service has been cancelled because of a late running train being in front of this one",
       "mode": "train"
     },
     {
@@ -240,6 +245,17 @@
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
       "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T15:47",
+      "expected": "2026-12-10T15:47",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
       "reason": "",
       "mode": "train"
     }
