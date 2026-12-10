@@ -156,7 +156,7 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 | Road casualties (draft, 2026-10-20) | DfT STATS19 | None |
 | Turnout (draft, 2026-10-27) | Council election results, Indices of Deprivation | None |
 | Care homes (published 2026-10-12) | CQC | None. Ratings change weekly, so the live page will move away from the post's 2026-10-09 snapshot |
-| A&E busiest September (published 2026-10-09) | NHS England A&E | None. October's figures (2026-11-12) could follow it up |
+| A&E busiest September (published 2026-10-09) | NHS England A&E | None. It is a dated snapshot: new months go on the live page, not into the post. January 2027's figures (2027-02-11) are the next candidate for a new analysis post |
 
 ## The Release Calendar
 

@@ -23,7 +23,7 @@
       "title": "NHS A&E figures (October data)",
       "status": "confirmed",
       "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
-      "notes": "Run by hand on 2026-11-13 after the workflow missed it again. The 2026-10-09 analysis post was updated with October's 12-hour waits; no follow-up post, A&E is reviewed month by month."
+      "notes": "Run by hand on 2026-11-13 after the workflow missed it again. October's 12-hour waits were added to the 2026-10-09 analysis post because of timing; dated posts are not updated with new months."
     },
     {
       "date": "2026-12-01",
@@ -56,7 +56,7 @@
       "title": "NHS A&E figures (November data)",
       "status": "confirmed",
       "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
-      "notes": "pi/nhs-ae.py checks hourly on the Raspberry Pi, so this should land on the day. If the month is still missing the day after release, the script fails and the watchdog emails about it."
+      "notes": "Landed on the day: the Pi fetched it at 10:05 and the figures matched NHS England's CSV."
     },
     {
       "date": "2027-01-14",
@@ -80,7 +80,7 @@
       "title": "NHS A&E figures (January data)",
       "status": "confirmed",
       "url": "https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/",
-      "notes": "pi/nhs-ae.py checks hourly on the Raspberry Pi, so this should land on the day. If the month is still missing the day after release, the script fails and the watchdog emails about it. January is the winter peak, the month the A&E analysis compares year on year."
+      "notes": "pi/nhs-ae.py checks hourly on the Raspberry Pi, so this should land on the day. If the month is still missing the day after release, the script fails and the watchdog emails about it. January is the winter peak: the candidate for a new A&E analysis post, comparing Januaries year on year (12-hour waits, four-hour performance, attendances against admissions). Download older January files first so the post can say how many years it covers, as the September post did."
     },
     {
       "date": "2027-03-01",
