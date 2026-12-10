@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T14:55:09+00:00",
+  "generated_at": "2026-12-10T15:00:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,27 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-10T14:52",
-      "expected": "2026-12-10T14:54",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Glasgow Central",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by damage to the overhead electric wires",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-10T14:59",
       "expected": "2026-12-10T14:59",
@@ -56,8 +35,8 @@
     },
     {
       "scheduled": "2026-12-10T15:03",
-      "expected": "2026-12-10T15:03",
-      "status": "On time",
+      "expected": "2026-12-10T15:18",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
@@ -144,7 +123,7 @@
     },
     {
       "scheduled": "2026-12-10T15:29",
-      "expected": "2026-12-10T15:42",
+      "expected": "2026-12-10T15:43",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -156,29 +135,38 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T15:40",
+      "expected": "2026-12-10T15:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-10T14:31",
-      "expected": "2026-12-10T15:01",
+      "expected": "2026-12-10T15:04",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-10T14:50",
-      "expected": "2026-12-10T14:52",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Glasgow Central",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by damage to the overhead electric wires",
       "mode": "train"
     },
     {
@@ -227,8 +215,8 @@
     },
     {
       "scheduled": "2026-12-10T15:26",
-      "expected": "2026-12-10T15:26",
-      "status": "On time",
+      "expected": "2026-12-10T15:28",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
@@ -238,7 +226,7 @@
     },
     {
       "scheduled": "2026-12-10T15:28",
-      "expected": "2026-12-10T15:41",
+      "expected": "2026-12-10T15:42",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -256,6 +244,17 @@
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by passengers causing a disturbance on a train earlier today",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-10T15:38",
+      "expected": "2026-12-10T15:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
       "mode": "train"
     }
   ],
