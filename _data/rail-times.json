@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:05:09+00:00",
+  "generated_at": "2026-12-11T22:10:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,7 +12,7 @@
   "departures": [
     {
       "scheduled": "2026-12-11T21:53",
-      "expected": "2026-12-11T22:16",
+      "expected": "2026-12-11T22:17",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -24,21 +24,6 @@
         "Worcestershire Parkway",
         "University",
         "Birmingham New Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T22:03",
-      "expected": "2026-12-11T22:03",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill"
       ],
       "mode": "train"
     },
@@ -76,7 +61,7 @@
     },
     {
       "scheduled": "2026-12-11T22:52",
-      "expected": "2026-12-11T22:56",
+      "expected": "2026-12-11T22:55",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -122,39 +107,48 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T23:02",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Birmingham New Street",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T23:04",
+      "expected": "2026-12-11T23:04",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Shrub Hill",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-11T21:51",
-      "expected": "2026-12-11T22:15",
+      "expected": "2026-12-11T22:16",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Birmingham New Street",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T22:01",
-      "expected": "2026-12-11T22:01",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T22:06",
-      "expected": "2026-12-11T22:06",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Westbury",
-      "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
     },
@@ -171,13 +165,13 @@
     },
     {
       "scheduled": "2026-12-11T22:27",
-      "expected": "2026-12-11T22:27",
-      "status": "On time",
+      "expected": "2026-12-11T22:29",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by the emergency services dealing with an incident",
       "mode": "train"
     },
     {
@@ -193,7 +187,7 @@
     },
     {
       "scheduled": "2026-12-11T22:50",
-      "expected": "2026-12-11T22:55",
+      "expected": "2026-12-11T22:54",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -211,6 +205,28 @@
       "origin": "Penzance",
       "destination": "Birmingham New Street",
       "reason": "This service has been delayed by the train departing late to maintain customer connections",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T23:00",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Birmingham New Street",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T23:02",
+      "expected": "2026-12-11T23:02",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Shrub Hill",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
       "mode": "train"
     }
   ],
