@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:05:09+00:00",
+  "generated_at": "2026-12-11T16:10:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,45 +8,10 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [],
+  "messages": [
+    "Trains between Hayes & Harlington and Ealing Broadway may still be cancelled, delayed by up to 20 minutes or revised. Latest information can be found in the Disruptions area of the National Rail website."
+  ],
   "departures": [
-    {
-      "scheduled": "2026-12-11T15:48",
-      "expected": "2026-12-11T16:03",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by a fault with the signalling system",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T16:03",
-      "expected": "2026-12-11T16:03",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Didcot Parkway",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-11T16:12",
       "expected": "2026-12-11T16:16",
@@ -116,7 +81,7 @@
     },
     {
       "scheduled": "2026-12-11T16:31",
-      "expected": "2026-12-11T16:51",
+      "expected": "2026-12-11T16:53",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -176,20 +141,45 @@
         "Manchester Piccadilly"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-11T15:47",
-      "expected": "2026-12-11T16:02",
-      "status": "Delayed",
+      "scheduled": "2026-12-11T16:50",
+      "expected": "2026-12-11T16:50",
+      "status": "On time",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by a fault with the signalling system",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
       "mode": "train"
     },
+    {
+      "scheduled": "2026-12-11T16:52",
+      "expected": "2026-12-11T16:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Aberdeen",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-11T16:10",
       "expected": "2026-12-11T16:15",
@@ -236,7 +226,7 @@
     },
     {
       "scheduled": "2026-12-11T16:30",
-      "expected": "2026-12-11T16:50",
+      "expected": "2026-12-11T16:52",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -265,6 +255,28 @@
       "origin": "Bristol Temple Meads",
       "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "This service has been cancelled because of the train driver being taken ill",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T16:47",
+      "expected": "2026-12-11T16:47",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T16:50",
+      "expected": "2026-12-11T16:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Aberdeen",
+      "destination": "Plymouth",
+      "reason": "",
       "mode": "train"
     }
   ],
