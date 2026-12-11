@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:30:08+00:00",
+  "generated_at": "2026-12-11T20:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,25 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-11T20:23",
-      "expected": "2026-12-11T20:29",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-11T20:41",
       "expected": "2026-12-11T20:41",
@@ -51,7 +32,7 @@
     },
     {
       "scheduled": "2026-12-11T20:52",
-      "expected": "2026-12-11T21:05",
+      "expected": "2026-12-11T21:08",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -165,35 +146,44 @@
         "Cardiff Central"
       ],
       "mode": "bus"
+    },
+    {
+      "scheduled": "2026-12-11T21:33",
+      "expected": "2026-12-11T21:33",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T21:52",
+      "expected": "2026-12-11T21:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-11T20:21",
-      "expected": "2026-12-11T20:28",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T20:27",
-      "expected": "2026-12-11T20:30",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-11T20:33",
-      "expected": "2026-12-11T20:33",
-      "status": "On time",
+      "expected": "2026-12-11T20:35",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
@@ -203,7 +193,7 @@
     },
     {
       "scheduled": "2026-12-11T20:50",
-      "expected": "2026-12-11T21:04",
+      "expected": "2026-12-11T21:07",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -243,6 +233,28 @@
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T21:33",
+      "expected": "2026-12-11T21:33",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T21:50",
+      "expected": "2026-12-11T21:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
       "mode": "train"
     }
   ],
