@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:20:08+00:00",
+  "generated_at": "2026-12-11T20:25:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -32,22 +32,6 @@
         "Long Eaton",
         "Beeston",
         "Nottingham"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-11T20:15",
-      "expected": "2026-12-11T20:19",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
       ],
       "mode": "train"
     },
@@ -92,7 +76,7 @@
     },
     {
       "scheduled": "2026-12-11T20:52",
-      "expected": "2026-12-11T21:04",
+      "expected": "2026-12-11T21:05",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -170,6 +154,26 @@
         "Birmingham New Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T21:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -185,17 +189,6 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-11T20:14",
-      "expected": "2026-12-11T20:18",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-11T20:21",
       "expected": "2026-12-11T20:27",
       "status": "Delayed",
@@ -208,7 +201,7 @@
     },
     {
       "scheduled": "2026-12-11T20:27",
-      "expected": "2026-12-11T20:29",
+      "expected": "2026-12-11T20:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -230,7 +223,7 @@
     },
     {
       "scheduled": "2026-12-11T20:50",
-      "expected": "2026-12-11T21:03",
+      "expected": "2026-12-11T21:04",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -259,6 +252,17 @@
       "origin": "Plymouth",
       "destination": "Birmingham New Street",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-11T21:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
