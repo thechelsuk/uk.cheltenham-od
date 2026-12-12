@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T10:00:08+00:00",
+  "generated_at": "2026-12-12T10:05:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -36,28 +36,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-12T10:03",
-      "expected": "2026-12-12T10:03",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-12T10:12",
-      "expected": "2026-12-12T10:19",
+      "expected": "2026-12-12T10:21",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -176,6 +156,26 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-12T10:40",
+      "expected": "2026-12-12T10:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -192,7 +192,7 @@
     },
     {
       "scheduled": "2026-12-12T10:10",
-      "expected": "2026-12-12T10:18",
+      "expected": "2026-12-12T10:20",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -254,6 +254,17 @@
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been cancelled because of a fault with the signalling system",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-12T10:38",
+      "expected": "2026-12-12T10:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
       "mode": "train"
     }
   ],
