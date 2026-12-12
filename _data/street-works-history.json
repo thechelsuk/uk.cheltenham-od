@@ -5,9 +5,9 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1635,
+    "count": 1636,
     "unplanned": 356,
-    "road_closures": 218,
+    "road_closures": 219,
     "by_street": [
       {
         "street": "Cheltenham Road East",
@@ -15,14 +15,14 @@
         "road_closures": 0
       },
       {
+        "street": "Tewkesbury Road",
+        "works": 26,
+        "road_closures": 1
+      },
+      {
         "street": "Gloucester Road",
         "works": 25,
         "road_closures": 2
-      },
-      {
-        "street": "Tewkesbury Road",
-        "works": 25,
-        "road_closures": 0
       },
       {
         "street": "Shurdington Road",
@@ -63,7 +63,7 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 734
+        "works": 735
       },
       {
         "name": "BT",
@@ -173,11 +173,25 @@
       },
       {
         "month": "2026-12",
-        "works": 294
+        "works": 295
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:LB7012302-000014462376",
+      "first_seen": "2026-12-12",
+      "street": "Tewkesbury Road",
+      "ward_slug": "swindon-village",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Severn Trent Water",
+      "start": "2027-04-15",
+      "end": "2027-04-16",
+      "last_seen": "2026-12-12"
+    },
     {
       "id": "PERMIT:LB7012302-000014459788",
       "first_seen": "2026-12-12",
