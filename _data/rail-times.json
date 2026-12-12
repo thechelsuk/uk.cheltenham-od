@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:10:09+00:00",
+  "generated_at": "2026-12-12T13:15:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,37 +13,6 @@
     "Reduced CrossCountry service on some routes today and Sunday 13 December. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-12T12:52",
-      "expected": "2026-12-12T13:11",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Penzance",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth",
-        "Liskeard",
-        "Bodmin Parkway",
-        "Par",
-        "St Austell",
-        "Truro",
-        "Redruth",
-        "Camborne",
-        "Hayle",
-        "St Erth",
-        "Penzance"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-12T13:12",
       "expected": "2026-12-12T13:36",
@@ -110,7 +79,7 @@
     },
     {
       "scheduled": "2026-12-12T13:29",
-      "expected": "2026-12-12T13:35",
+      "expected": "2026-12-12T13:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -145,8 +114,8 @@
     },
     {
       "scheduled": "2026-12-12T13:40",
-      "expected": "2026-12-12T13:40",
-      "status": "On time",
+      "expected": "2026-12-12T13:42",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -165,7 +134,7 @@
     },
     {
       "scheduled": "2026-12-12T13:48",
-      "expected": null,
+      "expected": "2026-12-12T13:58",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -178,20 +147,30 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-12T13:52",
+      "expected": "2026-12-12T13:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Glasgow Central",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-12T12:50",
-      "expected": "2026-12-12T13:10",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Penzance",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-12T13:10",
       "expected": "2026-12-12T13:35",
@@ -238,7 +217,7 @@
     },
     {
       "scheduled": "2026-12-12T13:27",
-      "expected": "2026-12-12T13:34",
+      "expected": "2026-12-12T13:36",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -249,7 +228,7 @@
     },
     {
       "scheduled": "2026-12-12T13:31",
-      "expected": "2026-12-12T13:33",
+      "expected": "2026-12-12T13:34",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -260,7 +239,7 @@
     },
     {
       "scheduled": "2026-12-12T13:38",
-      "expected": "2026-12-12T13:40",
+      "expected": "2026-12-12T13:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -271,12 +250,23 @@
     },
     {
       "scheduled": "2026-12-12T13:47",
-      "expected": null,
+      "expected": "2026-12-12T13:57",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Salisbury",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-12T13:50",
+      "expected": "2026-12-12T13:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Glasgow Central",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
