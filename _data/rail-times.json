@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:25:08+00:00",
+  "generated_at": "2026-12-12T03:35:10+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,7 +9,26 @@
     "crs": "CNM"
   },
   "messages": [],
-  "departures": [],
+  "departures": [
+    {
+      "scheduled": "2026-12-12T05:30",
+      "expected": "2026-12-12T05:30",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Gloucester",
+      "destination": "Great Malvern",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street",
+        "Malvern Link",
+        "Great Malvern"
+      ],
+      "mode": "train"
+    }
+  ],
   "arrivals": [
     {
       "scheduled": "2026-12-12T05:16",
@@ -19,6 +38,17 @@
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-12T05:28",
+      "expected": "2026-12-12T05:28",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Gloucester",
+      "destination": "Great Malvern",
       "reason": "",
       "mode": "train"
     }
