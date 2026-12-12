@@ -3,14 +3,17 @@
 
 From February 2026 Gloucestershire Constabulary's new records system sent
 police.uk only a handful of crimes a month, so those months were saved
-nearly empty. The force has said it will backfill them. This check finds
-saved months far below the usual total, asks police.uk again for one
-neighbourhood (the town centre, the busiest), and lists the months where
-that count is back to normal so the workflow can re-fetch them in full
-with `crime.py --date YYYY-MM --overwrite`.
+nearly empty. The force backfilled crime in December 2026 but not
+anti-social behaviour (ASB), so the two are checked separately: a saved
+month is short when either its crime (everything but ASB) or its ASB is far
+below the usual count. For each short month the check asks police.uk again
+for one neighbourhood (the town centre, the busiest) and lists the month if
+any type that was short is back to normal there, so the workflow can
+re-fetch it in full with `crime.py --date YYYY-MM --overwrite`. A month
+still short of the other type stays short and is checked again next run.
 
-It makes no API calls when no saved month is short, and one per short
-month otherwise.
+It reads the saved month files, makes no API calls when no saved month is
+short, and one per short month otherwise.
 
 Run from the repository root:
     .venv/bin/python _python/crime-backfill-check.py
@@ -26,50 +29,74 @@ import crime
 
 INDEX = crime.OUTPUT_DIR / "index.json"
 CHECK_NEIGHBOURHOOD = "Cheltenham Town Centre"
-# A saved month under a quarter of the usual total was published short.
+ASB = "anti-social-behaviour"
+TYPES = ("crime", "asb")
+LABELS = {"crime": "crime", "asb": "ASB"}
+# A saved count under a quarter of the usual one was published short.
 SHORT_SHARE = 0.25
 # The town centre back to at least half its usual count means police.uk
-# now has that month properly.
+# now has that type properly for the month.
 BACKFILLED_SHARE = 0.5
 
 
-def month_totals(index):
-    return {
-        month["month"]: sum(n["crime_count"] for n in month["neighbourhoods"])
-        for month in index["months"]
-    }
+def split(crimes):
+    asb = sum(1 for record in crimes if record.get("category") == ASB)
+    return {"crime": len(crimes) - asb, "asb": asb}
 
 
-def neighbourhood_counts(index, name):
+def saved_crimes(file):
+    return json.loads((crime.OUTPUT_DIR / file).read_text())["crimes"]
+
+
+def month_counts(index, name=None):
+    """Crime and ASB per month, for every neighbourhood or just `name`."""
     counts = {}
     for month in index["months"]:
+        total = {kind: 0 for kind in TYPES}
         for neighbourhood in month["neighbourhoods"]:
-            if neighbourhood["name"] == name:
-                counts[month["month"]] = neighbourhood
+            if name is None or neighbourhood["name"] == name:
+                for kind, count in split(saved_crimes(neighbourhood["file"])).items():
+                    total[kind] += count
+        counts[month["month"]] = total
     return counts
 
 
-def short_months(totals):
-    usual = statistics.median(totals.values())
-    return sorted(month for month, total in totals.items() if total < usual * SHORT_SHARE)
+def short_months(counts):
+    usual = statistics.median(counts.values())
+    return sorted(month for month, count in counts.items() if count < usual * SHORT_SHARE)
+
+
+def neighbourhood_files(index, name):
+    return {
+        month["month"]: neighbourhood["file"]
+        for month in index["months"]
+        for neighbourhood in month["neighbourhoods"]
+        if neighbourhood["name"] == name
+    }
 
 
 def backfilled_months(index):
-    totals = month_totals(index)
-    short = short_months(totals)
-    if not short:
-        print("No saved month is short; nothing to check.")
+    counts = month_counts(index)
+    short = {kind: short_months({m: c[kind] for m, c in counts.items()}) for kind in TYPES}
+    months = sorted(set(short["crime"]) | set(short["asb"]))
+    if not months:
+        print("No saved month is short of crime or ASB; nothing to check.")
         return []
 
-    centre = neighbourhood_counts(index, CHECK_NEIGHBOURHOOD)
-    usual_centre = statistics.median(n["crime_count"] for n in centre.values())
+    centre = month_counts(index, CHECK_NEIGHBOURHOOD)
+    usual_centre = {kind: statistics.median(c[kind] for c in centre.values()) for kind in TYPES}
+    files = neighbourhood_files(index, CHECK_NEIGHBOURHOOD)
     found = []
-    for month in short:
-        saved = json.loads((crime.OUTPUT_DIR / centre[month]["file"]).read_text())
-        now = crime.fetch_neighbourhood_data(saved["neighbourhood"], saved["boundary"], month)["crime_count"]
-        print(f"{month}: saved {totals[month]} crimes in total; {CHECK_NEIGHBOURHOOD} "
-              f"now {now} on police.uk (usually about {usual_centre:.0f})")
-        if now >= usual_centre * BACKFILLED_SHARE:
+    for month in months:
+        saved = json.loads((crime.OUTPUT_DIR / files[month]).read_text())
+        now = split(crime.fetch_neighbourhood_data(saved["neighbourhood"], saved["boundary"], month)["crimes"])
+        back = False
+        for kind in TYPES:
+            if month in short[kind]:
+                print(f"{month}: saved {counts[month][kind]} {LABELS[kind]} in total; {CHECK_NEIGHBOURHOOD} "
+                      f"now {now[kind]} on police.uk (usually about {usual_centre[kind]:.0f})")
+                back = back or now[kind] >= usual_centre[kind] * BACKFILLED_SHARE
+        if back:
             found.append(month)
     return found
 
