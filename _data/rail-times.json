@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:50:10+00:00",
+  "generated_at": "2026-12-12T09:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,15 +9,14 @@
     "crs": "CNM"
   },
   "messages": [
-    "Trains running between Taunton and Bristol Temple Meads may be delayed by up to 45 minutes or revised. Latest information can be found in the Disruptions area of the National Rail website .",
     "Trains to / from London Paddington may be cancelled, delayed by up to 20 minutes or revised. Latest information can be found in the Disruptions area of the National Rail website.",
     "Reduced CrossCountry service on some routes today and Sunday 13 December. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
     {
       "scheduled": "2026-12-12T09:52",
-      "expected": "2026-12-12T09:52",
-      "status": "On time",
+      "expected": "2026-12-12T09:54",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Leeds",
@@ -37,8 +36,8 @@
     },
     {
       "scheduled": "2026-12-12T09:59",
-      "expected": "2026-12-12T09:59",
-      "status": "On time",
+      "expected": "2026-12-12T10:03",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -79,7 +78,7 @@
     },
     {
       "scheduled": "2026-12-12T10:12",
-      "expected": "2026-12-12T10:16",
+      "expected": "2026-12-12T10:19",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -194,8 +193,8 @@
     },
     {
       "scheduled": "2026-12-12T09:58",
-      "expected": "2026-12-12T09:58",
-      "status": "On time",
+      "expected": "2026-12-12T10:02",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
@@ -205,7 +204,7 @@
     },
     {
       "scheduled": "2026-12-12T10:10",
-      "expected": "2026-12-12T10:15",
+      "expected": "2026-12-12T10:18",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -260,13 +259,13 @@
     },
     {
       "scheduled": "2026-12-12T10:31",
-      "expected": "2026-12-12T10:54",
-      "status": "Delayed",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a fault with the signalling system",
+      "reason": "This service has been cancelled because of a fault with the signalling system",
       "mode": "train"
     }
   ],
