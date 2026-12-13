@@ -26,7 +26,9 @@ def repo_root():
 
 DEAD_WEBSITES_FILE = repo_root() / "_data" / "dead-websites.json"
 WEBSITE_CHECKS_DIR = repo_root() / "_data" / "website-checks"
+MOVED_WEBSITES_FILE = repo_root() / "_data" / "website-moves.json"
 WEBSITE_CHECK_DAYS = 28
+DNS_ERROR_PAGE = b"dns resolution error"
 WAYBACK_API = "https://archive.org/wayback/available"
 
 
@@ -58,13 +60,28 @@ def dead_websites():
     return {_website_key(entry["url"]): entry["reason"] for entry in data["websites"]}
 
 
+@functools.lru_cache(maxsize=None)
+def moved_websites():
+    """The hand-kept _data/website-moves.json: addresses a register still gives
+    that have moved, as {key: new address}."""
+    data = json.loads(pathlib.Path(MOVED_WEBSITES_FILE).read_text())
+    return {_website_key(entry["url"]): entry["moved_to"] for entry in data["websites"]}
+
+
+def moved_website(url):
+    """The address a website has moved to, or the address itself."""
+    return moved_websites().get(_website_key(url), url) if url else url
+
+
 def is_dead_website(url):
     return bool(url) and _website_key(url) in dead_websites()
 
 
 def _probe(url):
     """Why a website is gone, or None if it isn't known to be. Only a domain
-    that doesn't exist (or has no address) and a 404 or 410 count: a timeout,
+    that doesn't exist (or has no address), a page that says its own DNS failed
+    (Cloudflare's "DNS resolution error", whatever status it comes with) and a
+    404 or 410 count: a timeout,
     certificate error, 403 or 5xx may be temporary or a bot block."""
     host = urllib.parse.urlsplit(url).hostname
     if not host:
@@ -78,7 +95,13 @@ def _probe(url):
         response = requests.get(url, headers=config.HEADERS, timeout=20, allow_redirects=True, stream=True)
     except requests.exceptions.RequestException:
         return None
+    try:
+        start = next(response.iter_content(chunk_size=20000), b"")
+    except requests.exceptions.RequestException:
+        start = b""
     response.close()
+    if DNS_ERROR_PAGE in start.lower():
+        return "Page shows a DNS error"
     return {404: "Page not found (404)", 410: "Page gone (410)"}.get(response.status_code)
 
 
@@ -147,6 +170,8 @@ def link_websites(items, name, field="website", empty=None, today=None):
     """Check every item's website (check_websites) and, for one that's gone,
     swap it for <field>_archive, its Wayback Machine copy. `empty` is what the
     fetcher writes for no address (None, or "" where its pages test for that)."""
+    for item in items:
+        item[field] = moved_website(item.get(field))
     checks = check_websites([item.get(field) for item in items], name, today=today)
     for item in items:
         live, archive = website_link(item.get(field), checks)

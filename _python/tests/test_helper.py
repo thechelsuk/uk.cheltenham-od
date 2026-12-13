@@ -471,9 +471,13 @@ def test_web_address(raw, expected):
 
 
 class FakeCheckResponse:
-    def __init__(self, status_code=200, payload=None):
+    def __init__(self, status_code=200, payload=None, body=b""):
         self.status_code = status_code
         self._payload = payload
+        self._body = body
+
+    def iter_content(self, chunk_size=1):
+        yield self._body[:chunk_size]
 
     def json(self):
         return self._payload
@@ -490,11 +494,11 @@ def resolves(monkeypatch, error=None):
     monkeypatch.setattr(helper.socket, "getaddrinfo", fake_getaddrinfo)
 
 
-def answers(monkeypatch, status=None, error=None):
+def answers(monkeypatch, status=None, error=None, body=b""):
     def fake_get(url, **kwargs):
         if error is not None:
             raise error
-        return FakeCheckResponse(status)
+        return FakeCheckResponse(status, body=body)
     monkeypatch.setattr(helper.requests, "get", fake_get)
 
 
@@ -515,6 +519,19 @@ def test_only_404_and_410_count_as_dead(monkeypatch, status, expected):
     resolves(monkeypatch)
     answers(monkeypatch, status)
     assert helper._probe("https://www.example.org.uk/page") == expected
+
+
+@pytest.mark.parametrize("status", [200, 409, 530])
+def test_a_page_that_says_its_dns_failed_is_dead(monkeypatch, status):
+    resolves(monkeypatch)
+    answers(monkeypatch, status, body=b"<html><title>fishac.org.uk | DNS resolution error</title></html>")
+    assert helper._probe("https://www.example.org.uk/") == "Page shows a DNS error"
+
+
+def test_a_page_that_only_mentions_dns_in_passing_is_not_dead(monkeypatch):
+    resolves(monkeypatch)
+    answers(monkeypatch, 200, body=b"<html><p>How to fix a dns problem at home</p></html>")
+    assert helper._probe("https://www.example.org.uk/") is None
 
 
 def test_a_timeout_or_certificate_error_isnt_taken_as_dead(monkeypatch):
@@ -604,3 +621,52 @@ def test_link_websites_keeps_a_fetchers_own_field_and_empty_value(checks_dir):
         {"url": "", "url_archive": "https://web.archive.org/web/2020/https://lapsed.example.org/"},
         {"url": "", "url_archive": ""},
     ]
+
+
+# --- moved websites ------------------------------------------------------
+
+@pytest.fixture
+def moves_list(tmp_path, monkeypatch):
+    path = tmp_path / "website-moves.json"
+    path.write_text(json.dumps({"last_checked": "2026-12-13", "websites": [
+        {"url": "http://www.old.example.org/", "moved_to": "https://www.new.example.org/", "checked": "2026-12-13"},
+    ]}))
+    monkeypatch.setattr(helper, "MOVED_WEBSITES_FILE", path)
+    helper.moved_websites.cache_clear()
+    yield
+    helper.moved_websites.cache_clear()
+
+
+@pytest.mark.parametrize("url", ["http://www.old.example.org/", "https://OLD.example.org", "old.example.org/"])
+def test_a_moved_website_gets_its_new_address(moves_list, url):
+    assert helper.moved_website(url) == "https://www.new.example.org/"
+
+
+@pytest.mark.parametrize("url", ["https://other.example.org/", "", None])
+def test_other_websites_keep_their_address(moves_list, url):
+    assert helper.moved_website(url) == url
+
+
+def test_link_websites_follows_a_move_before_checking(checks_dir, moves_list):
+    items = [{"website": "http://www.old.example.org/"}, {"website": "https://live.example.org/"}]
+    helper.link_websites(items, "test", today=date(2026, 12, 13))
+    assert [i["website"] for i in items] == ["https://www.new.example.org/", "https://live.example.org/"]
+    assert "http://www.old.example.org/" not in checks_dir
+
+
+def test_a_moved_website_that_is_dead_is_treated_as_dead(checks_dir, moves_list, monkeypatch):
+    monkeypatch.setattr(helper, "_probe", lambda url: "Domain not found")
+    items = [{"website": "http://www.old.example.org/"}]
+    helper.link_websites(items, "test", today=date(2026, 12, 13))
+    assert items[0]["website"] is None
+
+
+def test_the_real_moved_websites_list_loads():
+    helper.moved_websites.cache_clear()
+    data = json.loads(helper.MOVED_WEBSITES_FILE.read_text())
+    assert data["websites"]
+    for entry in data["websites"]:
+        assert entry["url"].startswith(("http://", "https://")), entry
+        assert entry["moved_to"].startswith(("http://", "https://")), entry
+        assert entry["checked"], entry
+        assert not helper.is_dead_website(entry["moved_to"]), entry
