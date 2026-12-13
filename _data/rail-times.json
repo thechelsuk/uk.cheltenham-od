@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:20:08+00:00",
+  "generated_at": "2026-12-13T19:25:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,27 +12,6 @@
     "Reduced CrossCountry service on some routes today. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-13T19:11",
-      "expected": "2026-12-13T19:19",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T19:26",
       "expected": null,
@@ -50,8 +29,8 @@
     },
     {
       "scheduled": "2026-12-13T19:40",
-      "expected": "2026-12-13T19:40",
-      "status": "On time",
+      "expected": "2026-12-13T19:42",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -145,8 +124,8 @@
     },
     {
       "scheduled": "2026-12-13T20:15",
-      "expected": "2026-12-13T20:17",
-      "status": "Delayed",
+      "expected": "2026-12-13T20:15",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -158,20 +137,28 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T20:23",
+      "expected": "2026-12-13T20:23",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-13T19:08",
-      "expected": "2026-12-13T19:16",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Leeds",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T19:21",
       "expected": null,
@@ -185,18 +172,18 @@
     },
     {
       "scheduled": "2026-12-13T19:30",
-      "expected": "2026-12-13T19:30",
-      "status": "On time",
+      "expected": "2026-12-13T19:32",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by a late running train being in front of this one",
       "mode": "train"
     },
     {
       "scheduled": "2026-12-13T19:38",
-      "expected": "2026-12-13T19:40",
+      "expected": "2026-12-13T19:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -240,12 +227,23 @@
     },
     {
       "scheduled": "2026-12-13T20:14",
-      "expected": "2026-12-13T20:16",
-      "status": "Delayed",
+      "expected": "2026-12-13T20:14",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T20:21",
+      "expected": "2026-12-13T20:21",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
