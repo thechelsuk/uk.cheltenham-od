@@ -1,4 +1,7 @@
-# The Pi's crontab. Install or update it with:
+# The Pi's crontab. Nothing installs it by hand: run.sh calls sync.sh after each
+# pull, which installs this file whenever it changes (and refuses it unless it
+# still runs both data manifests below). The very first install on a new Pi is
+# the only manual one:
 #
 #   crontab ~/uk.cheltenham-od/_python/pi/crontab.txt
 #

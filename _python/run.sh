@@ -8,7 +8,9 @@
 #
 # It pulls the latest main, runs each script, then commits and pushes any
 # changes. Manifests are read after the pull, so a script added to one runs
-# from the next run without touching the crontab.
+# from the next run without touching the crontab. After the pull it also runs
+# _python/pi/sync.sh, which installs a changed crontab.txt or requirements.txt
+# on the Pi, so nothing is ever set up by hand there.
 #
 # git pull can replace this file while it runs, and bash reads a script as it
 # goes. So everything is inside main(), called on the last lines: bash has read
@@ -60,6 +62,8 @@ main() {
     source .venv/bin/activate
 
     git pull --rebase --quiet origin main
+
+    _python/pi/sync.sh
 
     local list
     list="$(resolve "$@")"

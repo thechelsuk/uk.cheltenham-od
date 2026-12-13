@@ -62,15 +62,11 @@ Nothing on the Pi needs changing: the next run pulls the new list.
 
 1. Give the workflow a `workflow_dispatch:` trigger and no `schedule:`. The watchdog's tests fail if any workflow still has a GitHub schedule.
 2. Add a line to `_python/pi/crontab.txt` that runs `$PI/pi/dispatch.sh <workflow>.yml` at its UK time, and the same schedule to `cloudflare/pi-watchdog/src/schedules.js`, so the watchdog can start it if the Pi is down. A test fails if the two lists differ.
-3. Push, then reinstall the crontab on the Pi with `crontab ~/uk.cheltenham-od/_python/pi/crontab.txt`. Unlike the script lists, the crontab isn't read on each pull.
+3. Push. Nothing else: the Pi installs the changed `crontab.txt` itself on its next run (see Schedule).
 
 ## Schedule
 
-The Pi's crontab is kept in the repository as `_python/pi/crontab.txt`. Install it, or update it after a change, with:
-
-```bash
-crontab ~/uk.cheltenham-od/_python/pi/crontab.txt
-```
+The Pi's crontab is kept in the repository as `_python/pi/crontab.txt`. The Pi installs it itself: after each pull, `run.sh` runs `_python/pi/sync.sh`, which installs `crontab.txt` as the Pi's crontab whenever it has changed since it was last installed, and does the same for `_python/requirements.txt` (into the Pi's virtual environment). The crontab is refused, with an error in `run.log`, unless it still runs `run.sh every-5-minutes` and `run.sh hourly`, so a push can't remove the lines that keep this going. A failed install is tried again on the next run. Only the very first install on a new Pi is by hand: `crontab ~/uk.cheltenham-od/_python/pi/crontab.txt`.
 
 It does two things:
 
@@ -79,7 +75,7 @@ It does two things:
 
 All times are UK time. The Pi's clock is on `Europe/London`, and the watchdog reads its copy of the schedules in UK time too, so a workflow set for 08:46 runs at 08:46 UK time all year. Output goes to `run.log` in the repository folder, which is gitignored.
 
-To change a schedule, edit `crontab.txt` and the matching line in `cloudflare/pi-watchdog/src/schedules.js` (the watchdog's test fails if they differ), push, and reinstall the crontab on the Pi.
+To change a schedule, edit `crontab.txt` and the matching line in `cloudflare/pi-watchdog/src/schedules.js` (the watchdog's test fails if they differ), push.
 
 ## Setup
 
