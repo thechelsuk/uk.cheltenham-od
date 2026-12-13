@@ -16,7 +16,6 @@ export const SCHEDULES = [
     { cron: "29 6 * * *", workflow: "crime-backfill-check.yml" },
     { cron: "46 8 * * *", workflow: "news-digest-daily.yml" },
     { cron: "23 4 * * MON", workflow: "refresh-weekly.yml" },
-    { cron: "23 19 * * FRI", workflow: "codeql.yml" },
     { cron: "13 20 * * FRI", workflow: "link-checker.yml" },
     { cron: "17 0 2 * *", workflow: "refresh-monthly.yml" },
     { cron: "0 10 2 * *", workflow: "data-refresh-reminder.yml" },
