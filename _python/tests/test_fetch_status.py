@@ -80,6 +80,67 @@ def test_a_new_script_that_fails_has_no_last_ok():
     assert fetch_status.update({}, False, NOW, "boom")["last_ok"] is None
 
 
+SOFT = "Overpass unavailable, kept the last good data"
+
+
+def test_a_soft_failure_keeps_last_ok_and_starts_a_warning():
+    old = {"last_ok": "2026-11-01", "failing_since": None, "last_error": None}
+    assert fetch_status.update(old, True, NOW, None, soft=SOFT) == {
+        "last_ok": "2026-11-01", "failing_since": None, "last_error": None,
+        "warning_since": "2026-11-02T09:30Z", "last_warning": SOFT}
+
+
+def test_a_repeated_soft_failure_keeps_the_warning_start():
+    old = {"last_ok": "2026-11-01", "failing_since": None, "last_error": None,
+           "warning_since": "2026-11-01T20:00Z", "last_warning": "older"}
+    new = fetch_status.update(old, True, NOW, None, soft=SOFT)
+    assert new["warning_since"] == "2026-11-01T20:00Z" and new["last_warning"] == SOFT and new["failing_since"] is None
+
+
+def test_a_soft_failure_that_lasts_a_week_becomes_a_hard_one():
+    old = {"last_ok": "2026-10-01", "failing_since": None, "last_error": None,
+           "warning_since": "2026-10-26T00:00Z", "last_warning": "older"}
+    new = fetch_status.update(old, True, NOW, None, soft=SOFT)
+    assert new["failing_since"] == "2026-10-26T00:00Z"
+    assert new["last_error"] == SOFT
+    assert "warning_since" not in new
+
+
+def test_a_soft_failure_after_a_hard_one_keeps_the_hard_start():
+    old = {"last_ok": "2026-10-01", "failing_since": "2026-10-26T00:00Z", "last_error": SOFT}
+    new = fetch_status.update(old, True, NOW, None, soft=SOFT)
+    assert new["failing_since"] == "2026-10-26T00:00Z" and "warning_since" not in new
+
+
+def test_a_success_clears_a_warning():
+    old = {"last_ok": "2026-10-01", "failing_since": None, "last_error": None,
+           "warning_since": "2026-11-01T20:00Z", "last_warning": SOFT}
+    assert fetch_status.update(old, True, NOW, None) == {
+        "last_ok": "2026-11-02", "failing_since": None, "last_error": None}
+
+
+def test_a_real_failure_drops_the_warning():
+    old = {"last_ok": "2026-10-01", "failing_since": None, "last_error": None,
+           "warning_since": "2026-11-01T20:00Z", "last_warning": SOFT}
+    assert "warning_since" not in fetch_status.update(old, False, NOW, "boom")
+
+
+def test_soft_failed_lists_scripts_with_a_warning():
+    data = {"scripts": {"_python/a.py": {"last_ok": "x", "failing_since": None, "last_error": None,
+                                         "warning_since": "2026-11-01T20:00Z", "last_warning": SOFT},
+                        "_python/b.py": {"last_ok": "x", "failing_since": None, "last_error": None}}}
+    assert fetch_status.soft_failed(data) == ["_python/a.py"]
+
+
+def test_main_records_a_soft_failure(tmp_path, status_dir):
+    path = script(tmp_path, f"import sys\nprint({fetch_status.SOFT_FAIL_PREFIX + SOFT!r}, file=sys.stderr)\n")
+    assert fetch_status.main(["refresh-monthly", path], now=NOW) == 0
+    record = read(status_dir, "refresh-monthly")["scripts"][fetch_status.key(path)]
+    assert record["warning_since"] == "2026-11-02T09:30Z"
+    assert record["last_warning"] == SOFT
+    assert record["failing_since"] is None
+
+
 # ---------------------------------------------------------------- run end to end
 
 @pytest.fixture

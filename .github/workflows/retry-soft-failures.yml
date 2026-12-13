@@ -1,0 +1,34 @@
+---
+name: Retry Soft Failures
+on:
+    workflow_dispatch:
+    # Started daily at 12 17 UK time by the Pi (_python/pi/crontab.txt), with the
+    # Cloudflare watchdog as backup. No GitHub schedule: it ran hours late.
+
+permissions:
+    contents: write
+
+jobs:
+    scheduled:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out this repo
+              uses: actions/checkout@v7
+
+            - name: Set up Python
+              uses: actions/setup-python@v7
+              with:
+                  python-version: "3.13"
+
+            - name: Install Python dependencies
+              run: python -m pip install -r _python/requirements.txt
+
+            - name: Retry the monthly fetchers that kept their last good data
+              run: |
+                  python _python/retry_soft_failures.py refresh-monthly || echo "::warning::retry_soft_failures.py failed"
+
+            - name: Commit and push if changed
+              id: commit
+              uses: ./.github/actions/commit-and-push
+              with:
+                  message: "Chore: Retry of monthly COD data pull for"

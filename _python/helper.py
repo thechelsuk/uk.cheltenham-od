@@ -10,6 +10,7 @@ import requests
 import time
 import urllib.parse
 import socket
+import sys
 import html
 from datetime import date, datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
@@ -504,31 +505,64 @@ def miles_from_centre(lat, lon):
     return haversine_miles(*config.CENTRE, lat, lon)
 
 
+class SourceUnavailable(RuntimeError):
+    """A source that could not be reached or gave nothing usable, on every
+    server and every try."""
+
+
+SOFT_FAIL_PREFIX = "SOFT-FAIL: "
+
+
+def _overpass_age_days(body):
+    stamp = (body.get("osm3s") or {}).get("timestamp_osm_base")
+    if not stamp:
+        return None
+    return (datetime.now(timezone.utc) - datetime.fromisoformat(stamp.replace("Z", "+00:00"))).total_seconds() / 86400
+
+
 def overpass(query, timeout=120):
     """Run an Overpass (OpenStreetMap) query and return its elements. Each
     server in config.OVERPASS_ENDPOINTS gets two tries, giving up on one that
     won't connect after config.OVERPASS_CONNECT_TIMEOUT seconds; a server that
-    is down, busy or replies with something other than JSON passes the query
-    to the next one. If every server fails, the whole list is tried again
-    after config.OVERPASS_ROUND_PAUSE seconds, up to config.OVERPASS_ROUNDS
-    times, since a busy server often recovers within a minute. A reply whose
-    remark reports a runtime error (the query ran out of time or memory) is
-    only partial, so it counts as a failure too."""
+    is down, busy, replies with something other than JSON or serves data more
+    than config.OVERPASS_MAX_AGE_DAYS old passes the query to the next one. If
+    every server fails, the whole list is tried again after each pause in
+    config.OVERPASS_ROUND_PAUSES, since a busy server often recovers within
+    minutes. A reply whose remark reports a runtime error (the query ran out of
+    time or memory) is only partial, so it counts as a failure too. Raises
+    SourceUnavailable when nothing answers."""
     last_error = None
-    for round_number in range(config.OVERPASS_ROUNDS):
-        if round_number:
-            time.sleep(config.OVERPASS_ROUND_PAUSE)
+    for pause in (0, *config.OVERPASS_ROUND_PAUSES):
+        if pause:
+            time.sleep(pause)
         for endpoint in config.OVERPASS_ENDPOINTS:
             try:
                 body = post(endpoint, data={"data": query}, timeout=(config.OVERPASS_CONNECT_TIMEOUT, timeout),
                             max_attempts=2).json()
                 if "runtime error" in body.get("remark", ""):
                     raise ValueError(body["remark"])
+                age = _overpass_age_days(body)
+                if age is not None and age > config.OVERPASS_MAX_AGE_DAYS:
+                    raise ValueError(f"data is {age:.0f} days old")
                 return body["elements"]
             except (requests.RequestException, ValueError, KeyError) as error:
                 last_error = error
                 print(f"Overpass {endpoint} failed: {error}")
-    raise RuntimeError(f"All Overpass endpoints failed: {last_error}")
+    raise SourceUnavailable(f"All Overpass endpoints failed: {last_error}")
+
+
+def keep_last_good(main, out_path):
+    """Run a fetcher's main(). If its source is unavailable and out_path
+    already holds the last good data, leave that file alone and print a
+    SOFT-FAIL line, which fetch_status.py records as a warning rather than a
+    failure; return the exit code. With nothing to keep, the error is raised."""
+    try:
+        main()
+    except SourceUnavailable as error:
+        if not pathlib.Path(out_path).exists():
+            raise
+        print(f"{SOFT_FAIL_PREFIX}{error}; kept the last good {pathlib.Path(out_path).name}", file=sys.stderr)
+    return 0
 
 
 def nomis_rows(dataset, timeout=30, **params):

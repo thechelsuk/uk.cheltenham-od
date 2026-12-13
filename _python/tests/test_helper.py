@@ -10,7 +10,7 @@ import pathlib
 import socket
 import subprocess
 import sys
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import pytest
 import requests
@@ -189,19 +189,53 @@ def test_overpass_tries_every_server_again_after_a_pause(calls, monkeypatch):
     calls.answers[first] = [requests.ConnectionError("busy"), requests.ConnectionError("busy"),
                             FakeResponse(200, body={"elements": [{"id": 3}]})]
     assert helper.overpass("q") == [{"id": 3}]
-    assert config.OVERPASS_ROUND_PAUSE in pauses
+    assert config.OVERPASS_ROUND_PAUSES[0] in pauses
+
+
+def test_overpass_pauses_for_longer_before_each_further_round(calls, monkeypatch):
+    pauses = []
+    monkeypatch.setattr(helper.time, "sleep", pauses.append)
+    for endpoint in config.OVERPASS_ENDPOINTS:
+        calls.answers[endpoint] = [requests.ConnectionError("down")]
+    with pytest.raises(helper.SourceUnavailable):
+        helper.overpass("q")
+    rounds = [p for p in pauses if p in config.OVERPASS_ROUND_PAUSES]
+    assert rounds == list(config.OVERPASS_ROUND_PAUSES)
+    assert list(config.OVERPASS_ROUND_PAUSES) == sorted(config.OVERPASS_ROUND_PAUSES)
+    assert config.OVERPASS_ROUND_PAUSES[0] >= 60
 
 
 def test_overpass_stops_after_its_rounds(calls):
     for endpoint in config.OVERPASS_ENDPOINTS:
         calls.answers[endpoint] = [requests.ConnectionError("down")]
-    with pytest.raises(RuntimeError):
+    with pytest.raises(helper.SourceUnavailable):
         helper.overpass("q")
-    assert len(calls) == len(config.OVERPASS_ENDPOINTS) * 2 * config.OVERPASS_ROUNDS
+    assert len(calls) == len(config.OVERPASS_ENDPOINTS) * 2 * (len(config.OVERPASS_ROUND_PAUSES) + 1)
+
+
+def test_an_unavailable_source_is_still_a_runtime_error():
+    assert issubclass(helper.SourceUnavailable, RuntimeError)
+
+
+def test_overpass_skips_a_server_whose_data_is_stale(calls):
+    """A mirror that stopped updating answers happily with old OpenStreetMap data."""
+    first, second = config.OVERPASS_ENDPOINTS[:2]
+    old = (datetime.now(timezone.utc) - timedelta(days=config.OVERPASS_MAX_AGE_DAYS + 5)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    new = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    calls.answers[first] = [FakeResponse(200, body={"osm3s": {"timestamp_osm_base": old}, "elements": [{"id": 1}]})]
+    calls.answers[second] = [FakeResponse(200, body={"osm3s": {"timestamp_osm_base": new}, "elements": [{"id": 2}]})]
+    assert helper.overpass("q") == [{"id": 2}]
+
+
+def test_overpass_accepts_a_reply_with_no_timestamp(calls):
+    calls.answers[config.OVERPASS_ENDPOINTS[0]] = [FakeResponse(200, body={"elements": [{"id": 1}]})]
+    assert helper.overpass("q") == [{"id": 1}]
 
 
 def test_the_overpass_servers_include_one_with_current_data():
     assert "https://maps.mail.ru/osm/tools/overpass/api/interpreter" in config.OVERPASS_ENDPOINTS
+    assert "https://overpass.openstreetmap.fr/api/interpreter" in config.OVERPASS_ENDPOINTS
+    assert len(config.OVERPASS_ENDPOINTS) >= 5
     assert len(set(config.OVERPASS_ENDPOINTS)) == len(config.OVERPASS_ENDPOINTS)
 
 
@@ -705,3 +739,41 @@ def test_the_real_moved_websites_list_loads():
         assert entry["moved_to"].startswith(("http://", "https://")), entry
         assert entry["checked"], entry
         assert not helper.is_dead_website(entry["moved_to"]), entry
+
+
+# --- keeping the last good data -------------------------------------------
+
+def test_a_run_that_works_returns_zero(tmp_path, capsys):
+    out = tmp_path / "x.json"
+    assert helper.keep_last_good(lambda: None, out) == 0
+    assert capsys.readouterr().err == ""
+
+
+def test_an_unavailable_source_keeps_the_last_good_file_and_warns(tmp_path, capsys):
+    out = tmp_path / "x.json"
+    out.write_text("[1]")
+
+    def main():
+        raise helper.SourceUnavailable("All Overpass endpoints failed: down")
+    assert helper.keep_last_good(main, out) == 0
+    assert out.read_text() == "[1]"
+    err = capsys.readouterr().err
+    assert err.startswith(helper.SOFT_FAIL_PREFIX)
+    assert "All Overpass endpoints failed: down" in err
+
+
+def test_an_unavailable_source_with_nothing_to_keep_is_a_hard_failure(tmp_path):
+    def main():
+        raise helper.SourceUnavailable("down")
+    with pytest.raises(helper.SourceUnavailable):
+        helper.keep_last_good(main, tmp_path / "missing.json")
+
+
+def test_other_errors_are_not_swallowed(tmp_path):
+    out = tmp_path / "x.json"
+    out.write_text("[1]")
+
+    def main():
+        raise KeyError("a bug")
+    with pytest.raises(KeyError):
+        helper.keep_last_good(main, out)

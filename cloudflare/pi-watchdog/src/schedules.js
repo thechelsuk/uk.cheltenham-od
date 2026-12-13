@@ -19,4 +19,5 @@ export const SCHEDULES = [
     { cron: "13 20 * * FRI", workflow: "link-checker.yml" },
     { cron: "17 0 2 * *", workflow: "refresh-monthly.yml" },
     { cron: "0 10 2 * *", workflow: "data-refresh-reminder.yml" },
+    { cron: "17 12 * * *", workflow: "retry-soft-failures.yml" },
 ];
