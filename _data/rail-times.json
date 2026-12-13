@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:35:08+00:00",
+  "generated_at": "2026-12-13T17:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,21 +12,6 @@
     "Reduced CrossCountry service on some routes today. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-13T17:26",
-      "expected": "2026-12-13T17:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a fault on a train in front of this one",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T17:52",
       "expected": "2026-12-13T17:52",
@@ -155,20 +140,29 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T18:40",
+      "expected": "2026-12-13T18:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-13T17:21",
-      "expected": "2026-12-13T17:32",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been delayed by a fault on a train in front of this one",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T17:45",
       "expected": "2026-12-13T17:50",
@@ -182,8 +176,8 @@
     },
     {
       "scheduled": "2026-12-13T17:50",
-      "expected": "2026-12-13T17:52",
-      "status": "Delayed",
+      "expected": "2026-12-13T17:50",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Glasgow Central",
@@ -243,6 +237,17 @@
       "operator": "CrossCountry",
       "origin": "Birmingham New Street",
       "destination": "Bristol Temple Meads",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T18:38",
+      "expected": "2026-12-13T18:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
       "reason": "",
       "mode": "train"
     }
