@@ -170,6 +170,41 @@ def test_overpass_raises_when_every_endpoint_fails(calls):
         helper.overpass("q")
 
 
+def test_overpass_gives_up_on_a_dead_server_quickly(calls):
+    """The query's time allowance is for reading the answer; a server that
+    won't even connect must not hold the run for as long."""
+    calls.answers[config.OVERPASS_ENDPOINTS[0]] = [FakeResponse(200, body={"elements": []})]
+    helper.overpass("q", timeout=120)
+    assert calls[0]["timeout"] == (config.OVERPASS_CONNECT_TIMEOUT, 120)
+    assert config.OVERPASS_CONNECT_TIMEOUT <= 15
+
+
+def test_overpass_tries_every_server_again_after_a_pause(calls, monkeypatch):
+    """A busy server (a 502 at peak) often answers a minute later."""
+    pauses = []
+    monkeypatch.setattr(helper.time, "sleep", pauses.append)
+    first = config.OVERPASS_ENDPOINTS[0]
+    for endpoint in config.OVERPASS_ENDPOINTS:
+        calls.answers[endpoint] = [requests.ConnectionError("down")]
+    calls.answers[first] = [requests.ConnectionError("busy"), requests.ConnectionError("busy"),
+                            FakeResponse(200, body={"elements": [{"id": 3}]})]
+    assert helper.overpass("q") == [{"id": 3}]
+    assert config.OVERPASS_ROUND_PAUSE in pauses
+
+
+def test_overpass_stops_after_its_rounds(calls):
+    for endpoint in config.OVERPASS_ENDPOINTS:
+        calls.answers[endpoint] = [requests.ConnectionError("down")]
+    with pytest.raises(RuntimeError):
+        helper.overpass("q")
+    assert len(calls) == len(config.OVERPASS_ENDPOINTS) * 2 * config.OVERPASS_ROUNDS
+
+
+def test_the_overpass_servers_include_one_with_current_data():
+    assert "https://maps.mail.ru/osm/tools/overpass/api/interpreter" in config.OVERPASS_ENDPOINTS
+    assert len(set(config.OVERPASS_ENDPOINTS)) == len(config.OVERPASS_ENDPOINTS)
+
+
 # --- Nomis ------------------------------------------------------------------
 
 def test_nomis_rows_parses_the_csv(calls):

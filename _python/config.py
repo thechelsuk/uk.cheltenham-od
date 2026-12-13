@@ -47,9 +47,13 @@ STREET_WORKS_URL = "https://cheltenham-od-receiver.cloudflare-10f.workers.dev/wo
 # used when a server is down or busy.
 OVERPASS_ENDPOINTS = (
     "https://overpass-api.de/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.openstreetmap.ru/api/interpreter",
 )
+OVERPASS_CONNECT_TIMEOUT = 10
+OVERPASS_ROUNDS = 2
+OVERPASS_ROUND_PAUSE = 30
 
 # --- How far each dataset searches from CENTRE (or RACECOURSE) ---------------
 # Every distance-based page uses one of four bands, defined once in

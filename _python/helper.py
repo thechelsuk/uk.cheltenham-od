@@ -506,20 +506,28 @@ def miles_from_centre(lat, lon):
 
 def overpass(query, timeout=120):
     """Run an Overpass (OpenStreetMap) query and return its elements. Each
-    server in config.OVERPASS_ENDPOINTS gets two tries; a server that is
-    down, busy or replies with something other than JSON passes the query
-    to the next one. A reply whose remark reports a runtime error (the query
-    ran out of time or memory) is only partial, so it counts as a failure too."""
+    server in config.OVERPASS_ENDPOINTS gets two tries, giving up on one that
+    won't connect after config.OVERPASS_CONNECT_TIMEOUT seconds; a server that
+    is down, busy or replies with something other than JSON passes the query
+    to the next one. If every server fails, the whole list is tried again
+    after config.OVERPASS_ROUND_PAUSE seconds, up to config.OVERPASS_ROUNDS
+    times, since a busy server often recovers within a minute. A reply whose
+    remark reports a runtime error (the query ran out of time or memory) is
+    only partial, so it counts as a failure too."""
     last_error = None
-    for endpoint in config.OVERPASS_ENDPOINTS:
-        try:
-            body = post(endpoint, data={"data": query}, timeout=timeout, max_attempts=2).json()
-            if "runtime error" in body.get("remark", ""):
-                raise ValueError(body["remark"])
-            return body["elements"]
-        except (requests.RequestException, ValueError, KeyError) as error:
-            last_error = error
-            print(f"Overpass {endpoint} failed: {error}")
+    for round_number in range(config.OVERPASS_ROUNDS):
+        if round_number:
+            time.sleep(config.OVERPASS_ROUND_PAUSE)
+        for endpoint in config.OVERPASS_ENDPOINTS:
+            try:
+                body = post(endpoint, data={"data": query}, timeout=(config.OVERPASS_CONNECT_TIMEOUT, timeout),
+                            max_attempts=2).json()
+                if "runtime error" in body.get("remark", ""):
+                    raise ValueError(body["remark"])
+                return body["elements"]
+            except (requests.RequestException, ValueError, KeyError) as error:
+                last_error = error
+                print(f"Overpass {endpoint} failed: {error}")
     raise RuntimeError(f"All Overpass endpoints failed: {last_error}")
 
 
