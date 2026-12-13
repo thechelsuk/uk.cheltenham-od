@@ -236,3 +236,14 @@ def test_map_view_is_fixed_to_an_existing_choice_and_zoomed_in():
     view = DATA["map"]
     assert view["fit_weapon"] in WEAPONS
     assert view["zoom_in"] == 1
+
+
+MAP_SCRIPT = (ROOT / "assets" / "scripts" / "blast-radius-map.js").read_text()
+
+
+def test_map_script_does_not_write_html_into_the_page():
+    assert "innerHTML =" not in MAP_SCRIPT.replace("return div.innerHTML", "")
+
+
+def test_map_script_escapes_every_ring_field_it_prints():
+    assert "escapeHtml(ring.psi)" in MAP_SCRIPT

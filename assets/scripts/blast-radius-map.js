@@ -26,7 +26,8 @@
 
     function ringName(ring) {
         return (
-            escapeHtml(ring.label) + (ring.psi ? ", " + ring.psi + " psi" : "")
+            escapeHtml(ring.label) +
+            (ring.psi ? ", " + escapeHtml(ring.psi) + " psi" : "")
         );
     }
 
@@ -82,25 +83,28 @@
 
     function drawLegend(weapon) {
         if (!legend) return;
-        var html = "";
+        legend.textContent = "";
         data.rings.forEach(function (ring) {
             var r = radiusFor(weapon, ring.id);
             if (!r) return;
-            html +=
-                '<span><i class="tier-swatch shade-' +
-                ring.shade +
-                '"></i> ' +
-                ringName(ring) +
-                (ring.line !== "solid"
-                    ? ", " + escapeHtml(ring.line) + " line"
-                    : "") +
+            var item = document.createElement("span");
+            var swatch = document.createElement("i");
+            swatch.className =
+                "tier-swatch shade-" + String(parseInt(ring.shade, 10) || 0);
+            item.appendChild(swatch);
+            var text =
+                " " +
+                ring.label +
+                (ring.psi ? ", " + ring.psi + " psi" : "") +
+                (ring.line !== "solid" ? ", " + ring.line + " line" : "") +
                 ": " +
                 r.radius_km.toFixed(1) +
                 " km (" +
                 r.radius_miles.toFixed(1) +
-                " miles)</span>";
+                " miles)";
+            item.appendChild(document.createTextNode(text));
+            legend.appendChild(item);
         });
-        legend.innerHTML = html;
     }
 
     function showRows(weapon) {
