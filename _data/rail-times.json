@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:40:08+00:00",
+  "generated_at": "2026-12-13T20:45:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,20 +12,6 @@
     "Reduced CrossCountry service on some routes today. More details and the full impact to your journey can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-13T20:40",
-      "expected": "2026-12-13T20:40",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Newton Abbot",
-      "destination": "Birmingham New Street",
-      "reason": "",
-      "calling_at": [
-        "Birmingham New Street"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T20:46",
       "expected": "2026-12-13T20:46",
@@ -154,20 +140,25 @@
         "Swindon"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T22:12",
+      "expected": "2026-12-13T22:12",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Tiverton Parkway",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Tiverton Parkway"
+      ],
+      "mode": "bus"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-13T20:38",
-      "expected": "2026-12-13T20:38",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Newton Abbot",
-      "destination": "Birmingham New Street",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-13T20:46",
       "expected": "2026-12-13T20:46",
@@ -244,6 +235,17 @@
       "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-13T22:12",
+      "expected": "2026-12-13T22:12",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Tiverton Parkway",
+      "reason": "",
+      "mode": "bus"
     }
   ],
   "replacement_buses_only": false
