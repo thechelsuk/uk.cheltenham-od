@@ -16,7 +16,6 @@ tagging quirk, not a mistake in this script. Where that's detected, `fee` is
 reported as true and the time range is used as `charging_hours`.
 """
 import os
-import sys
 import re
 from datetime import datetime, timezone
 
@@ -107,4 +106,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(helper.keep_last_good(main, OUT))
+    main()

@@ -3,7 +3,6 @@
 write _data/races.json sorted by distance to the course. Hotels change rarely, so it
 runs monthly with the other OpenStreetMap scripts."""
 import os
-import sys
 
 import config
 import helper
@@ -75,4 +74,4 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(helper.keep_last_good(main, OUT))
+    main()

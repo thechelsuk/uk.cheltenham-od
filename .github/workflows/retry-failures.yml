@@ -1,5 +1,5 @@
 ---
-name: Retry Soft Failures
+name: Retry Failures
 on:
     workflow_dispatch:
     # Started daily at 12 17 UK time by the Pi (_python/pi/crontab.txt), with the
@@ -23,9 +23,9 @@ jobs:
             - name: Install Python dependencies
               run: python -m pip install -r _python/requirements.txt
 
-            - name: Retry the monthly fetchers that kept their last good data
+            - name: Retry the monthly fetchers that failed
               run: |
-                  python _python/retry_soft_failures.py refresh-monthly || echo "::warning::retry_soft_failures.py failed"
+                  python _python/retry_failures.py refresh-monthly || echo "::warning::retry_failures.py failed"
 
             - name: Commit and push if changed
               id: commit

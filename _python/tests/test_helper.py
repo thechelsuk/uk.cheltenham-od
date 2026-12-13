@@ -197,7 +197,7 @@ def test_overpass_pauses_for_longer_before_each_further_round(calls, monkeypatch
     monkeypatch.setattr(helper.time, "sleep", pauses.append)
     for endpoint in config.OVERPASS_ENDPOINTS:
         calls.answers[endpoint] = [requests.ConnectionError("down")]
-    with pytest.raises(helper.SourceUnavailable):
+    with pytest.raises(RuntimeError):
         helper.overpass("q")
     rounds = [p for p in pauses if p in config.OVERPASS_ROUND_PAUSES]
     assert rounds == list(config.OVERPASS_ROUND_PAUSES)
@@ -208,13 +208,9 @@ def test_overpass_pauses_for_longer_before_each_further_round(calls, monkeypatch
 def test_overpass_stops_after_its_rounds(calls):
     for endpoint in config.OVERPASS_ENDPOINTS:
         calls.answers[endpoint] = [requests.ConnectionError("down")]
-    with pytest.raises(helper.SourceUnavailable):
+    with pytest.raises(RuntimeError):
         helper.overpass("q")
     assert len(calls) == len(config.OVERPASS_ENDPOINTS) * 2 * (len(config.OVERPASS_ROUND_PAUSES) + 1)
-
-
-def test_an_unavailable_source_is_still_a_runtime_error():
-    assert issubclass(helper.SourceUnavailable, RuntimeError)
 
 
 def test_overpass_skips_a_server_whose_data_is_stale(calls):
@@ -739,41 +735,3 @@ def test_the_real_moved_websites_list_loads():
         assert entry["moved_to"].startswith(("http://", "https://")), entry
         assert entry["checked"], entry
         assert not helper.is_dead_website(entry["moved_to"]), entry
-
-
-# --- keeping the last good data -------------------------------------------
-
-def test_a_run_that_works_returns_zero(tmp_path, capsys):
-    out = tmp_path / "x.json"
-    assert helper.keep_last_good(lambda: None, out) == 0
-    assert capsys.readouterr().err == ""
-
-
-def test_an_unavailable_source_keeps_the_last_good_file_and_warns(tmp_path, capsys):
-    out = tmp_path / "x.json"
-    out.write_text("[1]")
-
-    def main():
-        raise helper.SourceUnavailable("All Overpass endpoints failed: down")
-    assert helper.keep_last_good(main, out) == 0
-    assert out.read_text() == "[1]"
-    err = capsys.readouterr().err
-    assert err.startswith(helper.SOFT_FAIL_PREFIX)
-    assert "All Overpass endpoints failed: down" in err
-
-
-def test_an_unavailable_source_with_nothing_to_keep_is_a_hard_failure(tmp_path):
-    def main():
-        raise helper.SourceUnavailable("down")
-    with pytest.raises(helper.SourceUnavailable):
-        helper.keep_last_good(main, tmp_path / "missing.json")
-
-
-def test_other_errors_are_not_swallowed(tmp_path):
-    out = tmp_path / "x.json"
-    out.write_text("[1]")
-
-    def main():
-        raise KeyError("a bug")
-    with pytest.raises(KeyError):
-        helper.keep_last_good(main, out)

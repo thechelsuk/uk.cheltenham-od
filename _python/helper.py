@@ -10,7 +10,6 @@ import requests
 import time
 import urllib.parse
 import socket
-import sys
 import html
 from datetime import date, datetime, timedelta, timezone
 import xml.etree.ElementTree as ET
@@ -505,14 +504,6 @@ def miles_from_centre(lat, lon):
     return haversine_miles(*config.CENTRE, lat, lon)
 
 
-class SourceUnavailable(RuntimeError):
-    """A source that could not be reached or gave nothing usable, on every
-    server and every try."""
-
-
-SOFT_FAIL_PREFIX = "SOFT-FAIL: "
-
-
 def _overpass_age_days(body):
     stamp = (body.get("osm3s") or {}).get("timestamp_osm_base")
     if not stamp:
@@ -529,8 +520,7 @@ def overpass(query, timeout=120):
     every server fails, the whole list is tried again after each pause in
     config.OVERPASS_ROUND_PAUSES, since a busy server often recovers within
     minutes. A reply whose remark reports a runtime error (the query ran out of
-    time or memory) is only partial, so it counts as a failure too. Raises
-    SourceUnavailable when nothing answers."""
+    time or memory) is only partial, so it counts as a failure too.."""
     last_error = None
     for pause in (0, *config.OVERPASS_ROUND_PAUSES):
         if pause:
@@ -548,21 +538,7 @@ def overpass(query, timeout=120):
             except (requests.RequestException, ValueError, KeyError) as error:
                 last_error = error
                 print(f"Overpass {endpoint} failed: {error}")
-    raise SourceUnavailable(f"All Overpass endpoints failed: {last_error}")
-
-
-def keep_last_good(main, out_path):
-    """Run a fetcher's main(). If its source is unavailable and out_path
-    already holds the last good data, leave that file alone and print a
-    SOFT-FAIL line, which fetch_status.py records as a warning rather than a
-    failure; return the exit code. With nothing to keep, the error is raised."""
-    try:
-        main()
-    except SourceUnavailable as error:
-        if not pathlib.Path(out_path).exists():
-            raise
-        print(f"{SOFT_FAIL_PREFIX}{error}; kept the last good {pathlib.Path(out_path).name}", file=sys.stderr)
-    return 0
+    raise RuntimeError(f"All Overpass endpoints failed: {last_error}")
 
 
 def nomis_rows(dataset, timeout=30, **params):

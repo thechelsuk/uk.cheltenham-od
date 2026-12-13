@@ -61,33 +61,14 @@ def last_error(lines, code):
     return f"exit code {code}"
 
 
-SOFT_FAIL_PREFIX = "SOFT-FAIL: "
-SOFT_FAIL_DAYS = 7
-
-
-def update(record, ok, now, error, soft=None):
-    stamp = now.strftime("%Y-%m-%dT%H:%MZ")
-    if soft:
-        if record.get("failing_since"):
-            return {"last_ok": record.get("last_ok"), "failing_since": record["failing_since"], "last_error": soft}
-        since = record.get("warning_since") or stamp
-        started = datetime.strptime(since, "%Y-%m-%dT%H:%MZ").replace(tzinfo=timezone.utc)
-        if (now - started).days >= SOFT_FAIL_DAYS:
-            return {"last_ok": record.get("last_ok"), "failing_since": since, "last_error": soft}
-        return {"last_ok": record.get("last_ok"), "failing_since": None, "last_error": None,
-                "warning_since": since, "last_warning": soft}
+def update(record, ok, now, error):
     if ok:
         return {"last_ok": now.date().isoformat(), "failing_since": None, "last_error": None}
     return {
         "last_ok": record.get("last_ok"),
-        "failing_since": record.get("failing_since") or stamp,
+        "failing_since": record.get("failing_since") or now.strftime("%Y-%m-%dT%H:%MZ"),
         "last_error": error,
     }
-
-
-def soft_failed(data):
-    """The scripts in a runner's status file that are under a warning."""
-    return [name for name, record in (data.get("scripts") or {}).items() if record.get("warning_since")]
 
 
 def key(script):
@@ -113,7 +94,7 @@ def run(script, args):
     return proc.returncode, list(tail)
 
 
-def record(runner, script, ok, error, now, soft=None):
+def record(runner, script, ok, error, now):
     path = STATUS_DIR / f"{runner}.json"
     try:
         data = json.loads(path.read_text())
@@ -121,7 +102,7 @@ def record(runner, script, ok, error, now, soft=None):
         data = {}
     scripts = dict(data.get("scripts") or {})
     name = key(script)
-    new = update(scripts.get(name) or {}, ok, now, error, soft)
+    new = update(scripts.get(name) or {}, ok, now, error)
     if scripts.get(name) == new and data.get("runner") == runner:
         return
     scripts[name] = new
@@ -137,12 +118,8 @@ def main(argv=None, now=None):
     runner, script, args = argv[0], argv[1], argv[2:]
     code, tail = run(script, args)
     error = None if code == 0 else redact(last_error(tail, code), os.environ)
-    soft = None
-    if code == 0:
-        lines = [line.strip() for line in tail if line.startswith(SOFT_FAIL_PREFIX)]
-        soft = redact(lines[-1][len(SOFT_FAIL_PREFIX):], os.environ) if lines else None
     try:
-        record(runner, script, code == 0, error, now or datetime.now(timezone.utc), soft)
+        record(runner, script, code == 0, error, now or datetime.now(timezone.utc))
     except OSError as exc:
         # Never let the bookkeeping change the outcome of the run.
         print(f"fetch_status: could not record {script}: {exc}", file=sys.stderr)

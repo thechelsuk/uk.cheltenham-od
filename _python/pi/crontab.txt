@@ -29,4 +29,4 @@ PI=/home/mat/uk.cheltenham-od/_python
 13 20 * * FRI       $PI/pi/dispatch.sh link-checker.yml >> $LOG 2>&1
 17 0 2 * *          $PI/pi/dispatch.sh refresh-monthly.yml >> $LOG 2>&1
 0 10 2 * *          $PI/pi/dispatch.sh data-refresh-reminder.yml >> $LOG 2>&1
-17 12 * * *         $PI/pi/dispatch.sh retry-soft-failures.yml >> $LOG 2>&1
+17 12 * * *         $PI/pi/dispatch.sh retry-failures.yml >> $LOG 2>&1
