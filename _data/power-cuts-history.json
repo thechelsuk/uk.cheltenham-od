@@ -4,12 +4,37 @@
   "source_url": "https://connecteddata.nationalgrid.co.uk/dataset/live-power-cuts",
   "licence": "WPD Open Data Licence",
   "refresh": "every 5 minutes",
-  "count": 97,
+  "count": 98,
   "records": [
+    {
+      "first_seen_iso": "2026-12-14T13:10:08Z",
+      "fault_id": "INCD-366551-f",
+      "status": "Awaiting",
+      "planned": false,
+      "category": "Hv Overhead",
+      "confirmed_off": 2,
+      "predicted_off": 0,
+      "restored": 0,
+      "affected": 2,
+      "voltage": "HV",
+      "date_of_reported_fault": "2026-12-14T11:00:00",
+      "last_updated": "2026-12-14T12:54:00",
+      "date_of_restoration": "",
+      "etr": "",
+      "planned_start": "",
+      "planned_end": "",
+      "planned_off": 0,
+      "lat": 51.91353,
+      "lon": -1.754085,
+      "postcodes": [
+        "GL54 2JS"
+      ],
+      "last_seen_iso": "2026-12-14T13:10:08Z"
+    },
     {
       "first_seen_iso": "2026-12-14T10:55:07Z",
       "fault_id": "INCD-22437-l",
-      "status": "In Progress",
+      "status": "Restored",
       "planned": true,
       "category": "Hv Planned",
       "confirmed_off": 9,
@@ -19,7 +44,7 @@
       "voltage": "HV",
       "date_of_reported_fault": "2026-12-14T09:30:00",
       "last_updated": "2026-12-14T11:43:00",
-      "date_of_restoration": "",
+      "date_of_restoration": "2026-12-14T13:00:08Z",
       "etr": "",
       "planned_start": "2026-12-14T09:30:00",
       "planned_end": "2026-12-14T11:00:00",
@@ -29,7 +54,8 @@
       "postcodes": [
         "GL54 2JS"
       ],
-      "last_seen_iso": "2026-12-14T13:00:08Z"
+      "last_seen_iso": "2026-12-14T13:00:08Z",
+      "resolved_iso": "2026-12-14T13:00:08Z"
     },
     {
       "first_seen_iso": "2026-12-11T08:55:08Z",
