@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:10:09+00:00",
+  "generated_at": "2026-12-14T21:15:17+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,30 +12,6 @@
     "A reduced CrossCountry service is in operation on some routes. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-14T21:07",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "University",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Spondon",
-        "Long Eaton",
-        "Attenborough",
-        "Beeston",
-        "Nottingham"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-14T21:12",
       "expected": "2026-12-14T21:14",
@@ -53,8 +29,8 @@
     },
     {
       "scheduled": "2026-12-14T21:15",
-      "expected": "2026-12-14T21:17",
-      "status": "Delayed",
+      "expected": "2026-12-14T21:15",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -170,20 +146,23 @@
         "Swindon"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-14T22:21",
+      "expected": "2026-12-14T22:21",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Leicester",
+      "destination": "Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-14T21:05",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "This service has been cancelled because of a shortage of train drivers",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-14T21:10",
       "expected": "2026-12-14T21:13",
@@ -197,8 +176,8 @@
     },
     {
       "scheduled": "2026-12-14T21:14",
-      "expected": "2026-12-14T21:16",
-      "status": "Delayed",
+      "expected": "2026-12-14T21:14",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -269,6 +248,17 @@
       "operator": "Great Western Railway",
       "origin": "Westbury",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-14T22:20",
+      "expected": "2026-12-14T22:20",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Leicester",
+      "destination": "Gloucester",
       "reason": "",
       "mode": "train"
     }
