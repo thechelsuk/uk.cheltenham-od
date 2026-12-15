@@ -1,9 +1,33 @@
 {
-  "updated_iso": "2026-12-14",
+  "updated_iso": "2026-12-15",
   "source": "National Grid Electricity Distribution",
   "source_url": "https://connecteddata.nationalgrid.co.uk/dataset/live-power-cuts",
   "licence": "WPD Open Data Licence",
   "refresh": "every 5 minutes",
-  "count": 0,
-  "incidents": []
+  "count": 1,
+  "incidents": [
+    {
+      "fault_id": "INCD-22457-l",
+      "status": "In Progress",
+      "planned": true,
+      "category": "Lv Planned",
+      "confirmed_off": 2,
+      "predicted_off": 0,
+      "restored": 0,
+      "affected": 2,
+      "voltage": "LV",
+      "date_of_reported_fault": "2026-12-15T09:00:00",
+      "last_updated": "2026-12-15T10:14:00",
+      "date_of_restoration": "",
+      "etr": "",
+      "planned_start": "2026-12-15T09:00:00",
+      "planned_end": "2026-12-15T16:00:00",
+      "planned_off": 2,
+      "lat": 51.97375,
+      "lon": -2.024585,
+      "postcodes": [
+        "GL52 9RB"
+      ]
+    }
+  ]
 }
