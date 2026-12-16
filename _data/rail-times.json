@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:15:10+00:00",
+  "generated_at": "2026-12-16T10:20:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,13 +8,11 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [
-    "Trains running between Derby and Chesterfield may be cancelled or delayed. Latest information can be found in the Disruptions area of the National Rail website ."
-  ],
+  "messages": [],
   "departures": [
     {
       "scheduled": "2026-12-16T09:52",
-      "expected": "2026-12-16T10:35",
+      "expected": "2026-12-16T10:38",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -34,37 +32,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-16T10:12",
-      "expected": "2026-12-16T10:14",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Morpeth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T10:15",
-      "expected": "2026-12-16T10:25",
+      "expected": "2026-12-16T10:24",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -100,8 +69,8 @@
     },
     {
       "scheduled": "2026-12-16T10:29",
-      "expected": "2026-12-16T10:29",
-      "status": "On time",
+      "expected": "2026-12-16T10:32",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
@@ -144,7 +113,7 @@
     },
     {
       "scheduled": "2026-12-16T10:40",
-      "expected": "2026-12-16T10:45",
+      "expected": "2026-12-16T10:48",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -177,12 +146,33 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T10:52",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Newcastle",
+      "destination": "Plymouth",
+      "reason": "This service has been delayed by a fault with the signalling system",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-16T09:50",
-      "expected": "2026-12-16T10:34",
+      "expected": "2026-12-16T10:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -192,19 +182,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-16T10:11",
-      "expected": "2026-12-16T10:11",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T10:14",
-      "expected": "2026-12-16T10:24",
+      "expected": "2026-12-16T10:23",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -237,8 +216,8 @@
     },
     {
       "scheduled": "2026-12-16T10:28",
-      "expected": "2026-12-16T10:28",
-      "status": "On time",
+      "expected": "2026-12-16T10:31",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
@@ -259,7 +238,7 @@
     },
     {
       "scheduled": "2026-12-16T10:38",
-      "expected": "2026-12-16T10:44",
+      "expected": "2026-12-16T10:47",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -277,6 +256,17 @@
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T10:50",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Newcastle",
+      "destination": "Plymouth",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "mode": "train"
     }
   ],
