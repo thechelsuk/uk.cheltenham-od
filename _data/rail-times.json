@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:40:09+00:00",
+  "generated_at": "2026-12-16T20:45:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,28 +11,8 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-16T20:42",
-      "expected": "2026-12-16T20:42",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T20:52",
-      "expected": "2026-12-16T21:01",
+      "expected": "2026-12-16T21:02",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -133,13 +113,13 @@
     },
     {
       "scheduled": "2026-12-16T21:34",
-      "expected": "2026-12-16T21:34",
-      "status": "On time",
+      "expected": "2026-12-16T21:36",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Worcester Shrub Hill",
-      "reason": "",
+      "reason": "This service has been delayed by a late running train being in front of this one",
       "calling_at": [
         "Ashchurch for Tewkesbury",
         "Worcester Shrub Hill"
@@ -197,12 +177,27 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T22:03",
+      "expected": "2026-12-16T22:03",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-16T20:50",
-      "expected": "2026-12-16T21:00",
+      "expected": "2026-12-16T21:01",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -246,13 +241,13 @@
     },
     {
       "scheduled": "2026-12-16T21:33",
-      "expected": "2026-12-16T21:33",
-      "status": "On time",
+      "expected": "2026-12-16T21:35",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Worcester Shrub Hill",
-      "reason": "",
+      "reason": "This service has been delayed by a late running train being in front of this one",
       "mode": "train"
     },
     {
@@ -285,6 +280,17 @@
       "operator": "Great Western Railway",
       "origin": "Great Malvern",
       "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T22:01",
+      "expected": "2026-12-16T22:01",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
       "reason": "",
       "mode": "train"
     }
