@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:30:09+00:00",
+  "generated_at": "2026-12-16T16:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,29 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-16T16:31",
-      "expected": "2026-12-16T16:31",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Paignton",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Dawlish",
-        "Teignmouth",
-        "Newton Abbot",
-        "Torquay",
-        "Paignton"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-16T16:40",
       "expected": "2026-12-16T16:40",
@@ -55,7 +32,7 @@
     },
     {
       "scheduled": "2026-12-16T16:40",
-      "expected": "2026-12-16T16:44",
+      "expected": "2026-12-16T16:42",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -199,34 +176,39 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T17:25",
+      "expected": "2026-12-16T17:25",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Westbury",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads",
+        "Keynsham",
+        "Oldfield Park",
+        "Bath Spa",
+        "Freshford",
+        "Avoncliff",
+        "Bradford-on-Avon",
+        "Trowbridge",
+        "Westbury"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-16T16:30",
-      "expected": "2026-12-16T16:30",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Paignton",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-16T16:31",
-      "expected": "2026-12-16T16:31",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "London Paddington",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T16:38",
-      "expected": "2026-12-16T16:43",
+      "expected": "2026-12-16T16:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -287,6 +269,28 @@
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T17:24",
+      "expected": "2026-12-16T17:24",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Westbury",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T17:26",
+      "expected": "2026-12-16T17:26",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Transport for Wales",
+      "origin": "Cardiff Central",
+      "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
     }
