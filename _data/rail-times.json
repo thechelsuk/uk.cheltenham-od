@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:35:09+00:00",
+  "generated_at": "2026-12-16T10:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,7 +12,7 @@
   "departures": [
     {
       "scheduled": "2026-12-16T09:52",
-      "expected": "2026-12-16T10:39",
+      "expected": "2026-12-16T10:41",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -33,7 +33,7 @@
     },
     {
       "scheduled": "2026-12-16T10:29",
-      "expected": "2026-12-16T10:36",
+      "expected": "2026-12-16T10:38",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -77,7 +77,7 @@
     },
     {
       "scheduled": "2026-12-16T10:40",
-      "expected": "2026-12-16T10:50",
+      "expected": "2026-12-16T10:49",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -134,7 +134,7 @@
     },
     {
       "scheduled": "2026-12-16T10:59",
-      "expected": "2026-12-16T11:03",
+      "expected": "2026-12-16T11:02",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -211,12 +211,29 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T11:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-16T09:50",
-      "expected": "2026-12-16T10:38",
+      "expected": "2026-12-16T10:40",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -227,7 +244,7 @@
     },
     {
       "scheduled": "2026-12-16T10:28",
-      "expected": "2026-12-16T10:35",
+      "expected": "2026-12-16T10:36",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -237,19 +254,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-16T10:31",
-      "expected": "2026-12-16T10:35",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "London Paddington",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T10:38",
-      "expected": "2026-12-16T10:49",
+      "expected": "2026-12-16T10:48",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -282,7 +288,7 @@
     },
     {
       "scheduled": "2026-12-16T10:57",
-      "expected": "2026-12-16T11:02",
+      "expected": "2026-12-16T11:01",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -300,6 +306,17 @@
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T11:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
