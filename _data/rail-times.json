@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T18:45:09+00:00",
+  "generated_at": "2026-12-16T18:50:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,20 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-16T18:40",
-      "expected": "2026-12-16T18:46",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Birmingham New Street",
-      "reason": "",
-      "calling_at": [
-        "Birmingham New Street"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-16T18:40",
       "expected": "2026-12-16T18:51",
@@ -46,8 +32,8 @@
     },
     {
       "scheduled": "2026-12-16T18:48",
-      "expected": "2026-12-16T18:48",
-      "status": "On time",
+      "expected": "2026-12-16T18:50",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Frome",
@@ -67,21 +53,13 @@
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Cardiff Central via Gloucester and Plymouth via Gloucester",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "calling_at": [
         "Gloucester",
         "Chepstow",
         "Newport (South Wales)",
-        "Cardiff Central",
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
+        "Cardiff Central"
       ],
       "mode": "train"
     },
@@ -183,24 +161,28 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T19:30",
+      "expected": "2026-12-16T19:32",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-16T18:38",
-      "expected": "2026-12-16T18:45",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Bristol Temple Meads",
-      "destination": "Birmingham New Street",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-16T18:47",
-      "expected": "2026-12-16T18:47",
-      "status": "On time",
+      "expected": "2026-12-16T18:49",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Frome",
@@ -215,7 +197,7 @@
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Cardiff Central via Gloucester and Plymouth via Gloucester",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     },
@@ -271,6 +253,17 @@
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T19:28",
+      "expected": "2026-12-16T19:31",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Manchester Piccadilly",
+      "destination": "Bristol Temple Meads",
       "reason": "",
       "mode": "train"
     }
