@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:15:09+00:00",
+  "generated_at": "2026-12-16T20:20:10+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,45 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-16T20:12",
-      "expected": "2026-12-16T20:14",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Doncaster",
-        "Wakefield Westgate",
-        "Leeds"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-16T20:15",
-      "expected": "2026-12-16T20:15",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-16T20:23",
       "expected": "2026-12-16T20:23",
@@ -90,13 +51,13 @@
     },
     {
       "scheduled": "2026-12-16T20:52",
-      "expected": "2026-12-16T20:52",
-      "status": "On time",
+      "expected": "2026-12-16T20:55",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Plymouth",
-      "reason": "",
+      "reason": "This service has been delayed by a fault on a train in front of this one",
       "calling_at": [
         "Bristol Parkway",
         "Bristol Temple Meads",
@@ -168,31 +129,44 @@
         "Birmingham New Street"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
-    {
-      "scheduled": "2026-12-16T20:10",
-      "expected": "2026-12-16T20:12",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Leeds",
-      "reason": "",
-      "mode": "train"
     },
     {
-      "scheduled": "2026-12-16T20:14",
-      "expected": "2026-12-16T20:14",
+      "scheduled": "2026-12-16T21:15",
+      "expected": "2026-12-16T21:15",
       "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Nottingham",
+      "origin": "Birmingham New Street",
       "destination": "Cardiff Central via Gloucester",
       "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
       "mode": "train"
     },
+    {
+      "scheduled": "2026-12-16T21:34",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
+      "mode": "train"
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-16T20:22",
       "expected": "2026-12-16T20:22",
@@ -228,13 +202,13 @@
     },
     {
       "scheduled": "2026-12-16T20:50",
-      "expected": "2026-12-16T20:50",
-      "status": "On time",
+      "expected": "2026-12-16T20:54",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Plymouth",
-      "reason": "",
+      "reason": "This service has been delayed by a fault on a train in front of this one",
       "mode": "train"
     },
     {
@@ -256,6 +230,28 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T21:14",
+      "expected": "2026-12-16T21:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-16T21:33",
+      "expected": null,
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "London Paddington",
+      "destination": "Worcester Shrub Hill",
       "reason": "",
       "mode": "train"
     }
