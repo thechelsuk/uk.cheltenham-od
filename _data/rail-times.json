@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:35:08+00:00",
+  "generated_at": "2026-12-17T17:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,24 +12,6 @@
     "Trains running between Birmingham New Street and Kings Norton / Cheltenham Spa may be delayed by up to 25 minutes, cancelled or revised. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-17T17:19",
-      "expected": "2026-12-17T17:35",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-17T17:31",
       "expected": "2026-12-17T17:40",
@@ -47,8 +29,8 @@
     },
     {
       "scheduled": "2026-12-17T17:40",
-      "expected": "2026-12-17T17:40",
-      "status": "On time",
+      "expected": "2026-12-17T17:42",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -190,20 +172,25 @@
         "Newcastle"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-17T17:18",
-      "expected": "2026-12-17T17:34",
-      "status": "Delayed",
+      "scheduled": "2026-12-17T18:19",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
-      "reason": "",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-17T17:29",
       "expected": "2026-12-17T17:39",
@@ -217,7 +204,7 @@
     },
     {
       "scheduled": "2026-12-17T17:31",
-      "expected": "2026-12-17T17:43",
+      "expected": "2026-12-17T17:47",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -228,7 +215,7 @@
     },
     {
       "scheduled": "2026-12-17T17:38",
-      "expected": "2026-12-17T17:40",
+      "expected": "2026-12-17T17:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -279,6 +266,17 @@
       "origin": "Plymouth",
       "destination": "Birmingham New Street",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T18:18",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
