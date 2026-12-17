@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:50:09+00:00",
+  "generated_at": "2026-12-17T21:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,22 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-17T21:52",
-      "expected": "2026-12-17T21:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-17T21:53",
       "expected": null,
@@ -97,8 +81,8 @@
     },
     {
       "scheduled": "2026-12-17T22:21",
-      "expected": "2026-12-17T22:21",
-      "status": "On time",
+      "expected": "2026-12-17T22:23",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Leicester",
@@ -111,8 +95,8 @@
     },
     {
       "scheduled": "2026-12-17T22:52",
-      "expected": "2026-12-17T22:52",
-      "status": "On time",
+      "expected": "2026-12-17T22:54",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
@@ -123,20 +107,23 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T22:57",
+      "expected": "2026-12-17T22:57",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-17T21:50",
-      "expected": "2026-12-17T21:47",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-17T21:51",
       "expected": null,
@@ -183,8 +170,8 @@
     },
     {
       "scheduled": "2026-12-17T22:20",
-      "expected": "2026-12-17T22:20",
-      "status": "On time",
+      "expected": "2026-12-17T22:22",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Leicester",
@@ -194,7 +181,7 @@
     },
     {
       "scheduled": "2026-12-17T22:26",
-      "expected": "2026-12-17T22:40",
+      "expected": "2026-12-17T22:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -216,12 +203,23 @@
     },
     {
       "scheduled": "2026-12-17T22:50",
-      "expected": "2026-12-17T22:52",
+      "expected": "2026-12-17T22:53",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Bristol Temple Meads",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T22:55",
+      "expected": "2026-12-17T22:55",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
       "reason": "",
       "mode": "train"
     }
