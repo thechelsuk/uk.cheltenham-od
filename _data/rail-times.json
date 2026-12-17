@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T06:20:09+00:00",
+  "generated_at": "2026-12-17T06:30:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,25 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-17T06:25",
-      "expected": "2026-12-17T06:25",
-      "status": "On time",
-      "platform": "BUS",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Newport (South Wales)",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)"
-      ],
-      "mode": "bus"
-    },
     {
       "scheduled": "2026-12-17T06:41",
       "expected": null,
@@ -195,20 +176,28 @@
         "Worcester Shrub Hill"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T07:36",
+      "expected": "2026-12-17T07:36",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-17T06:25",
-      "expected": "2026-12-17T06:25",
-      "status": "On time",
-      "platform": "BUS",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Newport (South Wales)",
-      "reason": "",
-      "mode": "bus"
-    },
     {
       "scheduled": "2026-12-17T06:40",
       "expected": null,
@@ -294,6 +283,17 @@
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T07:36",
+      "expected": "2026-12-17T07:36",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
