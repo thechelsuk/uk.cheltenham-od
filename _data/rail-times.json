@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:25:10+00:00",
+  "generated_at": "2026-12-17T15:30:06+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -8,11 +8,13 @@
     "name": "Cheltenham Spa",
     "crs": "CNM"
   },
-  "messages": [],
+  "messages": [
+    "Trains running between Birmingham New Street and Kings Norton / Cheltenham Spa may be delayed by up to 45 minutes, cancelled or revised. Latest information can be found in the Disruptions area of the National Rail website ."
+  ],
   "departures": [
     {
       "scheduled": "2026-12-17T15:29",
-      "expected": "2026-12-17T15:37",
+      "expected": "2026-12-17T15:38",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -83,7 +85,7 @@
     },
     {
       "scheduled": "2026-12-17T15:52",
-      "expected": null,
+      "expected": "2026-12-17T16:04",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -173,23 +175,30 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T16:15",
+      "expected": "2026-12-17T16:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-17T15:26",
-      "expected": "2026-12-17T15:26",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-17T15:28",
-      "expected": "2026-12-17T15:36",
+      "expected": "2026-12-17T15:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -211,8 +220,8 @@
     },
     {
       "scheduled": "2026-12-17T15:38",
-      "expected": "2026-12-17T15:40",
-      "status": "Delayed",
+      "expected": "2026-12-17T15:38",
+      "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -233,7 +242,7 @@
     },
     {
       "scheduled": "2026-12-17T15:50",
-      "expected": null,
+      "expected": "2026-12-17T16:03",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -261,6 +270,17 @@
       "operator": "CrossCountry",
       "origin": "Penzance",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T16:15",
+      "expected": "2026-12-17T16:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
