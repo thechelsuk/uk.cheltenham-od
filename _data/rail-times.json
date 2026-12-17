@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:05:09+00:00",
+  "generated_at": "2026-12-17T14:10:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -28,7 +28,7 @@
     },
     {
       "scheduled": "2026-12-17T13:52",
-      "expected": "2026-12-17T14:17",
+      "expected": "2026-12-17T14:18",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -48,29 +48,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-17T14:03",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "This service has been cancelled because of trespassers on the railway earlier today",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Didcot Parkway",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-17T14:12",
-      "expected": "2026-12-17T14:18",
+      "expected": "2026-12-17T14:17",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -169,6 +148,26 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T14:40",
+      "expected": "2026-12-17T14:40",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -185,7 +184,7 @@
     },
     {
       "scheduled": "2026-12-17T13:50",
-      "expected": "2026-12-17T14:16",
+      "expected": "2026-12-17T14:17",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -196,7 +195,7 @@
     },
     {
       "scheduled": "2026-12-17T14:10",
-      "expected": "2026-12-17T14:17",
+      "expected": "2026-12-17T14:16",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -240,8 +239,8 @@
     },
     {
       "scheduled": "2026-12-17T14:28",
-      "expected": "2026-12-17T14:30",
-      "status": "Delayed",
+      "expected": "2026-12-17T14:28",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
@@ -251,13 +250,24 @@
     },
     {
       "scheduled": "2026-12-17T14:31",
-      "expected": "2026-12-17T14:37",
+      "expected": "2026-12-17T14:36",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by a late running train being in front of this one",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-17T14:38",
+      "expected": "2026-12-17T14:38",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Birmingham New Street",
+      "reason": "",
       "mode": "train"
     }
   ],
