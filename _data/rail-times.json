@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:25:15+00:00",
+  "generated_at": "2026-12-18T12:30:11+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -69,7 +69,7 @@
     },
     {
       "scheduled": "2026-12-18T12:40",
-      "expected": "2026-12-18T12:55",
+      "expected": "2026-12-18T12:57",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -178,20 +178,30 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-18T13:12",
+      "expected": "2026-12-18T13:14",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "This service has been delayed by a fault with the signalling system",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Wolverhampton",
+        "Stafford",
+        "Stoke-on-Trent",
+        "Macclesfield",
+        "Stockport",
+        "Manchester Piccadilly"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-18T12:26",
-      "expected": "2026-12-18T12:26",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-18T12:28",
       "expected": "2026-12-18T12:28",
@@ -227,7 +237,7 @@
     },
     {
       "scheduled": "2026-12-18T12:38",
-      "expected": "2026-12-18T12:54",
+      "expected": "2026-12-18T12:56",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -267,6 +277,17 @@
       "origin": "Cardiff Central",
       "destination": "Birmingham New Street",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-18T13:10",
+      "expected": "2026-12-18T13:13",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "mode": "train"
     }
   ],
