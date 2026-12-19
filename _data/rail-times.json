@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:20:09+00:00",
+  "generated_at": "2026-12-19T18:25:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,45 +13,6 @@
     "Trains between Birmingham New Street and Wolverhampton will be cancelled, delayed by up to 45 minutes, revised or diverted. Latest information can be found in the Disruptions area of the National Rail website."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-19T18:12",
-      "expected": "2026-12-19T18:19",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "York via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T18:19",
-      "expected": "2026-12-19T18:19",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-19T18:24",
       "expected": "2026-12-19T18:24",
@@ -102,7 +63,7 @@
     },
     {
       "scheduled": "2026-12-19T18:40",
-      "expected": "2026-12-19T18:42",
+      "expected": "2026-12-19T18:43",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -156,31 +117,51 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T18:55",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Wilnecote",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T19:03",
+      "expected": "2026-12-19T19:03",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-19T18:10",
-      "expected": "2026-12-19T18:18",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "York via Leeds",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T18:18",
-      "expected": "2026-12-19T18:18",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-19T18:23",
       "expected": "2026-12-19T18:23",
@@ -194,7 +175,7 @@
     },
     {
       "scheduled": "2026-12-19T18:25",
-      "expected": "2026-12-19T18:31",
+      "expected": "2026-12-19T18:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -216,7 +197,7 @@
     },
     {
       "scheduled": "2026-12-19T18:31",
-      "expected": "2026-12-19T18:39",
+      "expected": "2026-12-19T18:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -227,8 +208,8 @@
     },
     {
       "scheduled": "2026-12-19T18:38",
-      "expected": "2026-12-19T18:38",
-      "status": "On time",
+      "expected": "2026-12-19T18:40",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -256,6 +237,17 @@
       "origin": "Edinburgh",
       "destination": "Plymouth",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T18:54",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
