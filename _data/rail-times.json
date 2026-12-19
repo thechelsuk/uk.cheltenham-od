@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T14:35:08+00:00",
+  "generated_at": "2026-12-19T14:40:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -9,6 +9,7 @@
     "crs": "CNM"
   },
   "messages": [
+    "Trains in the Stansted area will be cancelled, delayed by up to 30 minutes or revised. Further information can be found in the Disruptions area of the National Rail website.",
     "A reduced CrossCountry service is in operation. Latest information can be found in the Disruptions area of the National Rail website .",
     "Trains in the Exeter area may be cancelled or delayed by up to 25 minutes. More details can be found in the Disruptions area of the National Rail website .",
     "Trains between Bristol Parkway and Gloucester / Cheltenham Spa may be cancelled, delayed or diverted. More details can be found in the Disruptions area of the National Rail website."
@@ -181,8 +182,8 @@
     },
     {
       "scheduled": "2026-12-19T15:12",
-      "expected": "2026-12-19T15:12",
-      "status": "On time",
+      "expected": "2026-12-19T15:14",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -210,6 +211,23 @@
         "Glasgow Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T15:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -222,17 +240,6 @@
       "origin": "Plymouth",
       "destination": "Birmingham New Street",
       "reason": "This service has been delayed by a problem currently under investigation",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T14:31",
-      "expected": "2026-12-19T14:33",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Swindon",
-      "destination": "Cheltenham Spa",
-      "reason": "",
       "mode": "train"
     },
     {
@@ -292,13 +299,24 @@
     },
     {
       "scheduled": "2026-12-19T15:10",
-      "expected": "2026-12-19T15:10",
-      "status": "On time",
+      "expected": "2026-12-19T15:13",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Glasgow Central via Leeds",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T15:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
