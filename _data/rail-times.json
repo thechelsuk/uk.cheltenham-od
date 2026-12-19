@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:20:08+00:00",
+  "generated_at": "2026-12-19T16:25:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,13 +10,12 @@
   },
   "messages": [
     "Trains in the Stansted area will be cancelled, delayed by up to 30 minutes or revised. Further information can be found in the Disruptions area of the National Rail website.",
-    "A reduced CrossCountry service is in operation. Latest information can be found in the Disruptions area of the National Rail website .",
-    "Trains between Bristol Parkway and Gloucester / Cheltenham Spa may be cancelled, delayed by up to 30 minutes or diverted. More details can be found in the Disruptions area of the National Rail website."
+    "A reduced CrossCountry service is in operation. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
     {
       "scheduled": "2026-12-19T16:12",
-      "expected": "2026-12-19T16:29",
+      "expected": "2026-12-19T16:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -41,25 +40,6 @@
         "Berwick-upon-Tweed",
         "Dunbar",
         "Edinburgh"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T16:23",
-      "expected": "2026-12-19T16:23",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
       ],
       "mode": "train"
     },
@@ -128,7 +108,7 @@
     },
     {
       "scheduled": "2026-12-19T16:48",
-      "expected": "2026-12-19T17:01",
+      "expected": "2026-12-19T17:02",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -162,12 +142,35 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T16:55",
+      "expected": "2026-12-19T16:55",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-19T15:47",
-      "expected": "2026-12-19T16:31",
+      "expected": "2026-12-19T16:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -178,7 +181,7 @@
     },
     {
       "scheduled": "2026-12-19T16:10",
-      "expected": "2026-12-19T16:28",
+      "expected": "2026-12-19T16:29",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -188,20 +191,9 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-19T16:22",
-      "expected": "2026-12-19T16:22",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-19T16:25",
-      "expected": "2026-12-19T16:25",
-      "status": "On time",
+      "expected": "2026-12-19T16:27",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
@@ -244,7 +236,7 @@
     },
     {
       "scheduled": "2026-12-19T16:47",
-      "expected": "2026-12-19T17:00",
+      "expected": "2026-12-19T17:01",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -261,6 +253,17 @@
       "operator": "CrossCountry",
       "origin": "Aberdeen",
       "destination": "Plymouth",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T16:54",
+      "expected": "2026-12-19T16:54",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
       "reason": "",
       "mode": "train"
     }
