@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:45:08+00:00",
+  "generated_at": "2026-12-19T20:50:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,7 +15,7 @@
   "departures": [
     {
       "scheduled": "2026-12-19T20:41",
-      "expected": "2026-12-19T20:48",
+      "expected": "2026-12-19T20:49",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -168,20 +168,25 @@
         "Worcester Shrub Hill"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T21:52",
+      "expected": "2026-12-19T21:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-19T20:40",
-      "expected": "2026-12-19T20:48",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Salisbury",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-19T20:50",
       "expected": "2026-12-19T20:50",
@@ -245,6 +250,17 @@
       "operator": "Great Western Railway",
       "origin": "Salisbury",
       "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T21:50",
+      "expected": "2026-12-19T21:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads via Gloucester",
       "reason": "",
       "mode": "train"
     }
