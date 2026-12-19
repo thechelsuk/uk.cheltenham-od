@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:30:09+00:00",
+  "generated_at": "2026-12-19T15:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -16,7 +16,7 @@
   "departures": [
     {
       "scheduled": "2026-12-19T13:12",
-      "expected": "2026-12-19T15:34",
+      "expected": "2026-12-19T15:36",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -45,7 +45,7 @@
     },
     {
       "scheduled": "2026-12-19T15:12",
-      "expected": "2026-12-19T15:59",
+      "expected": "2026-12-19T16:00",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -72,21 +72,6 @@
         "Haymarket",
         "Motherwell",
         "Glasgow Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T15:29",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been cancelled because of a safety inspection of the track",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads"
       ],
       "mode": "train"
     },
@@ -132,7 +117,7 @@
     },
     {
       "scheduled": "2026-12-19T15:49",
-      "expected": "2026-12-19T16:27",
+      "expected": "2026-12-19T16:29",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -148,7 +133,7 @@
     },
     {
       "scheduled": "2026-12-19T15:52",
-      "expected": "2026-12-19T16:04",
+      "expected": "2026-12-19T16:06",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -188,12 +173,60 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T16:03",
+      "expected": "2026-12-19T16:03",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T16:12",
+      "expected": "2026-12-19T16:16",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Morpeth",
+        "Berwick-upon-Tweed",
+        "Dunbar",
+        "Edinburgh"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-19T13:10",
-      "expected": "2026-12-19T15:33",
+      "expected": "2026-12-19T15:35",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -204,7 +237,7 @@
     },
     {
       "scheduled": "2026-12-19T15:10",
-      "expected": "2026-12-19T15:58",
+      "expected": "2026-12-19T15:59",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -214,30 +247,8 @@
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-19T15:25",
-      "expected": "2026-12-19T15:31",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-19T15:27",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Manchester Piccadilly",
-      "destination": "Bristol Temple Meads",
-      "reason": "This service has been cancelled because of a safety inspection of the track",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-19T15:31",
-      "expected": "2026-12-19T15:35",
+      "expected": "2026-12-19T15:36",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -259,7 +270,7 @@
     },
     {
       "scheduled": "2026-12-19T15:47",
-      "expected": "2026-12-19T16:26",
+      "expected": "2026-12-19T16:28",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -270,7 +281,7 @@
     },
     {
       "scheduled": "2026-12-19T15:50",
-      "expected": "2026-12-19T16:03",
+      "expected": "2026-12-19T16:05",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -288,6 +299,17 @@
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-19T16:10",
+      "expected": "2026-12-19T16:15",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
       "mode": "train"
     }
   ],
