@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Emergency school closures for Cheltenham schools, from Gloucestershire
 County Council's closures page, which schools update themselves when they
-have to close (snow, a burst pipe, a power cut).
+have to close (snow, a burst pipe, a power cut). We read the page's table:
+the council's RSS feed of the same list has returned its error page since
+16 December 2026.
 
 The council lists closures for every school and library in the county, and
 drops each one once its day has passed, so we:
@@ -18,14 +20,13 @@ history, feeds/school-closures.xml and the homepage alert. The combined
 alerts feed picks up the new feed on the Pi's next run."""
 import json
 import re
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
-from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
+
+from bs4 import BeautifulSoup
 
 import helper
 
-RSS_URL = "https://www.gloucestershire.gov.uk/api/pcg-emergency-school-closures/rss-feed/get"
 SOURCE_URL = "https://www.gloucestershire.gov.uk/closures/"
 SOURCE = "Gloucestershire County Council"
 LICENCE = "None stated"
@@ -33,9 +34,8 @@ LICENCE = "None stated"
 PAGE_PATH = "/cheltenham-schools/closures"
 HISTORY_RETENTION_DAYS = 730
 
-# "Springbank Primary Academy closed on Friday, 23 October 2026": everything
-# before the last " on " is the school and its status.
-TITLE = re.compile(r"^(?P<rest>.+) on (?:[A-Za-z]+, )?(?P<date>\d{1,2} [A-Za-z]+ \d{4})\s*$")
+PAGE_CLASS = "pcg-school-closure-listing-page"
+DATE_FORMATS = ("%d %b %Y", "%d %B %Y")
 
 
 def norm(name):
@@ -59,22 +59,17 @@ def school_index(schools, aliases):
     return index
 
 
-def parse_title(title, index):
-    """(school, status, YYYY-MM-DD) for one of our schools, else None."""
-    match = TITLE.match(title.strip())
-    if not match:
-        return None
-    try:
-        day = datetime.strptime(match["date"], "%d %B %Y").date().isoformat()
-    except ValueError:
-        return None
-    rest = norm(match["rest"])
-    # The longest matching name wins, so "Dean Close School" can't swallow
-    # "Dean Close Preparatory School".
-    for key in sorted(index, key=len, reverse=True):
-        if rest.startswith(key + " "):
-            status = rest[len(key):].strip()
-            return index[key], status.capitalize(), day
+def match(name, index):
+    """One of our schools for a name on the council's page, else None."""
+    return index.get(norm(name))
+
+
+def parse_date(text):
+    for fmt in DATE_FORMATS:
+        try:
+            return datetime.strptime(text.strip(), fmt).date().isoformat()
+        except ValueError:
+            pass
     return None
 
 
@@ -82,28 +77,40 @@ def urn(school):
     return school["urn_url"].rstrip("/").split("/")[-1]
 
 
+def clean(text):
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def parse_closures(text, index):
-    """Closures for our schools from the RSS text, and the titles we skipped."""
-    root = ET.fromstring(text.lstrip("﻿"))
+    """Closures for our schools from the closures page, and the names we skipped.
+    Each school's first row carries its name (rowspan over its other days)."""
+    soup = BeautifulSoup(text, "html.parser")
+    if soup.find(class_=PAGE_CLASS) is None:
+        raise RuntimeError("the council returned a page that is not the closures page")
     closures, unmatched = [], []
-    for el in root.iter("item"):
-        title = el.findtext("title") or ""
-        parsed = parse_title(title, index)
-        if parsed is None:
-            unmatched.append(title)
+    name = None
+    table = soup.find("table")
+    for tr in table.find("tbody").find_all("tr") if table else []:
+        cells = [clean(td.get_text(" ")) for td in tr.find_all("td")]
+        if len(cells) == 4:
+            name = cells.pop(0)
+        if len(cells) != 3 or name is None:
             continue
-        school, status, day = parsed
-        posted = el.findtext("pubDate")
+        day_text, status, reason = cells
+        school, day = match(name, index), parse_date(day_text)
+        if school is None or day is None:
+            if name not in unmatched:
+                unmatched.append(name)
+            continue
         closures.append({
             "id": f"{urn(school)}-{day}",
             "urn": urn(school),
             "school": school["name"],
             "phase": school.get("phase") or "",
             "date": day,
-            "status": status,
-            "reason": re.sub(r"\s+", " ", el.findtext("description") or "").strip(),
-            "posted_iso": parsedate_to_datetime(posted).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            if posted else "",
+            "status": status.capitalize(),
+            "reason": reason,
+            "posted_iso": "",
         })
     closures.sort(key=lambda c: (c["date"], c["school"]))
     return closures, unmatched
@@ -140,16 +147,14 @@ def main():
     root = helper.repo_root()
     data_dir = root / "_data"
 
-    text = helper.get(RSS_URL).text
-    if "<rss" not in text[:500]:
-        raise RuntimeError("the council returned a page that is not the closures feed")
+    text = helper.get(SOURCE_URL).text
 
     schools = json.loads((data_dir / "schools.json").read_text())
     aliases = json.loads((data_dir / "school-closure-aliases.json").read_text()).get("aliases", {})
     closures, unmatched = parse_closures(text, school_index(schools, aliases))
     print(f"{len(closures)} closures for our schools; skipped {len(unmatched)} others")
-    for title in unmatched:
-        print(f"  skipped: {title}")
+    for name in unmatched:
+        print(f"  skipped: {name}")
 
     now = datetime.now(timezone.utc)
     now_iso = now.strftime("%Y-%m-%dT%H:%M:%SZ")

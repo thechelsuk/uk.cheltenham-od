@@ -1,5 +1,5 @@
 """Offline tests for the school closures fetcher (school-closures.py). The main
-run reads a small RSS file and schools list from a temporary folder.
+run reads a small closures page and schools list from a temporary folder.
 
 Run from the repository root:
     .venv/bin/python -m pytest _python/tests
@@ -29,14 +29,19 @@ SCHOOLS = [
 ]
 
 
-def item(title, description="", pub="Fri, 23 Oct 2026 07:06:54 Z"):
-    return (f"<item><guid isPermaLink=\"true\">https://www.gloucestershire.gov.uk/closures/</guid>"
-            f"<title>{title}</title><description>{description}</description><pubDate>{pub}</pubDate></item>")
+def row(date, status, info, school=None, span=1):
+    first = f'<td rowspan="{span}">{school}</td>' if school else ""
+    return f"<tr>{first}<td>{date}</td><td class=\"\">{status}</td><td>{info}</td></tr>"
 
 
-def rss(*items):
-    return "﻿<rss version=\"2.0\"><channel><title>Gloucestershire school closures</title>" + \
-        "".join(items) + "</channel></rss>"
+def page(*rows):
+    table = ("<div class=\"table-responsive\"><table class=\"table\"><thead><tr><th>School / library</th>"
+             "<th>Date</th><th>Status</th><th>Additional info</th></tr></thead><tbody>"
+             + "".join(rows) + "</tbody></table></div>") if rows else ""
+    return ("<html><body><div class=\"pcg-school-closure-listing-page\">"
+            "<h1 class=\"pcg-school-closure-listing-page__title\">Gloucestershire school closures</h1>"
+            "<div class=\"pcg-alert-danger pcg-lead\">Only closed schools are listed here.</div>"
+            + table + "</div></body></html>")
 
 
 # --- name matching ---------------------------------------------------------------
@@ -47,27 +52,21 @@ def test_norm_ignores_case_punctuation_and_church_of_england_spellings():
     assert sc.norm("Bourton-on-the-Water Primary School") == "bourton on the water primary school"
 
 
-def test_parse_title_matches_our_schools_and_reads_status_and_date():
+def test_match_finds_our_schools_ignoring_spelling():
     index = sc.school_index(SCHOOLS, {})
-    school, status, day = sc.parse_title("Springbank Primary Academy closed on Friday, 23 October 2026", index)
-    assert school["name"] == "Springbank Primary Academy"
-    assert (status, day) == ("Closed", "2026-10-23")
-    school, status, _ = sc.parse_title("St Marys CofE Infant School partially closed on Monday, 2 November 2026", index)
-    assert school["name"] == "St Mary's Church of England Infant School"
-    assert status == "Partially closed"
+    assert sc.match("Springbank Primary Academy", index)["name"] == "Springbank Primary Academy"
+    assert sc.match("St Marys CofE Infant School", index)["name"] == "St Mary's Church of England Infant School"
 
 
-def test_parse_title_skips_schools_and_libraries_that_are_not_ours():
+def test_match_skips_schools_and_libraries_that_are_not_ours():
     index = sc.school_index(SCHOOLS, {})
-    assert sc.parse_title("Matson Library closed on Friday, 23 October 2026", index) is None
-    assert sc.parse_title("Dinglewell Junior School closed on Friday, 23 October 2026", index) is None
-    assert sc.parse_title("Something unexpected", index) is None
+    assert sc.match("Matson Library", index) is None
+    assert sc.match("Dinglewell Junior School", index) is None
 
 
 def test_aliases_map_a_council_name_to_one_of_our_schools():
     index = sc.school_index(SCHOOLS, {"Pates GS": "Pate's Grammar School"})
-    school, _, _ = sc.parse_title("Pates GS closed on Friday, 23 October 2026", index)
-    assert school["name"] == "Pate's Grammar School"
+    assert sc.match("Pates GS", index)["name"] == "Pate's Grammar School"
 
 
 def test_an_alias_to_a_school_we_do_not_list_is_an_error():
@@ -75,26 +74,40 @@ def test_an_alias_to_a_school_we_do_not_list_is_an_error():
         sc.school_index(SCHOOLS, {"Somewhere": "Nowhere School"})
 
 
-# --- parsing the feed --------------------------------------------------------------
+# --- parsing the page --------------------------------------------------------------
 
 def test_parse_closures_builds_one_record_per_school_and_day():
-    text = rss(
-        item("Springbank Primary Academy closed on Friday, 23 October 2026",
-             "School closed to pupils due to a burst water pipe and flooding.&#xD;&#xA;Back Monday. "),
-        item("Matson Library closed on Friday, 23 October 2026", "Staff moved to Tuffley."),
+    text = page(
+        row("24 Jun 2026", "Partially closed", "Closing at 1pm.\n  Back tomorrow. ",
+            school="St Marys CofE Infant School", span=2),
+        row("23 Jun 2026", "Closed", "Red weather warning."),
+        row("23 Jun 2026", "Closed", "Staff moved to Tuffley.", school="Matson Library"),
     )
     closures, unmatched = sc.parse_closures(text, sc.school_index(SCHOOLS, {}))
-    assert closures == [{
-        "id": "140000-2026-10-23",
-        "urn": "140000",
-        "school": "Springbank Primary Academy",
-        "phase": "Primary",
-        "date": "2026-10-23",
-        "status": "Closed",
-        "reason": "School closed to pupils due to a burst water pipe and flooding. Back Monday.",
-        "posted_iso": "2026-10-23T07:06:54Z",
-    }]
-    assert unmatched == ["Matson Library closed on Friday, 23 October 2026"]
+    assert closures == [
+        {"id": "115600-2026-06-23", "urn": "115600", "school": "St Mary's Church of England Infant School",
+         "phase": "Primary", "date": "2026-06-23", "status": "Closed", "reason": "Red weather warning.",
+         "posted_iso": ""},
+        {"id": "115600-2026-06-24", "urn": "115600", "school": "St Mary's Church of England Infant School",
+         "phase": "Primary", "date": "2026-06-24", "status": "Partially closed",
+         "reason": "Closing at 1pm. Back tomorrow.", "posted_iso": ""},
+    ]
+    assert unmatched == ["Matson Library"]
+
+
+def test_parse_closures_reads_full_month_names():
+    closures, _ = sc.parse_closures(
+        page(row("2 November 2026", "Closed", "", school="Pate's Grammar School")), sc.school_index(SCHOOLS, {}))
+    assert closures[0]["date"] == "2026-11-02"
+
+
+def test_parse_closures_with_no_table_means_no_closures():
+    assert sc.parse_closures(page(), sc.school_index(SCHOOLS, {})) == ([], [])
+
+
+def test_parse_closures_stops_on_a_page_that_is_not_the_closures_page():
+    with pytest.raises(RuntimeError, match="not the closures page"):
+        sc.parse_closures("<html>Service unavailable</html>", sc.school_index(SCHOOLS, {}))
 
 
 def test_current_keeps_today_and_later_only():
@@ -153,9 +166,9 @@ def site(tmp_path, monkeypatch):
 
 
 def test_main_writes_current_history_feed_and_alert(site, monkeypatch):
-    monkeypatch.setattr(helper, "get", lambda *a, **k: FakeResponse(rss(
-        item("Springbank Primary Academy closed on Friday, 23 October 2026", "Burst pipe."),
-        item("Matson Library closed on Friday, 23 October 2026", "Staff moved."),
+    monkeypatch.setattr(helper, "get", lambda *a, **k: FakeResponse(page(
+        row("23 Oct 2026", "Closed", "Burst pipe.", school="Springbank Primary Academy"),
+        row("23 Oct 2026", "Closed", "Staff moved.", school="Matson Library"),
     )))
     (site / "_data" / "school-closures-history.json").write_text(json.dumps({"records": [{
         "id": "137000-2026-10-01", "urn": "137000", "school": "Pate's Grammar School", "date": "2026-10-01",
@@ -186,7 +199,7 @@ def test_main_with_no_closures_keeps_history_and_clears_the_alert(site, monkeypa
         "id": "137000-2026-10-01", "school": "Pate's Grammar School", "date": "2026-10-01",
         "status": "Closed", "last_seen_iso": "2026-10-01T16:47:00Z",
     }]}))
-    monkeypatch.setattr(helper, "get", lambda *a, **k: FakeResponse(rss()))
+    monkeypatch.setattr(helper, "get", lambda *a, **k: FakeResponse(page()))
 
     sc.main()
 
@@ -196,8 +209,8 @@ def test_main_with_no_closures_keeps_history_and_clears_the_alert(site, monkeypa
     assert (site / "_includes" / "school-closures-alert.html").read_text() == EMPTY_ALERT
 
 
-def test_main_stops_on_a_page_that_is_not_the_feed(site, monkeypatch):
+def test_main_stops_on_a_page_that_is_not_the_closures_page(site, monkeypatch):
     monkeypatch.setattr(helper, "get", lambda *a, **k: FakeResponse("<html>Service unavailable</html>"))
-    with pytest.raises(RuntimeError, match="not the closures feed"):
+    with pytest.raises(RuntimeError, match="not the closures page"):
         sc.main()
     assert not (site / "_data" / "school-closures.json").exists()
