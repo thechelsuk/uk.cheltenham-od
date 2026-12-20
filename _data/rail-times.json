@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:25:09+00:00",
+  "generated_at": "2026-12-20T20:30:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,25 +12,6 @@
     "A reduced service is currently in operation on some CrossCountry routes. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-20T20:23",
-      "expected": "2026-12-20T20:23",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-20T20:40",
       "expected": "2026-12-20T20:40",
@@ -140,23 +121,28 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-20T21:52",
+      "expected": "2026-12-20T21:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-20T20:21",
-      "expected": "2026-12-20T20:23",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-20T20:29",
-      "expected": "2026-12-20T20:33",
+      "expected": "2026-12-20T20:37",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -241,6 +227,17 @@
       "destination": "Birmingham New Street",
       "reason": "",
       "mode": "bus"
+    },
+    {
+      "scheduled": "2026-12-20T21:50",
+      "expected": "2026-12-20T21:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
     }
   ],
   "replacement_buses_only": false
