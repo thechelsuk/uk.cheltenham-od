@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:50:08+00:00",
+  "generated_at": "2026-12-20T11:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -48,7 +48,7 @@
     },
     {
       "scheduled": "2026-12-20T12:10",
-      "expected": "2026-12-20T12:12",
+      "expected": "2026-12-20T12:13",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -181,20 +181,29 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-20T12:59",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Nottingham"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-20T11:46",
-      "expected": "2026-12-20T11:49",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-20T11:59",
       "expected": null,
@@ -208,7 +217,7 @@
     },
     {
       "scheduled": "2026-12-20T12:08",
-      "expected": "2026-12-20T12:11",
+      "expected": "2026-12-20T12:12",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -270,6 +279,17 @@
       "origin": "Newcastle",
       "destination": "Plymouth",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-20T12:58",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
