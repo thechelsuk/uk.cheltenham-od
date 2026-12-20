@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:30:08+00:00",
+  "generated_at": "2026-12-20T17:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -140,20 +140,23 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-20T18:37",
+      "expected": "2026-12-20T18:37",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Parkway",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway"
+      ],
+      "mode": "bus"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-20T17:28",
-      "expected": "2026-12-20T17:28",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Swindon",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-20T17:45",
       "expected": "2026-12-20T17:52",
@@ -230,6 +233,17 @@
       "destination": "Bristol Temple Meads",
       "reason": "",
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-20T18:37",
+      "expected": "2026-12-20T18:37",
+      "status": "On time",
+      "platform": "BUS",
+      "operator": "CrossCountry",
+      "origin": "Birmingham New Street",
+      "destination": "Bristol Parkway",
+      "reason": "",
+      "mode": "bus"
     }
   ],
   "replacement_buses_only": false
