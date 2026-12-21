@@ -5,9 +5,9 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1745,
-    "unplanned": 396,
-    "road_closures": 235,
+    "count": 1751,
+    "unplanned": 397,
+    "road_closures": 236,
     "by_street": [
       {
         "street": "Cheltenham Road East",
@@ -40,14 +40,14 @@
         "road_closures": 2
       },
       {
+        "street": "Station Road",
+        "works": 19,
+        "road_closures": 5
+      },
+      {
         "street": "London Road",
         "works": 18,
         "road_closures": 0
-      },
-      {
-        "street": "Station Road",
-        "works": 18,
-        "road_closures": 5
       },
       {
         "street": "Evesham Road",
@@ -63,7 +63,7 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 787
+        "works": 789
       },
       {
         "name": "BT",
@@ -71,15 +71,15 @@
       },
       {
         "name": "Gloucestershire County Council",
-        "works": 270
+        "works": 272
       },
       {
         "name": "National Grid Electricity Distribution (West Midlands)",
-        "works": 146
+        "works": 147
       },
       {
         "name": "Wales And West Utilities Ltd",
-        "works": 52
+        "works": 53
       },
       {
         "name": "Virgin Media",
@@ -177,11 +177,25 @@
       },
       {
         "month": "2026-12",
-        "works": 404
+        "works": 410
       }
     ]
   },
   "records": [
+    {
+      "id": "PERMIT:XY245004000200823",
+      "first_seen": "2026-12-21",
+      "street": "Monson Avenue",
+      "ward_slug": "st-pauls",
+      "kind": "Planned",
+      "category": "Standard",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Wales And West Utilities Ltd",
+      "start": "2027-01-27",
+      "end": "2027-02-02",
+      "last_seen": "2026-12-21"
+    },
     {
       "id": "PERMIT:NK128STAV-X-YX",
       "first_seen": "2026-12-21",
@@ -236,6 +250,34 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-21T10:15",
       "end": "2026-12-22",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014480308",
+      "first_seen": "2026-12-21",
+      "street": "Gotherington Lane",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Road closure",
+      "road_closure": true,
+      "promoter": "Severn Trent Water",
+      "start": "2027-04-12",
+      "end": "2027-04-14",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014479666",
+      "first_seen": "2026-12-21",
+      "street": "Station Road",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Major (PAA)",
+      "traffic_management": "Two-way signals",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2027-04-12",
+      "end": "2027-04-14",
       "last_seen": "2026-12-21"
     },
     {
@@ -295,6 +337,20 @@
       "last_seen": "2026-12-21"
     },
     {
+      "id": "PERMIT:HM7578034205",
+      "first_seen": "2026-12-21",
+      "street": "Hillview Road",
+      "ward_slug": "",
+      "kind": "Unplanned",
+      "category": "Immediate - urgent",
+      "traffic_management": "Some carriageway incursion",
+      "road_closure": false,
+      "promoter": "National Grid Electricity Distribution (West Midlands)",
+      "start": "2026-12-21T12:00",
+      "end": "2027-01-05",
+      "last_seen": "2026-12-21"
+    },
+    {
       "id": "PERMIT:EY40063767027",
       "first_seen": "2026-12-21",
       "street": "Suffolk Road",
@@ -309,6 +365,20 @@
       "last_seen": "2026-12-21"
     },
     {
+      "id": "PERMIT:EY20428785968",
+      "first_seen": "2026-12-21",
+      "street": "Whitethorn Drive",
+      "ward_slug": "prestbury",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Give and take",
+      "road_closure": false,
+      "promoter": "Gloucestershire County Council",
+      "start": "2027-01-05",
+      "end": "2027-01-05",
+      "last_seen": "2026-12-21"
+    },
+    {
       "id": "PERMIT:EY102GH1902000048446",
       "first_seen": "2026-12-21",
       "street": "Cheltenham Road",
@@ -320,6 +390,20 @@
       "promoter": "Gloucestershire County Council",
       "start": "2027-01-12",
       "end": "2027-01-15",
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "PERMIT:EY0307763771_TREES",
+      "first_seen": "2026-12-21",
+      "street": "A436 Picnic Area To Track Leading To Fishpond Wood",
+      "ward_slug": "",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Two-way signals",
+      "road_closure": false,
+      "promoter": "Gloucestershire County Council",
+      "start": "2026-12-23",
+      "end": "2026-12-23",
       "last_seen": "2026-12-21"
     },
     {
@@ -738,7 +822,7 @@
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "Wales And West Utilities Ltd",
-      "start": "2026-12-21",
+      "start": "2026-12-21T13:25",
       "end": "2026-12-23",
       "last_seen": "2026-12-21"
     },
@@ -7754,7 +7838,7 @@
       "promoter": "National Grid Electricity Distribution (West Midlands)",
       "start": "2027-01-20",
       "end": "2027-01-29",
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "PERMIT:HM7512597426A",
@@ -8354,8 +8438,8 @@
       "traffic_management": "No carriageway incursion",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-12-21",
-      "end": "2026-12-21",
+      "start": "2027-01-04",
+      "end": "2027-01-04",
       "last_seen": "2026-12-21"
     },
     {
@@ -12316,9 +12400,9 @@
       "traffic_management": "Some carriageway incursion",
       "road_closure": false,
       "promoter": "BT",
-      "start": "2026-12-10",
-      "end": "2026-12-14",
-      "last_seen": "2026-12-14"
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "last_seen": "2026-12-21"
     },
     {
       "id": "PERMIT:LB9060000-000042042666",
