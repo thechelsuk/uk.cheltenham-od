@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:30:15+00:00",
+  "generated_at": "2026-12-21T12:35:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,25 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-21T12:29",
-      "expected": "2026-12-21T12:29",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Shrub Hill",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-21T12:35",
       "expected": "2026-12-21T12:35",
@@ -102,7 +83,7 @@
     },
     {
       "scheduled": "2026-12-21T12:52",
-      "expected": "2026-12-21T13:03",
+      "expected": "2026-12-21T13:04",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -196,23 +177,29 @@
         "Manchester Piccadilly"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-21T13:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-21T12:28",
-      "expected": "2026-12-21T12:28",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Shrub Hill",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-21T12:31",
-      "expected": "2026-12-21T12:34",
+      "expected": "2026-12-21T12:35",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -256,7 +243,7 @@
     },
     {
       "scheduled": "2026-12-21T12:50",
-      "expected": "2026-12-21T13:02",
+      "expected": "2026-12-21T13:03",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -285,6 +272,17 @@
       "origin": "Plymouth",
       "destination": "Manchester Piccadilly via Stoke-on-Trent",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-21T13:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
