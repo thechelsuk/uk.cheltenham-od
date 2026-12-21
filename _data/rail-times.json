@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:20:09+00:00",
+  "generated_at": "2026-12-21T11:25:24+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,23 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-21T11:15",
-      "expected": "2026-12-21T11:20",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Chepstow",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-21T11:23",
       "expected": "2026-12-21T11:27",
@@ -83,8 +66,8 @@
     },
     {
       "scheduled": "2026-12-21T11:40",
-      "expected": "2026-12-21T11:40",
-      "status": "On time",
+      "expected": "2026-12-21T11:42",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -119,7 +102,7 @@
     },
     {
       "scheduled": "2026-12-21T11:52",
-      "expected": null,
+      "expected": "2026-12-21T11:57",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -160,20 +143,30 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-21T12:03",
+      "expected": "2026-12-21T12:03",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "London Paddington",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon",
+        "Didcot Parkway",
+        "Reading",
+        "London Paddington"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-21T11:14",
-      "expected": "2026-12-21T11:19",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-21T11:21",
       "expected": "2026-12-21T11:26",
@@ -187,8 +180,8 @@
     },
     {
       "scheduled": "2026-12-21T11:26",
-      "expected": "2026-12-21T11:26",
-      "status": "On time",
+      "expected": "2026-12-21T11:28",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
@@ -220,7 +213,7 @@
     },
     {
       "scheduled": "2026-12-21T11:38",
-      "expected": "2026-12-21T11:40",
+      "expected": "2026-12-21T11:41",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -242,7 +235,7 @@
     },
     {
       "scheduled": "2026-12-21T11:51",
-      "expected": null,
+      "expected": "2026-12-21T11:56",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
