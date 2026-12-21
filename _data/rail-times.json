@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:00:09+00:00",
+  "generated_at": "2026-12-21T13:10:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -11,41 +11,9 @@
   "messages": [],
   "departures": [
     {
-      "scheduled": "2026-12-21T12:52",
-      "expected": "2026-12-21T13:06",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Penzance",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth",
-        "Liskeard",
-        "Bodmin Parkway",
-        "Lostwithiel",
-        "Par",
-        "St Austell",
-        "Truro",
-        "Redruth",
-        "Camborne",
-        "Hayle",
-        "St Erth",
-        "Penzance"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-21T13:03",
-      "expected": "2026-12-21T13:03",
-      "status": "On time",
+      "expected": "2026-12-21T13:11",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
@@ -65,7 +33,7 @@
     },
     {
       "scheduled": "2026-12-21T13:12",
-      "expected": "2026-12-21T13:16",
+      "expected": "2026-12-21T13:15",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -103,13 +71,13 @@
     },
     {
       "scheduled": "2026-12-21T13:23",
-      "expected": "2026-12-21T13:29",
+      "expected": null,
       "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
       "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "This service has been delayed by a problem currently under investigation",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "calling_at": [
         "Gloucester",
         "Cam & Dursley",
@@ -122,7 +90,7 @@
     },
     {
       "scheduled": "2026-12-21T13:29",
-      "expected": "2026-12-21T13:37",
+      "expected": "2026-12-21T13:38",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -174,23 +142,28 @@
         "Manchester Piccadilly"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-21T13:46",
+      "expected": "2026-12-21T13:46",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-21T12:50",
-      "expected": "2026-12-21T13:05",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Penzance",
-      "reason": "This service has been delayed by a late running train being in front of this one",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-21T13:10",
-      "expected": "2026-12-21T13:15",
+      "expected": "2026-12-21T13:14",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -212,13 +185,13 @@
     },
     {
       "scheduled": "2026-12-21T13:22",
-      "expected": "2026-12-21T13:28",
+      "expected": null,
       "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
       "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "This service has been delayed by a problem currently under investigation",
+      "reason": "This service has been delayed by a fault with the signalling system",
       "mode": "train"
     },
     {
@@ -234,7 +207,7 @@
     },
     {
       "scheduled": "2026-12-21T13:27",
-      "expected": "2026-12-21T13:36",
+      "expected": "2026-12-21T13:37",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -262,6 +235,17 @@
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
       "destination": "Manchester Piccadilly via Stoke-on-Trent",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-21T13:44",
+      "expected": "2026-12-21T13:44",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
       "reason": "",
       "mode": "train"
     }
