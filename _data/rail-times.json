@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:15:09+00:00",
+  "generated_at": "2026-12-22T16:20:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,24 +12,6 @@
     "Trains between London Paddington and Heathrow Terminals / Reading may be cancelled, delayed by up to 35 minutes or revised. More details can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-22T16:15",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-22T16:23",
       "expected": "2026-12-22T16:23",
@@ -181,20 +163,30 @@
         "Nottingham"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-22T16:15",
+      "scheduled": "2026-12-22T17:03",
       "expected": null,
       "status": "Cancelled",
       "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been cancelled because of the train making extra stops because a train was cancelled",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "London Paddington",
+      "reason": "This service has been cancelled because of trespassers on the railway",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon",
+        "Didcot Parkway",
+        "Reading",
+        "London Paddington"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-22T16:22",
       "expected": "2026-12-22T16:22",
@@ -208,13 +200,13 @@
     },
     {
       "scheduled": "2026-12-22T16:26",
-      "expected": "2026-12-22T16:26",
-      "status": "On time",
+      "expected": "2026-12-22T16:28",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by the train departing late to maintain customer connections",
       "mode": "train"
     },
     {
@@ -241,8 +233,8 @@
     },
     {
       "scheduled": "2026-12-22T16:38",
-      "expected": "2026-12-22T16:38",
-      "status": "On time",
+      "expected": "2026-12-22T16:40",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
