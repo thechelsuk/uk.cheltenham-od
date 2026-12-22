@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:25:08+00:00",
+  "generated_at": "2026-12-22T17:30:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,33 +12,6 @@
     "Trains between London Paddington and Heathrow Terminals / Reading may be cancelled, delayed by up to 35 minutes or revised. More details can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-22T17:25",
-      "expected": "2026-12-22T17:25",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Westbury",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads",
-        "Keynsham",
-        "Oldfield Park",
-        "Bath Spa",
-        "Freshford",
-        "Avoncliff",
-        "Bradford-on-Avon",
-        "Trowbridge",
-        "Westbury"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-22T17:31",
       "expected": "2026-12-22T17:31",
@@ -173,23 +146,38 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-22T18:12",
+      "expected": "2026-12-22T18:12",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Newcastle via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-22T17:24",
-      "expected": "2026-12-22T17:24",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Westbury",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-22T17:26",
-      "expected": "2026-12-22T17:30",
+      "expected": "2026-12-22T17:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -262,6 +250,17 @@
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "This service has been cancelled because of a shortage of train drivers",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-22T18:11",
+      "expected": "2026-12-22T18:11",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Newcastle via Leeds",
+      "reason": "",
       "mode": "train"
     }
   ],
