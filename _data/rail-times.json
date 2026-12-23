@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:00:08+00:00",
+  "generated_at": "2026-12-23T21:10:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,48 +10,6 @@
   },
   "messages": [],
   "departures": [
-    {
-      "scheduled": "2026-12-23T20:52",
-      "expected": "2026-12-23T20:58",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-23T21:02",
-      "expected": "2026-12-23T21:02",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "London Paddington",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon",
-        "Didcot Parkway",
-        "Reading",
-        "London Paddington"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-23T21:07",
       "expected": "2026-12-23T21:17",
@@ -163,8 +121,8 @@
     },
     {
       "scheduled": "2026-12-23T21:53",
-      "expected": "2026-12-23T21:53",
-      "status": "On time",
+      "expected": "2026-12-23T21:56",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Newport (South Wales)",
@@ -196,20 +154,24 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-23T22:03",
+      "expected": "2026-12-23T22:03",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-23T20:50",
-      "expected": "2026-12-23T20:55",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-23T21:05",
       "expected": "2026-12-23T21:16",
@@ -267,8 +229,8 @@
     },
     {
       "scheduled": "2026-12-23T21:51",
-      "expected": "2026-12-23T21:51",
-      "status": "On time",
+      "expected": "2026-12-23T21:55",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Newport (South Wales)",
@@ -284,6 +246,28 @@
       "operator": "Great Western Railway",
       "origin": "Great Malvern",
       "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-23T22:01",
+      "expected": "2026-12-23T22:01",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-23T22:06",
+      "expected": "2026-12-23T22:06",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Westbury",
+      "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
     }
