@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:30:10+00:00",
+  "generated_at": "2026-12-23T16:35:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,8 +12,8 @@
   "departures": [
     {
       "scheduled": "2026-12-23T16:31",
-      "expected": "2026-12-23T16:31",
-      "status": "On time",
+      "expected": "2026-12-23T16:33",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Manchester Piccadilly",
@@ -181,20 +181,27 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-23T17:19",
+      "expected": "2026-12-23T17:19",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-23T16:26",
-      "expected": "2026-12-23T16:30",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by the train departing late to maintain customer connections",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-23T16:30",
       "expected": "2026-12-23T16:30",
@@ -219,8 +226,8 @@
     },
     {
       "scheduled": "2026-12-23T16:38",
-      "expected": "2026-12-23T16:38",
-      "status": "On time",
+      "expected": "2026-12-23T16:40",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
@@ -269,6 +276,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-23T17:18",
+      "expected": "2026-12-23T17:18",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
