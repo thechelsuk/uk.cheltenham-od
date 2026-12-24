@@ -5,7 +5,7 @@
   "radius_miles": 6,
   "tracking_since": "2026-10-11",
   "summary": {
-    "count": 1800,
+    "count": 1801,
     "unplanned": 412,
     "road_closures": 240,
     "by_street": [
@@ -40,14 +40,14 @@
         "road_closures": 2
       },
       {
+        "street": "London Road",
+        "works": 19,
+        "road_closures": 0
+      },
+      {
         "street": "Station Road",
         "works": 19,
         "road_closures": 5
-      },
-      {
-        "street": "London Road",
-        "works": 18,
-        "road_closures": 0
       },
       {
         "street": "Evesham Road",
@@ -63,7 +63,7 @@
     "by_promoter": [
       {
         "name": "Severn Trent Water",
-        "works": 805
+        "works": 806
       },
       {
         "name": "BT",
@@ -177,7 +177,7 @@
       },
       {
         "month": "2026-12",
-        "works": 459
+        "works": 460
       }
     ]
   },
@@ -194,6 +194,20 @@
       "promoter": "Severn Trent Water",
       "start": "2026-12-24T08:19",
       "end": "2026-12-30",
+      "last_seen": "2026-12-24"
+    },
+    {
+      "id": "PERMIT:LB9011303-000014484483",
+      "first_seen": "2026-12-24",
+      "street": "London Road",
+      "ward_slug": "charlton-kings",
+      "kind": "Planned",
+      "category": "Minor",
+      "traffic_management": "Two-way signals",
+      "road_closure": false,
+      "promoter": "Severn Trent Water",
+      "start": "2027-01-05",
+      "end": "2027-01-06",
       "last_seen": "2026-12-24"
     },
     {
@@ -9414,7 +9428,7 @@
       "street": "Alstone Lane",
       "ward_slug": "st-peters",
       "kind": "Planned",
-      "category": "Major (PAA)",
+      "category": "Major",
       "traffic_management": "Road closure",
       "road_closure": true,
       "promoter": "Severn Trent Water",
@@ -9652,7 +9666,7 @@
       "street": "Upper Park Street",
       "ward_slug": "battledown",
       "kind": "Planned",
-      "category": "Major (PAA)",
+      "category": "Major",
       "traffic_management": "Road closure",
       "road_closure": true,
       "promoter": "Severn Trent Water",
