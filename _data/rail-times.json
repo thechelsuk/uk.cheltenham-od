@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:50:08+00:00",
+  "generated_at": "2026-12-24T18:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,38 +13,6 @@
     "Birmingham New Street station will have no trains from Christmas Eve (Thursday 24 December) to Bank Holiday Monday (28 December) inclusive as major engineering work takes place. Journeys to, from or through Birmingham New Street will be significantly disrupted on these dates. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-24T18:48",
-      "expected": "2026-12-24T18:48",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Frome",
-      "destination": "Worcester Foregate Street",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-24T18:52",
-      "expected": "2026-12-24T18:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-24T18:55",
       "expected": "2026-12-24T18:55",
@@ -154,31 +122,42 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-24T18:47",
-      "expected": "2026-12-24T18:47",
+      "scheduled": "2026-12-24T19:49",
+      "expected": "2026-12-24T19:49",
       "status": "On time",
       "platform": "2",
       "operator": "Great Western Railway",
-      "origin": "Frome",
-      "destination": "Worcester Foregate Street",
+      "origin": "Bristol Temple Meads",
+      "destination": "Great Malvern",
       "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street",
+        "Malvern Link",
+        "Great Malvern"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-24T18:50",
-      "expected": "2026-12-24T18:50",
+      "scheduled": "2026-12-24T19:52",
+      "expected": "2026-12-24T19:52",
       "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
+      "destination": "Bristol Temple Meads",
       "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-24T18:54",
       "expected": "2026-12-24T18:54",
@@ -242,6 +221,28 @@
       "operator": "Great Western Railway",
       "origin": "London Paddington",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-24T19:47",
+      "expected": "2026-12-24T19:47",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Great Malvern",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-24T19:51",
+      "expected": "2026-12-24T19:51",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Bristol Temple Meads",
       "reason": "",
       "mode": "train"
     }
