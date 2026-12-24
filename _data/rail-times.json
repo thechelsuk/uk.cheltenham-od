@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:10:09+00:00",
+  "generated_at": "2026-12-24T13:20:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,39 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-24T13:12",
-      "expected": "2026-12-24T13:12",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Alnmouth",
-        "Berwick-upon-Tweed",
-        "Dunbar",
-        "Edinburgh",
-        "Haymarket",
-        "Motherwell",
-        "Glasgow Central"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-24T13:15",
-      "expected": "2026-12-24T13:19",
+      "expected": "2026-12-24T13:20",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -62,8 +31,8 @@
     },
     {
       "scheduled": "2026-12-24T13:23",
-      "expected": "2026-12-24T13:23",
-      "status": "On time",
+      "expected": "2026-12-24T13:25",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -178,23 +147,38 @@
         "London Paddington"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-24T14:12",
+      "expected": "2026-12-24T14:18",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Berwick-upon-Tweed",
+        "Edinburgh"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-24T13:10",
-      "expected": "2026-12-24T13:10",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-24T13:14",
-      "expected": "2026-12-24T13:18",
+      "expected": "2026-12-24T13:19",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -205,8 +189,8 @@
     },
     {
       "scheduled": "2026-12-24T13:22",
-      "expected": "2026-12-24T13:22",
-      "status": "On time",
+      "expected": "2026-12-24T13:24",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -266,6 +250,17 @@
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-24T14:10",
+      "expected": "2026-12-24T14:17",
+      "status": "Delayed",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
       "reason": "",
       "mode": "train"
     }
