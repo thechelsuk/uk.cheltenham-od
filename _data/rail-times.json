@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:35:39+00:00",
+  "generated_at": "2026-12-27T18:40:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,24 +15,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-27T18:15",
-      "expected": "2026-12-27T18:34",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-27T18:35",
-      "expected": "2026-12-27T18:37",
+      "expected": "2026-12-27T18:39",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -147,8 +131,8 @@
     },
     {
       "scheduled": "2026-12-27T19:54",
-      "expected": "2026-12-27T19:54",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Derby",
@@ -166,20 +150,27 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T20:00",
+      "expected": "2026-12-27T20:00",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-27T18:14",
-      "expected": "2026-12-27T18:32",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-27T18:43",
       "expected": "2026-12-27T18:43",
@@ -226,13 +217,13 @@
     },
     {
       "scheduled": "2026-12-27T19:30",
-      "expected": null,
-      "status": "Delayed",
+      "expected": "2026-12-27T19:30",
+      "status": "On time",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by congestion",
+      "reason": "",
       "mode": "train"
     },
     {
@@ -248,8 +239,8 @@
     },
     {
       "scheduled": "2026-12-27T19:52",
-      "expected": "2026-12-27T19:52",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Derby",
