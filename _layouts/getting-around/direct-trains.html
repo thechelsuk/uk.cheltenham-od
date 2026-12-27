@@ -1,0 +1,113 @@
+{% include header.html %}
+{% assign trains = site.data["direct-trains"] %}
+{% assign lines = site.data["direct-train-routes"] %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ lines.routes | size }}</strong> routes</li>
+                <li><strong>{{ lines.destinations | size }}</strong> main destinations</li>
+            </ul>
+        </header>
+        {% include section-links.html %}
+
+        {% include sponsor.html %}
+
+        {{ content }}
+
+        <h2>Route Map</h2>
+        <div class="rail-map-layout">
+            {% include rail-map.html %}
+            <div>
+                {% assign platforms = "2,1" | split: "," %}
+                {% for p in platforms %}
+                {% assign platform = p | plus: 0 %}
+                <h3>{% if platform == 2 %}North, Platform 2{% else %}South, Platform 1{% endif %}</h3>
+                <ul class="rail-map-key">
+                    {% for route in lines.routes %}{% if route.platform == platform %}
+                    <li><span class="rail-route rail-route-{{ route.key }}">{{ route.name }}</span></li>
+                    {% endif %}{% endfor %}
+                </ul>
+                {% endfor %}
+                <p><small>The map shows main stops only and isn't to scale. A small dashed circle is a stop with three or fewer direct trains on a typical day. Most trains to Taunton, Exeter and Plymouth don't stop at Gloucester.</small></p>
+            </div>
+        </div>
+
+        <h2>Direct Destinations</h2>
+        <div class="table-scroll">
+            <table class="direct-trains-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col">Destination</th>
+                        <th scope="col">Route</th>
+                        <th scope="col" class="number">Platform</th>
+                        <th scope="col" class="number">Trains a Day</th>
+                        <th scope="col">On the Way</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for d in lines.destinations %}
+                    {% assign first_route = lines.routes | where: "key", d.routes[0] | first %}
+                    {% assign usual = trains.usual_day[d.name] %}
+                    <tr>
+                        <td>{{ d.name }}</td>
+                        <td>{% for key in d.routes %}{% assign route = lines.routes | where: "key", key | first %}<span class="rail-route rail-route-{{ key }}">{{ route.name }}</span>{% endfor %}</td>
+                        <td class="number">{{ first_route.platform }}</td>
+                        <td class="number" data-val="{{ usual.trains | default: 0 }}">{{ usual.display | default: "&ndash;" }}</td>
+                        <td>{{ d.via }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**Trains a Day** direct trains on a typical day over the past four weeks, **On the Way** some of the stops before it, **Some days only** no direct train on many days" %}
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Is There a Direct Train From Cheltenham to London?</h3>
+        <ul>
+            <li>Yes. Direct trains run to London Paddington through Gloucester, Swindon and Reading, usually from platform 1.</li>
+        </ul>
+
+        <h3>Can I Get a Direct Train to Leeds, Wakefield or Durham?</h3>
+        <ul>
+            <li>Yes. All three are on the route north through Birmingham, Derby and Sheffield, usually from platform 2. Not every train on the route goes as far as Durham.</li>
+        </ul>
+
+        <h3>How Do I Get From Cheltenham to Bath by Train?</h3>
+        <ul>
+            <li>Change at Bristol Temple Meads, where trains to Bath Spa run several times an hour in the daytime and take less than 20 minutes.</li>
+            <li>A few direct trains run from Cheltenham Spa, mostly in the late afternoon, but not every day.</li>
+        </ul>
+
+        <h3>Where Can I Go by Changing at Birmingham?</h3>
+        <ul>
+            <li>From Birmingham New Street you can catch direct trains to Liverpool, Shrewsbury, Coventry, Birmingham International (for Birmingham Airport) and Leicester.</li>
+            <li>Trains to Cambridge and Stansted Airport also leave from Birmingham New Street, about once an hour in the daytime. An early morning train runs direct to both from Cheltenham Spa, but not every day. Going this way avoids crossing London.</li>
+        </ul>
+
+        <h3>Where Can I Go by Changing in London?</h3>
+        <ul>
+            <li>Kent, Sussex and other parts of the south east. Trains from Cheltenham Spa arrive at Paddington, so you need to cross London to another station.</li>
+            <li>Trains to Kent leave from stations including St Pancras International and Victoria. You can catch trains to Brighton and Eastbourne from Victoria.</li>
+            <li>If your ticket is for a journey across London and is marked with a cross (+), it <a href="https://www.nationalrail.co.uk/travel-information/travelling-in-london/">covers the Underground between stations</a>. Plan the whole journey with <a href="https://www.nationalrail.co.uk/">National Rail</a> before you travel.</li>
+        </ul>
+
+        <h3>How Are the Trains a Day Counted?</h3>
+        <ul>
+            <li>The figure is the middle value (the median) of the daily counts for the past four weeks, leaving out cancelled trains and rail replacement buses. Sundays usually have fewer trains, and engineering work can mean none.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            Data from <a href="{{ trains.source_url }}">{{ trains.source }}</a>{% if trains.licence %}, published under the {{ trains.licence }}{% endif %}.
+            {% include freshness.html file="_data/direct-trains.json" %}
+            {% if trains.from %}Trains a day covers {{ trains.from | date: "%-d %B %Y" }} to {{ trains.to | date: "%-d %B %Y" }}.{% endif %}
+            Cheltenham Open Data is independent and is not endorsed by National Rail or the Rail Delivery Group.
+        </small></p>
+    </div>
+</div>
+{% include footer.html %}

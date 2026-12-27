@@ -1,0 +1,14 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Direct Trains From Cheltenham Spa",
+  "description": "Main destinations with direct trains from Cheltenham Spa railway station, with the route, usual platform and typical number of trains a day over the past four weeks.",
+  "url": "{{ page.url | absolute_url }}",
+  "dateModified": "{{ site.data['direct-trains'].generated_at }}",
+  "isAccessibleForFree": true,
+  "creator": { "@type": "Organization", "name": "{{ site.title }}", "url": "{{ site.url }}" },
+  "spatialCoverage": { "@type": "Place", "name": "Cheltenham, Gloucestershire, UK" },
+  "variableMeasured": ["Direct trains a day", "Platform", "Route"]
+}
+</script>

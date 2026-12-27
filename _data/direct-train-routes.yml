@@ -1,0 +1,119 @@
+routes:
+  - key: north-east
+    name: "Leeds, York and Scotland"
+    platform: 2
+  - key: manchester
+    name: "Manchester"
+    platform: 2
+  - key: east-midlands
+    name: "East Midlands and Cambridge"
+    platform: 2
+  - key: worcester
+    name: "Worcester and Malvern"
+    platform: 2
+  - key: south-wales
+    name: "South Wales"
+    platform: 1
+  - key: south-west
+    name: "Bristol and South West"
+    platform: 1
+  - key: london
+    name: "Swindon and London"
+    platform: 1
+destinations:
+  - name: "Birmingham New Street"
+    routes: [north-east, manchester, east-midlands]
+    via: "Some trains are non-stop"
+  - name: "Worcester Shrub Hill"
+    routes: [worcester]
+    via: "Ashchurch for Tewkesbury"
+  - name: "Great Malvern"
+    routes: [worcester]
+    via: "Worcester"
+  - name: "Derby"
+    routes: [north-east, east-midlands]
+    via: "Birmingham"
+  - name: "Nottingham"
+    routes: [east-midlands]
+    via: "Birmingham, Derby"
+  - name: "Manchester Piccadilly"
+    routes: [manchester]
+    via: "Birmingham, Stafford, Stoke-on-Trent"
+  - name: "Sheffield"
+    routes: [north-east]
+    via: "Birmingham, Derby"
+  - name: "Wakefield Westgate"
+    routes: [north-east]
+    via: "Birmingham, Derby, Sheffield"
+  - name: "Leeds"
+    routes: [north-east]
+    via: "Birmingham, Derby, Sheffield"
+  - name: "York"
+    routes: [north-east]
+    via: "Birmingham, Sheffield, Leeds"
+  - name: "Durham"
+    routes: [north-east]
+    via: "Birmingham, Leeds, York"
+  - name: "Newcastle"
+    routes: [north-east]
+    via: "Birmingham, Leeds, York"
+  - name: "Edinburgh"
+    routes: [north-east]
+    via: "Birmingham, Leeds, Newcastle"
+  - name: "Glasgow Central"
+    routes: [north-east]
+    via: "Birmingham, Leeds, Edinburgh"
+  - name: "Aberdeen"
+    routes: [north-east]
+    via: "Leeds, Edinburgh, Dundee"
+  - name: "Leicester"
+    routes: [east-midlands]
+    via: "Birmingham (some days only)"
+  - name: "Cambridge"
+    routes: [east-midlands]
+    via: "Birmingham, Leicester (some days only)"
+  - name: "Stansted Airport"
+    routes: [east-midlands]
+    via: "Birmingham, Cambridge (some days only)"
+  - name: "Gloucester"
+    routes: [south-wales, south-west, london]
+    via: "First stop"
+  - name: "Newport (South Wales)"
+    routes: [south-wales]
+    via: "Gloucester, Chepstow"
+  - name: "Cardiff Central"
+    routes: [south-wales]
+    via: "Gloucester, Chepstow, Newport"
+  - name: "Bristol Temple Meads"
+    routes: [south-west]
+    via: "Bristol Parkway, some via Gloucester"
+  - name: "Bath Spa"
+    routes: [south-west]
+    via: "Gloucester, Bristol (some days only)"
+  - name: "Weston-super-Mare"
+    routes: [south-west]
+    via: "Bristol"
+  - name: "Taunton"
+    routes: [south-west]
+    via: "Bristol"
+  - name: "Exeter St Davids"
+    routes: [south-west]
+    via: "Bristol, Taunton"
+  - name: "Paignton"
+    routes: [south-west]
+    via: "Bristol, Exeter, Torquay"
+  - name: "Plymouth"
+    routes: [south-west]
+    via: "Bristol, Exeter, Newton Abbot"
+  - name: "Penzance"
+    routes: [south-west]
+    via: "Bristol, Exeter, Plymouth"
+  - name: "Swindon"
+    routes: [london]
+    via: "Gloucester, Stroud, Kemble"
+  - name: "Reading"
+    routes: [london]
+    via: "Gloucester, Swindon"
+  - name: "London Paddington"
+    routes: [london]
+    via: "Gloucester, Swindon, Reading"

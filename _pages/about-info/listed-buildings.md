@@ -1,6 +1,7 @@
 ---
 layout: about-info/listed-buildings
 title: "Cheltenham Listed Buildings & Heritage Sites"
+seo_title: "Listed Buildings in Cheltenham: Map and Full List"
 seo: "Every listed building in Cheltenham, plus scheduled monuments and registered parks & gardens, from Historic England's National Heritage List for England."
 permalink: /cheltenham-listed-buildings
 description: "Listed buildings, scheduled monuments and registered parks & gardens in Cheltenham, sourced from Historic England's National Heritage List."

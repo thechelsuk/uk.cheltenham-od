@@ -50,6 +50,13 @@ html {
     --kind-alerts: #9a6100;
     --kind-classifieds: #4f5b66;
     --kind-on: #fff;
+    --rail-north-east: #220b9a;
+    --rail-manchester: #b38934;
+    --rail-east-midlands: #aa2cf5;
+    --rail-worcester: #5e6164;
+    --rail-south-wales: #613403;
+    --rail-south-west: #6190c3;
+    --rail-london: #3b2450;
 }
 
 [data-theme="dark"] {
@@ -75,6 +82,13 @@ html {
     --kind-alerts: #f0b84a;
     --kind-classifieds: #b7c2cc;
     --kind-on: #14171a;
+    --rail-north-east: #455bdb;
+    --rail-manchester: #eac445;
+    --rail-east-midlands: #bb8ffb;
+    --rail-worcester: #909098;
+    --rail-south-wales: #98571b;
+    --rail-south-west: #9bd7ff;
+    --rail-london: #666092;
 }
 
 body {
@@ -2621,4 +2635,115 @@ body.widget-frame {
 .wx-bar {
     fill: var(--wx-rain);
     opacity: 0.7;
+}
+
+.rail-route-north-east {
+    --route: var(--rail-north-east);
+}
+
+.rail-route-manchester {
+    --route: var(--rail-manchester);
+}
+
+.rail-route-east-midlands {
+    --route: var(--rail-east-midlands);
+}
+
+.rail-route-worcester {
+    --route: var(--rail-worcester);
+}
+
+.rail-route-south-wales {
+    --route: var(--rail-south-wales);
+}
+
+.rail-route-south-west {
+    --route: var(--rail-south-west);
+}
+
+.rail-route-london {
+    --route: var(--rail-london);
+}
+
+.rail-map-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 38rem) minmax(0, 1fr);
+    gap: 2rem;
+    align-items: start;
+}
+
+.rail-map-layout h3 {
+    margin-top: 0;
+}
+
+.rail-map {
+    width: 100%;
+    height: auto;
+    font-family: var(--font-sans);
+    fill: var(--text);
+}
+
+.rail-map-line {
+    fill: none;
+    stroke: var(--route);
+    stroke-width: 9;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+}
+
+.rail-map-stop {
+    fill: var(--bg);
+    stroke: var(--text);
+    stroke-width: 3;
+}
+
+.rail-map-stop-few {
+    stroke-width: 2;
+    stroke-dasharray: 3 2;
+}
+
+.rail-map-end,
+.rail-map-hub-name {
+    font-weight: 700;
+}
+
+.rail-map-minor {
+    fill: var(--text-secondary);
+}
+
+.rail-map-key {
+    list-style: none;
+    margin: 0 0 1.5rem;
+    padding: 0;
+}
+
+.rail-map-key li {
+    margin: 0.5rem 0;
+    padding: 0;
+}
+
+.rail-route {
+    display: flex;
+    align-items: center;
+    gap: 0.5em;
+    font-family: var(--font-sans);
+}
+
+.rail-route + .rail-route {
+    margin-top: 0.4em;
+}
+
+.rail-route::before {
+    content: "";
+    flex: none;
+    width: 1.6em;
+    height: 0.45em;
+    border-radius: 1em;
+    background: var(--route);
+}
+
+@media only screen and (max-width: 52rem) {
+    .rail-map-layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }

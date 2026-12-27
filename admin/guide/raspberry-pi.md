@@ -25,6 +25,7 @@ The data scripts live in `_python/pi/`. Each writes its `_data` file (and Atom f
 | `buses.py` | `_data/bus-disruptions.json`, `_data/bus-disruptions-history.json`, `_data/bus-routes.json`, `feeds/bus-disruptions.xml` | Bus Open Data Service |
 | `power.py` | `_data/power-cuts.json`, `_data/power-cuts-history.json`, `feeds/power-cuts.xml` | National Grid Electricity Distribution |
 | `rail-times.py` | `_data/rail-times.json`, `_data/rail-disruptions-history.json`, `feeds/rail-disruptions.xml` | National Rail Live Departure Board (Rail Data Marketplace) |
+| `direct-trains.py` | `_data/direct-trains.json` | The departures `rail-times.py` has just written, counted by destination for the past 28 days. It runs after it, and has no source of its own. Destinations and routes are in `_data/direct-train-routes.yml`; `_python/backfill/backfill-direct-trains.py` rebuilds the counts from Git history |
 | `unplanned-closures.py` | `_data/unplanned-closures.json`, `_data/unplanned-closures-history.json`, `feeds/unplanned-closures.xml` | National Highways Road and Lane Closures |
 | `weather-warnings.py` | `_data/weather-warnings.json`, `_data/weather-warnings-history.json`, `feeds/weather-warnings.xml` | Met Office warnings RSS feed (South West England) |
 | `fuel.py` | `_data/fuel-prices.json`, `_data/fuel-prices-history.json`, `_data/fuel-stations.json` | GOV.UK fuel price scheme |

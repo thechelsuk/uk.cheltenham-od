@@ -111,6 +111,13 @@ A coloured circle with an icon, and beside it the kind's label in capitals as a 
 - **Icons** are Material Icons, except the Update megaphone (from the site logo) and the Flood cloud (Material Symbols).
 - To check a new kind, see it on the [kinds page](/admin/kinds), which shows every kind with its demo title.
 
+## Rail Route Map
+
+- The direct trains map is an SVG in `_includes/rail-map.html`, drawn by hand, so a new stop or route is added there and in `_data/direct-train-routes.yml`.
+- Each route has one colour, set as `--rail-<route>` with a light and a dark value. `rail-route-<route>` applies it to the map line, the key and the table.
+- The colours are chosen to stay distinct with red-green colour blindness, in light and dark, so there is no red or green. Keep a wide gap in lightness between lines that run side by side, and test a new colour with a colour blindness simulator.
+- Colour is never the only sign: `rail-route` always shows the route's name beside its swatch.
+
 ## News Posts
 
 The headline is the page's `h1`, in the header. Below the header:
