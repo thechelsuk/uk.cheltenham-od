@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T20:00:08+00:00",
+  "generated_at": "2026-12-27T20:10:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,26 +15,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-27T20:00",
-      "expected": "2026-12-27T20:00",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "Swindon",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-27T20:10",
-      "expected": "2026-12-27T20:15",
+      "expected": "2026-12-27T20:14",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -163,20 +145,48 @@
         "Leicester"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T21:00",
+      "expected": "2026-12-27T21:00",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T21:11",
+      "expected": "2026-12-27T21:11",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Leeds",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Coleshill Parkway",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Leeds"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-27T19:45",
-      "expected": "2026-12-27T20:03",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Transport for Wales",
-      "origin": "Cardiff Central",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by an operational incident",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-27T20:08",
       "expected": "2026-12-27T20:08",
@@ -252,6 +262,17 @@
       "origin": "Cardiff Central",
       "destination": "Leicester",
       "reason": "This service has been cancelled because of a fault on this train",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T21:10",
+      "expected": "2026-12-27T21:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Bristol Temple Meads",
+      "destination": "Leeds",
+      "reason": "",
       "mode": "train"
     }
   ],
