@@ -133,6 +133,20 @@ These are the items on the monthly reminder issue. Each downloaded file goes in 
 - **Keep private:** `epc-homes.json` holds no addresses or postcodes (homes without a UPRN are keyed by a hash), and only area totals go into `_data/`. Postcodes are used in memory to place homes in areas, as the register's licence restricts address data.
 - **Feeds:** `/cheltenham-energy-ratings` and the ward pages.
 
+### MP Votes by Topic
+
+- **When:** a bill shows under "Other" on the MP's votes page, such as `/cheltenham-politics/max-wilkinson/votes`. The weekly refresh also logs a warning naming it.
+- **Do:** add the bill to `_python/mp_bills.py` with its topic, its name, the words its votes start with and its number from [Parliament's bills site](https://bills.parliament.uk/). If two bills share a name, tell them apart with `since` and `until` dates.
+- **Then:** run `_python/mps.py`, or wait for the next weekly refresh.
+
+### MP Staffing and Business Costs (IPSA)
+
+- **Download:** the newest "Total spend data" CSV from [IPSA's annual publications](https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications), saved in `_data-sources/mp_spend/` as `totalSpend_YY_YY.csv`. Download it by hand: IPSA's `robots.txt` asks automated tools not to use its download address.
+- **Run:** `process-mp-costs.py`, then commit `_data/mp-costs.json`. It finds each MP with a profile in `_data/mps/` by their Parliament member ID, and stops if a spending column is missing.
+- **When it publishes:** once a year, after the financial year ends in March. 2025-26 is the latest in use.
+- **After a change of MP:** `mps.py` adds the new MP's profile by itself. Add their `_data/mps/<name>.json` file and page to `_data/sources.json`, then run this script again.
+- **Feeds:** the MP profile pages, such as `/cheltenham-politics/max-wilkinson`.
+
 ### Council Accounts (MHCLG Revenue Outturn)
 
 - **Download:** the "Revenue outturn service expenditure summary (RSX)" `.ods` from the year's "individual local authority data - outturn" page in the [revenue expenditure and financing collection](https://www.gov.uk/government/collections/local-authority-revenue-expenditure-and-financing), into `_data-sources/council-accounts/`. Keep the previous years' files there too.

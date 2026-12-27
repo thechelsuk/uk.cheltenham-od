@@ -96,12 +96,30 @@
     "pages": ["/cheltenham-politics"]
   },
   {
+    "id": "uk-parliament-mp-record",
+    "name": "UK Parliament APIs: members, Commons votes, written questions, early day motions, debates and registered interests",
+    "source_url": "https://developer.parliament.uk/",
+    "licence": "Open Parliament Licence v3.0",
+    "licence_type": "OPL v3.0",
+    "data": [{"file": "_data/mps/max-wilkinson.json", "schedule": "weekly", "script": "_python/mps.py"}],
+    "pages": ["/cheltenham-politics/max-wilkinson", "/cheltenham-politics/max-wilkinson/votes"]
+  },
+  {
+    "id": "ipsa-mp-costs",
+    "name": "IPSA annual publications: total spend by MP",
+    "source_url": "https://www.theipsa.org.uk/mp-staffing-business-costs/annual-publications",
+    "licence": "Open Government Licence v3.0 (stated for most content in IPSA's website terms)",
+    "licence_type": "OGL v3.0",
+    "data": [{"file": "_data/mp-costs.json", "schedule": "manual"}],
+    "pages": ["/cheltenham-politics/max-wilkinson"]
+  },
+  {
     "id": "commons-library-general-election-results",
     "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-8647/",
     "licence": "Open Parliament Licence v3.0",
     "licence_type": "OPL v3.0",
     "data": [{"file": "_data/election-results.json", "schedule": "manual"}],
-    "pages": ["/cheltenham-politics/party-history"]
+    "pages": ["/cheltenham-politics", "/cheltenham-politics/party-history"]
   },
   {
     "id": "uk-parliament-petitions",

@@ -7,7 +7,6 @@ seo: "Christmas 2026 in Cheltenham: lights switch-on, markets, carols and Santa,
 description: "Christmas and winter in Cheltenham for 2026: the lights switch-on, Christmas markets, carols and Santa, school holidays, buses over the holidays and how the roads are gritted."
 type: "landing"
 permalink: /cheltenham-christmas-guide-2026
-parent: /guides
 reviewed: 2026-11-16
 ---
 

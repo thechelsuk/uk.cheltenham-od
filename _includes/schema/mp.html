@@ -1,0 +1,17 @@
+{% assign schema_mp = site.data.mps[page.mp] %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": {{ schema_mp.name | append: " MP: Voting Record, Questions and Costs" | jsonify }},
+  "description": {{ page.seo | jsonify }},
+  "url": "{{ page.url | absolute_url }}",
+  "dateModified": "{{ schema_mp.generated_at }}",
+  "isAccessibleForFree": true,
+  "license": "https://www.parliament.uk/site-information/copyright-parliament/open-parliament-licence/",
+  "creator": { "@type": "Organization", "name": "{{ site.title }}", "url": "{{ site.url }}" },
+  "about": { "@type": "Person", "name": {{ schema_mp.name | jsonify }}, "jobTitle": "Member of Parliament for Cheltenham", "sameAs": "{{ schema_mp.profile_url }}" },
+  "spatialCoverage": { "@type": "Place", "name": "Cheltenham, Gloucestershire, UK" },
+  "variableMeasured": ["Votes", "Party majority vote", "Written questions", "Early day motions", "Staffing and business costs", "Registered interests"]
+}
+</script>

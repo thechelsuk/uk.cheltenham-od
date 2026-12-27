@@ -1,0 +1,7 @@
+{%- assign v = include.vote -%}
+{%- if v -%}
+<a href="{{ v.url }}">{% case v.vote %}{% when "aye" %}Aye{% when "no" %}No{% when "both" %}Both{% else %}No vote{% endcase %}</a>, <span class="date">{{ v.date }}</span>
+{%- if v.vote == "none" and v.party_vote != "none" %} (other {{ include.party }} MPs: {{ v.party_ayes }} Aye, {{ v.party_noes }} No){% endif -%}
+{%- else -%}
+&ndash;
+{%- endif -%}

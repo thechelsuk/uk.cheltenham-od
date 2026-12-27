@@ -1,0 +1,82 @@
+{% include header.html %}
+{% assign mp = site.data.mps[page.mp] %}
+{% assign b = mp.bill_votes %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ b.total }}</strong> votes on whole bills</li>
+                <li><strong>{{ b.aye }}</strong> Aye</li>
+                <li><strong>{{ b.no }}</strong> No</li>
+                <li><strong>{{ b.none }}</strong> no vote recorded</li>
+            </ul>
+        </header>
+
+        {% include sponsor.html %}
+
+        <h2>How {{ mp.name }} {% if mp.to %}Voted{% else %}Votes{% endif %} on Bills</h2>
+        <p>This page shows how {{ mp.name }} voted each time the House of Commons voted on a whole bill since
+            {{ mp.from | date: "%B %Y" }}, grouped by topic. The second reading is the main vote on the idea behind a bill, and the third reading is the vote on
+            the whole bill after any changes made in the Commons.</p>
+        <p>A No doesn't show why: an MP can oppose a bill for going too far or for not going far enough. {{ mp.name }}
+            has no vote recorded in {{ b.none }} of the {{ b.total }}. In {{ b.none_with_party }} of those, no other {{ mp.party }} MP voted either.</p>
+        {% include key.html text="**Aye** voted for, **No** voted against, **–** no vote was held at that stage since the MP was elected" %}
+
+        {% for topic in mp.topics %}
+        <h2>{{ topic.name }}</h2>
+        <div class="table-scroll">
+            <table class="mp-topic-table data-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Bill</th>
+                        <th scope="col">Second Reading</th>
+                        <th scope="col">Third Reading</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for bill in topic.bills %}
+                    <tr>
+                        <td>{% if bill.url != "" %}<a href="{{ bill.url }}">{{ bill.name }}</a>{% else %}{{ bill.name }}{% endif %}</td>
+                        <td>{% include bill-vote.html vote=bill.second party=mp.party %}</td>
+                        <td>{% include bill-vote.html vote=bill.third party=mp.party %}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endfor %}
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>Which Votes Are Included?</h3>
+        <ul>
+            <li>Every House of Commons vote on a bill's second or third reading. Votes on amendments, opposition day debates,
+                budget resolutions and regulations aren't included. The latest votes of every kind are on
+                <a href="{{ page.parent }}">{{ mp.name }}'s profile</a>.</li>
+        </ul>
+
+        <h3>Why Are Some Bills Missing?</h3>
+        <ul>
+            <li>The Commons doesn't hold a recorded vote on every bill. If nobody objects, a bill can pass a stage without
+                one.</li>
+        </ul>
+
+        <h3>What Does "No Vote" Mean?</h3>
+        <ul>
+            <li>No vote was recorded for the MP. MPs miss votes for many reasons, including illness, constituency work and
+                choosing to abstain.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            Votes from the <a href="{{ mp.source_url }}">{{ mp.source }}</a>. Contains Parliamentary information licensed under
+            the {{ mp.licence }}.
+            {% capture mp_file %}_data/mps/{{ mp.slug }}.json{% endcapture %}{% include freshness.html file=mp_file %}
+            The topics are our own.
+        </small></p>
+    </div>
+</div>
+{% include footer.html %}

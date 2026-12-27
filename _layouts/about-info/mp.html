@@ -1,0 +1,325 @@
+{% include header.html %}
+{% assign mp = site.data.mps[page.mp] %}
+{% assign costs = site.data["mp-costs"] %}
+{% assign years = costs.mps[page.mp] %}
+{% assign latest_costs = years | last %}
+{% assign s = mp.votes_summary %}
+<div class="{{page.type}} herobar">
+    <div class="{{page.type}}">
+        <header class="{{page.type}} header">
+            {% include breadcrumbs.html %}
+            <h1>{{page.title}}</h1>
+            <p>{{page.description}}</p>
+            <ul class="header-facts">
+                <li><strong>{{ mp.party }}</strong> MP {% if mp.to %}from {{ mp.from | date: "%Y" }} to {{ mp.to | date: "%Y" }}{% else %}since {{ mp.from | date: "%B %Y" }}{% endif %}</li>
+                <li><strong>{{ s.pct }}%</strong> of votes taken part in</li>
+                <li><strong>{{ mp.questions.total_display }}</strong> written questions</li>
+                {% if latest_costs %}<li><strong>{{ latest_costs.total_display }}</strong> staffing and business costs in {{ latest_costs.year }}</li>{% endif %}
+            </ul>
+            <ul class="header-links">
+                <li><a href="{{ mp.profile_url }}">{{ mp.name }} on the UK Parliament site &rarr;</a></li>
+            </ul>
+        </header>
+        {% include section-links.html %}
+
+        {% include sponsor.html %}
+
+        <h2>{{ mp.name }}'s Record as MP for Cheltenham</h2>
+        <p>{{ mp.name }} ({{ mp.party }}) {% if mp.to %}was the MP for Cheltenham from {{ mp.from | date: "%-d %B %Y" }} to {{ mp.to | date: "%-d %B %Y" }}{% else %}has been the MP for Cheltenham since {{ mp.from | date: "%-d %B %Y" }}{% endif %}.
+            This page shows how {{ mp.name }} votes in the House of Commons, what they raise there, their staffing and
+            business costs, and the interests they have registered. For election results and earlier MPs, see
+            <a href="/cheltenham-politics">Cheltenham politics</a>.</p>
+
+        <h2>Votes Taken Part In</h2>
+        <p>{{ mp.name }} took part in <strong>{{ s.voted_display }} of {{ s.divisions_display }}</strong> House of Commons votes since
+            {{ mp.from | date: "%B %Y" }}, or {{ s.pct }}%. Over the same votes, {{ mp.party }} MPs averaged {{ s.party_pct }}% and
+            all MPs averaged {{ s.all_pct }}%.</p>
+        <p>MPs miss votes for many reasons, including illness, constituency work and choosing to abstain. In
+            {{ s.missed_with_party }} of the {{ s.missed }} votes {{ mp.name }} missed, no other {{ mp.party }} MP voted either.</p>
+
+        <div class="chart-canvas"><canvas id="mp-votes-chart" aria-label="Bar chart of the share of House of Commons votes {{ mp.name }}, {{ mp.party }} MPs and all MPs took part in each year"></canvas></div>
+        <div class="table-scroll">
+            <table class="mp-votes-year-table data-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Year</th>
+                        <th scope="col" class="number">Votes Held</th>
+                        <th scope="col" class="number">Took Part</th>
+                        <th scope="col" class="number">Share</th>
+                        <th scope="col" class="number">{{ mp.party }} MPs</th>
+                        <th scope="col" class="number">All MPs</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for y in s.years %}
+                    <tr>
+                        <td>{{ y.year }}</td>
+                        <td class="number">{{ y.divisions_display }}</td>
+                        <td class="number">{{ y.voted_display }}</td>
+                        <td class="number">{{ y.pct }}%</td>
+                        <td class="number">{{ y.party_pct }}%</td>
+                        <td class="number">{{ y.all_pct }}%</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="The first year counts votes from the MP's election. The averages include every MP, even those who by convention or choice don't vote, such as the Speaker and Sinn Féin MPs" %}
+
+        <h2>Latest Votes</h2>
+        <p>The latest 25 votes in the House of Commons. Many are on changes to a bill, so an Aye or a No doesn't always show
+            whether an MP supports the bill itself. Each title links to the full result.</p>
+        <div class="table-scroll">
+            <table class="mp-latest-votes-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Date</th>
+                        <th scope="col">Vote</th>
+                        <th scope="col">{{ mp.name }}</th>
+                        <th scope="col">Other {{ mp.party }} MPs</th>
+                        <th scope="col" class="number">Ayes</th>
+                        <th scope="col" class="number">Noes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for v in mp.votes limit: 25 %}
+                    <tr>
+                        <td class="date" data-val="{{ v.date }}">{{ v.date }}</td>
+                        <td><a href="{{ v.url }}">{{ v.title }}</a></td>
+                        <td>{% case v.vote %}{% when "aye" %}Aye{% when "no" %}No{% when "both" %}Both{% else %}No vote{% endcase %}</td>
+                        <td>{% if v.party_vote == "none" %}No votes{% else %}{{ v.party_ayes }} Aye, {{ v.party_noes }} No{% endif %}</td>
+                        <td class="number">{{ v.ayes }}</td>
+                        <td class="number">{{ v.noes }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% include key.html text="**Aye** voted for, **No** voted against" %}
+
+        <p class="action-row"><a class="pill-link" href="{{ page.url | remove: ".html" }}/votes">See {{ mp.name }}'s votes by topic &rarr;</a></p>
+
+        <h2>Votes Against the Party Majority</h2>
+        {% if s.against_party > 0 %}
+        <p>{{ mp.name }} voted differently from most {{ mp.party }} MPs in {{ s.against_party }} vote{% if s.against_party != 1 %}s{% endif %},
+            and the same way in {{ s.with_party }}. MPs sometimes get a free vote, when their party doesn't tell them how to vote.</p>
+        <div class="table-scroll">
+            <table class="mp-against-party-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Date</th>
+                        <th scope="col">Vote</th>
+                        <th scope="col">{{ mp.name }}</th>
+                        <th scope="col" class="number">Other {{ mp.party }} Ayes</th>
+                        <th scope="col" class="number">Other {{ mp.party }} Noes</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for v in mp.votes %}{% if v.with_party == false %}
+                    <tr>
+                        <td class="date" data-val="{{ v.date }}">{{ v.date }}</td>
+                        <td><a href="{{ v.url }}">{{ v.title }}</a></td>
+                        <td>{% if v.vote == "aye" %}Aye{% else %}No{% endif %}</td>
+                        <td class="number">{{ v.party_ayes }}</td>
+                        <td class="number">{{ v.party_noes }}</td>
+                    </tr>
+                    {% endif %}{% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <blockquote>{{ mp.name }} hasn't voted against most {{ mp.party }} MPs in any vote.</blockquote>
+        {% endif %}
+
+        <h2>Debates</h2>
+        <p>{{ mp.name }} has spoken in {{ mp.debates.total_display }} debates and other sessions, in the Commons Chamber, Westminster Hall
+            and committees. These are the latest {{ mp.debates.latest | size }}.</p>
+        <div class="table-scroll">
+            <table class="mp-debates-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Date</th>
+                        <th scope="col">Debate</th>
+                        <th scope="col">Where</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for d in mp.debates.latest %}
+                    <tr>
+                        <td class="date" data-val="{{ d.date }}">{{ d.date }}</td>
+                        <td><a href="{{ d.url }}">{{ d.title }}</a></td>
+                        <td>{{ d.place }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Written Questions</h2>
+        <p>MPs can put questions to government departments in writing, and the answers are published. {{ mp.name }} has asked
+            {{ mp.questions.total_display }}.</p>
+        <div class="table-scroll">
+            <table class="mp-questions-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col">Department</th>
+                        <th scope="col" class="number">Questions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for d in mp.questions.departments %}
+                    <tr>
+                        <td>{{ d.name }}</td>
+                        <td class="number">{{ d.questions }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p>The latest {{ mp.questions.latest | size }} questions:</p>
+        <ul>
+            {% for q in mp.questions.latest %}
+            <li><a href="{{ q.url }}">{{ q.title }}</a> ({{ q.department }}, {{ q.date | date: "%-d %B %Y" }})</li>
+            {% endfor %}
+        </ul>
+
+        {% if mp.motions.total > 0 %}
+        <h2>Early Day Motions</h2>
+        <p>An early day motion is a short statement an MP puts forward to draw attention to an issue.
+            {{ mp.name }} has tabled {{ mp.motions.total_display }}, and these are the latest {{ mp.motions.latest | size }}.</p>
+        <ul>
+            {% for m in mp.motions.latest %}
+            <li><a href="{{ m.url }}">{{ m.title }}</a> ({{ m.date | date: "%-d %B %Y" }})</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+
+        {% if latest_costs %}
+        <h2>Staffing and Business Costs</h2>
+        <p>MPs are given budgets to employ staff, run an office, and travel and stay in London. In {{ latest_costs.year }},
+            {{ mp.name }}'s costs came to <strong>{{ latest_costs.total_display }}</strong>, of which {{ latest_costs.staffing_pct }}% was
+            staffing. This doesn't include the MP's own salary.</p>
+        <div class="table-scroll">
+            <table class="mp-costs-table data-table">
+                <thead>
+                    <tr>
+                        <th scope="col">Type</th>
+                        {% for y in years %}<th scope="col" class="number">{{ y.year }}{% if y.part_from or y.part_to %} (part year){% endif %}</th>
+                        {% endfor %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for t in latest_costs.types %}
+                    <tr>
+                        <td>{{ t.name }}</td>
+                        {% for y in years %}{% assign cell = y.types | where: "name", t.name | first %}<td class="number">{{ cell.spend_display | default: "£0" }}</td>
+                        {% endfor %}
+                    </tr>
+                    {% endfor %}
+                    <tr>
+                        <td><strong>Total</strong></td>
+                        {% for y in years %}<td class="number"><strong>{{ y.total_display }}</strong></td>
+                        {% endfor %}
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        {% for y in years %}{% if y.part_from %}<p>The {{ y.year }} figures start when {{ mp.name }} was elected on {{ y.part_from | date: "%-d %B %Y" }}, so
+            they don't compare directly with a full year.</p>{% endif %}{% endfor %}
+        <p>The regulator, IPSA, publishes <a href="https://www.theipsa.org.uk/mp-staffing-business-costs/your-mp/{{ mp.slug }}/{{ mp.id }}">{{ mp.name }}'s individual claims</a>.</p>
+        {% endif %}
+
+        {% if mp.roles.size > 0 or mp.committees.size > 0 %}
+        <h2>Roles and Committees</h2>
+        <div class="table-scroll">
+            <table class="mp-roles-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col">Role</th>
+                        <th scope="col">Type</th>
+                        <th scope="col" class="date">From</th>
+                        <th scope="col" class="date">To</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for r in mp.roles %}
+                    <tr><td>{{ r.name }}</td><td>Role</td><td class="date" data-val="{{ r.from }}">{{ r.from }}</td><td class="date" data-val="{{ r.to | default: '9999' }}">{{ r.to | default: "Current" }}</td></tr>
+                    {% endfor %}
+                    {% for r in mp.committees %}
+                    <tr><td>{{ r.name }}</td><td>Committee</td><td class="date" data-val="{{ r.from }}">{{ r.from }}</td><td class="date" data-val="{{ r.to | default: '9999' }}">{{ r.to | default: "Current" }}</td></tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endif %}
+
+        {% if mp.interests.size > 0 %}
+        <h2>Registered Interests</h2>
+        <p>MPs must register gifts, donations, paid work and other interests that others might reasonably think could influence
+            them. An entry doesn't mean an MP has done anything wrong.</p>
+        <div class="table-scroll">
+            <table class="mp-interests-table data-table" data-sortable>
+                <thead>
+                    <tr>
+                        <th scope="col" class="date">Registered</th>
+                        <th scope="col">From</th>
+                        <th scope="col">Details</th>
+                        <th scope="col">Category</th>
+                        <th scope="col" class="number">Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in mp.interests %}
+                    <tr>
+                        <td class="date" data-val="{{ i.registered }}">{{ i.registered }}</td>
+                        <td>{{ i.from }}</td>
+                        <td>{{ i.details }}</td>
+                        <td>{{ i.category }}</td>
+                        <td class="number" data-val="{{ i.value }}">{{ i.value_display }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% endif %}
+
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>How Often Does {{ mp.name }} Vote?</h3>
+        <ul>
+            <li>{{ mp.name }} took part in {{ s.voted_display }} of {{ s.divisions_display }} House of Commons votes since {{ mp.from | date: "%B %Y" }},
+                or {{ s.pct }}%. {{ mp.party }} MPs averaged {{ s.party_pct }}%.</li>
+        </ul>
+
+        <h3>Does This Show an MP's Attendance?</h3>
+        <ul>
+            <li>No. It shows how often an MP voted. An MP can be in Parliament without voting.</li>
+        </ul>
+
+        <h3>What Do an MP's Costs Pay For?</h3>
+        <ul>
+            <li>Mostly the salaries of the MP's staff. The rest covers an office, travel, and somewhere to stay for work in
+                Parliament. Each MP has yearly budgets for staffing, office and accommodation costs.</li>
+        </ul>
+
+        <h3>Where Does the Data Come From?</h3>
+        <ul>
+            <li>Votes, debates, questions, motions, roles and interests come from the UK Parliament. Costs come from the
+                Independent Parliamentary Standards Authority (IPSA), which regulates them.</li>
+        </ul>
+
+        <h2 id="about-this-data">About This Data</h2>
+        <p class="attribution"><small>
+            Votes, debates, questions, motions, roles and interests from the <a href="{{ mp.source_url }}">{{ mp.source }}</a>. Contains
+            Parliamentary information licensed under the {{ mp.licence }}.
+            {% capture mp_file %}_data/mps/{{ mp.slug }}.json{% endcapture %}{% include freshness.html file=mp_file %}
+            {% if latest_costs %}Costs from the <a href="{{ costs.source_url }}">{{ costs.source }}</a>, published under the {{ costs.licence }}.
+            {% include freshness.html file="_data/mp-costs.json" %}{% endif %}
+            Averages are our own calculation from Parliament's voting lists.
+        </small></p>
+    </div>
+</div>
+{% include footer.html %}
+{% include chartjs.html %}
+<script id="mp-votes-data" type="application/json">{"name": {{ mp.name | jsonify }}, "party": {{ mp.party | jsonify }}, "years": {{ s.years | jsonify }}}</script>
+<script src="/assets/scripts/mp-votes-chart.js"></script>

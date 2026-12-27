@@ -35,6 +35,9 @@ POSTCODE_CONSTITUENCIES = (
     ("E14001386", "North Cotswolds"),
 )
 
+MP_CONSTITUENCY_IDS = (3976, 3406, 643, 642, 641)
+ELECTION_CONSTITUENCY_IDS = (3976, 3406)
+
 # --- Shared APIs --------------------------------------------------------------
 
 NOMIS_API = "https://www.nomisweb.co.uk/api/v01/dataset"

@@ -2,6 +2,7 @@
 {% assign data = site.data["politics"] %}
 {% assign mp = data.current_mp %}
 {% assign latest = data.elections | first %}
+{% assign profile = site.data.mps[data.mps.first.slug] %}
 <div class="{{page.type}} herobar">
     <div class="{{page.type}}">
         <header class="{{page.type}} header">
@@ -39,7 +40,7 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>{{ mp.name }}</td>
+                        <td>{% if profile %}<a href="/cheltenham-politics/{{ profile.slug }}">{{ mp.name }}</a>{% else %}{{ mp.name }}{% endif %}</td>
                         <td>{{ mp.party }}</td>
                         <td>{{ mp.constituency }}</td>
                         <td class="date">{{ mp.since | date: "%Y-%m-%d" }}</td>
@@ -50,14 +51,9 @@
             </table>
         </div>
 
-        <p><a href="{{ mp.profile_url }}">{{ mp.name }} on the UK Parliament website</a> has contact details and
-            more about their work in Parliament. The
-            <a href="https://www.localintelligencehub.com/area/WMC23/Cheltenham">Local Intelligence Hub</a> brings
-            together data on the Cheltenham constituency, such as public opinion, poverty and local campaign groups.</p>
-
-        <h2>MPs for Cheltenham Since 2010</h2>
-        <p>Results before 2024 are for the previous Cheltenham constituency, as its boundaries were redrawn for the
-            2024 general election.</p>
+        <h2>Cheltenham's MPs and General Elections Since 1974</h2>
+        <p>Cheltenham's boundaries have changed several times since 1974, so the results aren't a like-for-like
+            comparison.</p>
 
         <div class="table-scroll">
             <table class="mp-history-table data-table" data-sortable>
@@ -74,9 +70,10 @@
                 </thead>
                 <tbody>
                     {% for e in data.elections %}
+                    {% assign winner = data.mps | where: "name", e.mp | first %}
                     <tr>
                         <td class="date" data-val="{{ e.date }}">{{ e.date | date: "%Y-%m-%d" }}</td>
-                        <td>{{ e.mp }}</td>
+                        <td>{% if winner and site.data.mps[winner.slug] %}<a href="/cheltenham-politics/{{ winner.slug }}">{{ e.mp }}</a>{% else %}{{ e.mp }}{% endif %}</td>
                         <td>{{ e.party }}</td>
                         <td>{{ e.party }} {% if e.result contains "Gain" %}gain{% elsif e.result contains "Hold"
                             %}hold{% else %}{{ e.result }}{% endif %}</td>
@@ -113,16 +110,20 @@
 
         <h3>Where Does the Politics Data Come From?</h3>
         <ul>
-            <li>The UK Parliament Members API, refreshed monthly, under the Open Parliament Licence. The party history
-                page uses House of Commons Library election datasets, and the petitions page uses the UK Parliament
-                petitions website.</li>
+            <li>MPs, and election results since 2010, come from the UK Parliament Members API. Earlier results, and the party history page, use House of Commons Library
+                election datasets. The petitions page uses the UK Parliament petitions site.</li>
         </ul>
 
         <h2 id="about-this-data">About This Data</h2>
         <p class="attribution"><small>
-            Data from the <a href="{{ data.source_url }}">{{ data.source }}</a>.
+            Data from the <a href="{{ data.source_url }}">{{ data.source }}</a> and, for elections before 2010, the
+            <a href="{{ site.data["election-results"].source_url }}">House of Commons Library</a>.
             Contains Parliamentary information licensed under the {{ data.licence }}.
             {% include freshness.html file="_data/politics.json" %}
+            <a href="{{ mp.profile_url }}">{{ mp.name }} on the UK Parliament site</a> has contact details and more
+            about their work in Parliament. The
+            <a href="https://www.localintelligencehub.com/area/WMC23/Cheltenham">Local Intelligence Hub</a> brings
+            together data on the Cheltenham constituency, such as public opinion, poverty and local campaign groups.
         </small></p>
 
     </div>
