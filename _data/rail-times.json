@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T18:30:09+00:00",
+  "generated_at": "2026-12-27T18:35:39+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -16,7 +16,7 @@
   "departures": [
     {
       "scheduled": "2026-12-27T18:15",
-      "expected": "2026-12-27T18:33",
+      "expected": "2026-12-27T18:34",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -32,8 +32,8 @@
     },
     {
       "scheduled": "2026-12-27T18:35",
-      "expected": "2026-12-27T18:35",
-      "status": "On time",
+      "expected": "2026-12-27T18:37",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
@@ -108,13 +108,13 @@
     },
     {
       "scheduled": "2026-12-27T19:00",
-      "expected": "2026-12-27T19:00",
-      "status": "On time",
+      "expected": null,
+      "status": "Cancelled",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
       "destination": "Swindon",
-      "reason": "",
+      "reason": "This service has been cancelled because of a fault on this train",
       "calling_at": [
         "Gloucester",
         "Stonehouse",
@@ -144,6 +144,28 @@
         "Leeds"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T19:54",
+      "expected": "2026-12-27T19:54",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Derby",
+      "destination": "Bristol Temple Meads",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Weston-super-Mare",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
@@ -156,17 +178,6 @@
       "origin": "Nottingham",
       "destination": "Gloucester",
       "reason": "",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-27T18:26",
-      "expected": null,
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Swindon",
-      "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by congestion",
       "mode": "train"
     },
     {
@@ -215,13 +226,13 @@
     },
     {
       "scheduled": "2026-12-27T19:30",
-      "expected": "2026-12-27T19:30",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
-      "reason": "",
+      "reason": "This service has been delayed by congestion",
       "mode": "train"
     },
     {
@@ -232,6 +243,17 @@
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-27T19:52",
+      "expected": "2026-12-27T19:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Derby",
+      "destination": "Bristol Temple Meads",
       "reason": "",
       "mode": "train"
     }
