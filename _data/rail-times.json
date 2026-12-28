@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T17:55:09+00:00",
+  "generated_at": "2026-12-28T18:00:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,27 +14,6 @@
     "The ticket office is currently closed at this station."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-28T17:52",
-      "expected": "2026-12-28T17:55",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-28T17:59",
       "expected": "2026-12-28T18:11",
@@ -99,7 +78,7 @@
     },
     {
       "scheduled": "2026-12-28T18:19",
-      "expected": "2026-12-28T18:32",
+      "expected": "2026-12-28T18:33",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -167,20 +146,31 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-28T17:50",
-      "expected": "2026-12-28T17:53",
-      "status": "Delayed",
+      "scheduled": "2026-12-28T18:52",
+      "expected": "2026-12-28T18:52",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
-      "destination": "Plymouth",
+      "destination": "Plymouth via Gloucester",
       "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-28T17:58",
       "expected": "2026-12-28T18:10",
@@ -205,7 +195,7 @@
     },
     {
       "scheduled": "2026-12-28T18:18",
-      "expected": "2026-12-28T18:31",
+      "expected": "2026-12-28T18:32",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -255,6 +245,17 @@
       "operator": "Great Western Railway",
       "origin": "Frome",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-28T18:50",
+      "expected": "2026-12-28T18:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth via Gloucester",
       "reason": "",
       "mode": "train"
     }
