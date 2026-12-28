@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:00:09+00:00",
+  "generated_at": "2026-12-28T20:15:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,70 +14,6 @@
     "The ticket office is currently closed at this station."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-28T19:59",
-      "expected": "2026-12-28T19:59",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Coleshill Parkway",
-        "Wilnecote",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Willington",
-        "Derby",
-        "Spondon",
-        "Long Eaton",
-        "Beeston",
-        "Nottingham"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-28T20:02",
-      "expected": "2026-12-28T20:02",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Cheltenham Spa",
-      "destination": "Swindon",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Stonehouse",
-        "Stroud",
-        "Kemble",
-        "Swindon"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-28T20:12",
-      "expected": "2026-12-28T20:12",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Doncaster",
-        "Wakefield Westgate",
-        "Leeds"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-28T20:15",
       "expected": "2026-12-28T20:15",
@@ -115,8 +51,8 @@
     },
     {
       "scheduled": "2026-12-28T20:41",
-      "expected": "2026-12-28T20:41",
-      "status": "On time",
+      "expected": "2026-12-28T20:43",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
@@ -171,31 +107,66 @@
         "Swindon"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-28T19:58",
-      "expected": "2026-12-28T19:58",
+      "scheduled": "2026-12-28T21:07",
+      "expected": "2026-12-28T21:07",
       "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Coleshill Parkway",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Spondon",
+        "Long Eaton",
+        "Attenborough",
+        "Beeston",
+        "Nottingham"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-28T20:10",
-      "expected": "2026-12-28T20:10",
+      "scheduled": "2026-12-28T21:12",
+      "expected": "2026-12-28T21:12",
       "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
-      "destination": "Leeds",
+      "destination": "Worcestershire Parkway",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway"
+      ],
       "mode": "train"
     },
+    {
+      "scheduled": "2026-12-28T21:15",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Caldicot",
+        "Severn Tunnel Junction",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-28T20:15",
       "expected": "2026-12-28T20:15",
@@ -220,7 +191,7 @@
     },
     {
       "scheduled": "2026-12-28T20:27",
-      "expected": "2026-12-28T20:30",
+      "expected": "2026-12-28T20:34",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -249,6 +220,39 @@
       "origin": "Edinburgh",
       "destination": "Plymouth",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-28T21:05",
+      "expected": "2026-12-28T21:05",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-28T21:10",
+      "expected": "2026-12-28T21:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Worcestershire Parkway",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-28T21:14",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been cancelled because of a shortage of train drivers",
       "mode": "train"
     }
   ],
