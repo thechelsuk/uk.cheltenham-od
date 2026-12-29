@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:50:09+00:00",
+  "generated_at": "2026-12-29T20:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,28 +14,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-29T20:41",
-      "expected": "2026-12-29T20:51",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been delayed by a fault with the signalling system",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-29T20:52",
-      "expected": "2026-12-29T21:09",
+      "expected": "2026-12-29T21:08",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -115,8 +95,8 @@
     },
     {
       "scheduled": "2026-12-29T21:15",
-      "expected": "2026-12-29T21:17",
-      "status": "Delayed",
+      "expected": "2026-12-29T21:15",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Birmingham New Street",
@@ -199,12 +179,27 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-29T22:03",
+      "expected": "2026-12-29T22:03",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
+      "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2026-12-29T20:50",
-      "expected": "2026-12-29T21:08",
+      "expected": "2026-12-29T21:07",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -237,8 +232,8 @@
     },
     {
       "scheduled": "2026-12-29T21:14",
-      "expected": "2026-12-29T21:16",
-      "status": "Delayed",
+      "expected": "2026-12-29T21:14",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Birmingham New Street",
@@ -287,6 +282,17 @@
       "operator": "Great Western Railway",
       "origin": "Great Malvern",
       "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-29T22:01",
+      "expected": "2026-12-29T22:01",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Shrub Hill",
       "reason": "",
       "mode": "train"
     }
