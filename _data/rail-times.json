@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:40:08+00:00",
+  "generated_at": "2026-12-29T19:45:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,26 +13,6 @@
     "The ticket office is currently closed at this station."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-29T19:40",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Transport for Wales",
-      "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central",
-      "reason": "This service has been cancelled because of a fault with the signalling system",
-      "calling_at": [
-        "Gloucester",
-        "Lydney",
-        "Chepstow",
-        "Caldicot",
-        "Severn Tunnel Junction",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-29T19:43",
       "expected": "2026-12-29T19:43",
@@ -268,13 +248,24 @@
     },
     {
       "scheduled": "2026-12-29T20:27",
-      "expected": "2026-12-29T20:35",
+      "expected": "2026-12-29T20:34",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
       "reason": "This service has been delayed by a problem with line-side equipment",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-29T20:33",
+      "expected": "2026-12-29T20:33",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Swindon",
+      "destination": "Cheltenham Spa",
+      "reason": "",
       "mode": "train"
     }
   ],
