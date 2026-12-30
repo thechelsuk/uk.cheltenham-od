@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:20:10+00:00",
+  "generated_at": "2026-12-30T18:25:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,22 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and Heathrow Airport, the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-30T18:19",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been cancelled because of a shortage of train conductors",
-      "calling_at": [
-        "Gloucester",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-30T18:25",
       "expected": "2026-12-30T18:25",
@@ -152,20 +136,27 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-30T19:02",
+      "expected": "2026-12-30T19:02",
+      "status": "On time",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-30T18:18",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Nottingham",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been cancelled because of a shortage of train conductors",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-30T18:24",
       "expected": "2026-12-30T18:24",
@@ -179,7 +170,7 @@
     },
     {
       "scheduled": "2026-12-30T18:26",
-      "expected": "2026-12-30T18:29",
+      "expected": "2026-12-30T18:30",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -212,8 +203,8 @@
     },
     {
       "scheduled": "2026-12-30T18:38",
-      "expected": "2026-12-30T18:38",
-      "status": "On time",
+      "expected": "2026-12-30T18:40",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Bristol Temple Meads",
