@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:50:39+00:00",
+  "generated_at": "2026-12-30T21:55:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,22 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and Heathrow Airport, the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-30T21:52",
-      "expected": "2026-12-30T21:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-30T21:53",
       "expected": null,
@@ -109,7 +93,7 @@
     },
     {
       "scheduled": "2026-12-30T22:52",
-      "expected": "2026-12-30T22:55",
+      "expected": "2026-12-30T22:58",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -121,20 +105,23 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-30T22:57",
+      "expected": "2026-12-30T22:57",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2026-12-30T21:50",
-      "expected": "2026-12-30T21:46",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-30T21:51",
       "expected": null,
@@ -214,13 +201,24 @@
     },
     {
       "scheduled": "2026-12-30T22:50",
-      "expected": "2026-12-30T22:54",
+      "expected": "2026-12-30T22:57",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Bristol Temple Meads",
       "reason": "This service has been delayed by a late running train being in front of this one",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-30T22:55",
+      "expected": "2026-12-30T22:55",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
+      "reason": "",
       "mode": "train"
     }
   ],
