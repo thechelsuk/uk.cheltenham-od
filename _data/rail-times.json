@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:50:09+00:00",
+  "generated_at": "2026-12-31T15:10:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,57 +13,14 @@
   ],
   "departures": [
     {
-      "scheduled": "2026-12-31T14:52",
-      "expected": "2026-12-31T15:06",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Glasgow Central",
-      "destination": "Plymouth",
-      "reason": "This service has been delayed by a fault with the signalling system",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-31T14:59",
-      "expected": "2026-12-31T14:59",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Cardiff Central",
-      "destination": "Nottingham",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "University",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Long Eaton",
-        "Beeston",
-        "Nottingham"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-31T15:03",
-      "expected": "2026-12-31T15:03",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Cheltenham Spa",
       "destination": "Swindon",
-      "reason": "",
+      "reason": "This service has been delayed by a late running train being in front of this one",
       "calling_at": [
         "Gloucester",
         "Stonehouse",
@@ -105,8 +62,8 @@
     },
     {
       "scheduled": "2026-12-31T15:15",
-      "expected": "2026-12-31T15:15",
-      "status": "On time",
+      "expected": "2026-12-31T15:17",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -174,31 +131,52 @@
         "Worcester Foregate Street"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-31T14:50",
-      "expected": "2026-12-31T15:05",
-      "status": "Delayed",
+      "scheduled": "2026-12-31T15:52",
+      "expected": "2026-12-31T15:52",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Glasgow Central",
+      "origin": "Edinburgh",
       "destination": "Plymouth",
-      "reason": "This service has been delayed by a fault with the signalling system",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-31T14:58",
-      "expected": "2026-12-31T14:58",
+      "scheduled": "2026-12-31T15:59",
+      "expected": "2026-12-31T15:59",
       "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-31T15:10",
       "expected": "2026-12-31T15:10",
@@ -212,8 +190,8 @@
     },
     {
       "scheduled": "2026-12-31T15:14",
-      "expected": "2026-12-31T15:14",
-      "status": "On time",
+      "expected": "2026-12-31T15:16",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
@@ -262,6 +240,28 @@
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-31T15:50",
+      "expected": "2026-12-31T15:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-31T15:58",
+      "expected": "2026-12-31T15:58",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Nottingham",
       "reason": "",
       "mode": "train"
     }
