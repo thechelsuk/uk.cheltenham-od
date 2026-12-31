@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:50:08+00:00",
+  "generated_at": "2026-12-31T10:55:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -10,46 +10,9 @@
   },
   "messages": [
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website .",
-    "Trains running between Moorthorpe / Doncaster and Sheffield may be delayed by up to 45 minutes or cancelled. Latest information can be found in the Disruptions area of the National Rail website ."
+    "Trains running between Moorthorpe / Doncaster and Sheffield may be delayed by up to 45 minutes, cancelled or revised. Latest information can be found in the Disruptions area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2026-12-31T10:45",
-      "expected": "2026-12-31T10:50",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2026-12-31T10:52",
-      "expected": "2026-12-31T10:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Newcastle",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2026-12-31T10:59",
       "expected": "2026-12-31T10:59",
@@ -184,31 +147,46 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2026-12-31T10:44",
-      "expected": "2026-12-31T10:49",
-      "status": "Delayed",
+      "scheduled": "2026-12-31T11:48",
+      "expected": "2026-12-31T11:48",
+      "status": "On time",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
       "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2026-12-31T10:50",
-      "expected": "2026-12-31T10:47",
-      "status": "Delayed",
+      "scheduled": "2026-12-31T11:52",
+      "expected": "2026-12-31T11:52",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
-      "origin": "Newcastle",
+      "origin": "Edinburgh",
       "destination": "Plymouth",
       "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2026-12-31T10:57",
       "expected": "2026-12-31T10:57",
@@ -272,6 +250,28 @@
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-31T11:46",
+      "expected": "2026-12-31T11:46",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-31T11:51",
+      "expected": "2026-12-31T11:51",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Edinburgh",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
