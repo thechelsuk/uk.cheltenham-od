@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:35:08+00:00",
+  "generated_at": "2026-12-31T10:40:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,8 +14,8 @@
   "departures": [
     {
       "scheduled": "2026-12-31T10:40",
-      "expected": "2026-12-31T10:40",
-      "status": "On time",
+      "expected": "2026-12-31T10:42",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
@@ -34,8 +34,8 @@
     },
     {
       "scheduled": "2026-12-31T10:45",
-      "expected": "2026-12-31T10:45",
-      "status": "On time",
+      "expected": "2026-12-31T10:48",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -151,12 +151,12 @@
     {
       "scheduled": "2026-12-31T11:15",
       "expected": null,
-      "status": "Delayed",
+      "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
-      "reason": "",
+      "reason": "This service has been cancelled because of a fault on this train",
       "calling_at": [
         "Gloucester",
         "Chepstow",
@@ -187,20 +187,9 @@
   ],
   "arrivals": [
     {
-      "scheduled": "2026-12-31T10:31",
-      "expected": "2026-12-31T10:33",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Swindon",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2026-12-31T10:44",
-      "expected": "2026-12-31T10:44",
-      "status": "On time",
+      "expected": "2026-12-31T10:47",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -244,12 +233,12 @@
     {
       "scheduled": "2026-12-31T11:14",
       "expected": null,
-      "status": "Delayed",
+      "status": "Cancelled",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
-      "reason": "",
+      "reason": "This service has been cancelled because of a fault on this train",
       "mode": "train"
     },
     {
@@ -270,6 +259,17 @@
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
+      "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2026-12-31T11:31",
+      "expected": "2026-12-31T11:31",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Swindon",
       "destination": "Cheltenham Spa",
       "reason": "",
       "mode": "train"
