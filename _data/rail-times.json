@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:30:44+00:00",
+  "generated_at": "2027-01-01T14:35:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,30 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T13:59",
-      "expected": "2027-01-01T14:29",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Newport (South Wales)",
-      "destination": "Birmingham New Street",
-      "reason": "This service has been delayed by a fault with barriers at a level crossing",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "University",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Long Eaton",
-        "Beeston",
-        "Nottingham"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T14:37",
-      "expected": "2027-01-01T14:47",
+      "expected": "2027-01-01T14:50",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -179,23 +157,31 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T15:23",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
+      "calling_at": [
+        "Gloucester",
+        "Cam & Dursley",
+        "Yate",
+        "Bristol Parkway",
+        "Filton Abbey Wood",
+        "Bristol Temple Meads"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2027-01-01T13:58",
-      "expected": "2027-01-01T14:27",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Newport (South Wales)",
-      "destination": "Birmingham New Street",
-      "reason": "This service has been delayed by a fault with barriers at a level crossing",
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T14:26",
-      "expected": "2027-01-01T14:37",
+      "expected": "2027-01-01T14:40",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -228,8 +214,8 @@
     },
     {
       "scheduled": "2027-01-01T14:50",
-      "expected": "2027-01-01T14:50",
-      "status": "On time",
+      "expected": "2027-01-01T14:52",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
@@ -268,6 +254,17 @@
       "origin": "Nottingham",
       "destination": "Cardiff Central via Gloucester",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T15:21",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Worcester Foregate Street",
+      "destination": "Bristol Temple Meads via Gloucester",
+      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
       "mode": "train"
     }
   ],
