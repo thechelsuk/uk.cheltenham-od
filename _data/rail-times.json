@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:20:38+00:00",
+  "generated_at": "2027-01-01T09:25:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,23 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-01T09:15",
-      "expected": "2027-01-01T09:22",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Chepstow",
-        "Newport (South Wales)",
-        "Cardiff Central"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T09:25",
       "expected": "2027-01-01T09:28",
@@ -173,20 +156,26 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T10:15",
+      "expected": "2027-01-01T10:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2027-01-01T09:14",
-      "expected": "2027-01-01T09:21",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Birmingham New Street",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T09:24",
       "expected": "2027-01-01T09:27",
@@ -200,7 +189,7 @@
     },
     {
       "scheduled": "2027-01-01T09:26",
-      "expected": null,
+      "expected": "2027-01-01T09:29",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -211,8 +200,8 @@
     },
     {
       "scheduled": "2027-01-01T09:30",
-      "expected": "2027-01-01T09:30",
-      "status": "On time",
+      "expected": "2027-01-01T09:33",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Swindon",
@@ -261,6 +250,17 @@
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T10:14",
+      "expected": "2027-01-01T10:14",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
