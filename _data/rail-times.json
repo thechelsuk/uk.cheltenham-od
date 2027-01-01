@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:10:17+00:00",
+  "generated_at": "2027-01-01T10:20:20+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -14,37 +14,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T10:12",
-      "expected": "2027-01-01T10:14",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Morpeth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T10:15",
-      "expected": "2027-01-01T10:17",
+      "expected": "2027-01-01T10:19",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -61,8 +32,8 @@
     },
     {
       "scheduled": "2027-01-01T10:23",
-      "expected": "2027-01-01T10:23",
-      "status": "On time",
+      "expected": "2027-01-01T10:25",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -182,23 +153,41 @@
         "Swindon"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2027-01-01T10:11",
-      "expected": "2027-01-01T10:13",
-      "status": "Delayed",
+      "scheduled": "2027-01-01T11:12",
+      "expected": "2027-01-01T11:12",
+      "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Alnmouth",
+        "Berwick-upon-Tweed",
+        "Edinburgh"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2027-01-01T10:14",
-      "expected": "2027-01-01T10:16",
+      "expected": "2027-01-01T10:17",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -209,8 +198,8 @@
     },
     {
       "scheduled": "2027-01-01T10:22",
-      "expected": "2027-01-01T10:22",
-      "status": "On time",
+      "expected": "2027-01-01T10:24",
+      "status": "Delayed",
       "platform": "1",
       "operator": "Great Western Railway",
       "origin": "Worcester Foregate Street",
@@ -269,6 +258,17 @@
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Cardiff Central",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T11:10",
+      "expected": "2027-01-01T11:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
       "destination": "Edinburgh via Leeds",
       "reason": "",
       "mode": "train"
