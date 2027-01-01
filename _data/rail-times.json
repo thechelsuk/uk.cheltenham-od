@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:50:14+00:00",
+  "generated_at": "2027-01-01T13:55:46+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,24 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T13:46",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T13:52",
-      "expected": "2027-01-01T14:01",
+      "expected": "2027-01-01T14:06",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -51,8 +35,8 @@
     },
     {
       "scheduled": "2027-01-01T13:59",
-      "expected": "2027-01-01T13:59",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Newport (South Wales)",
@@ -172,23 +156,28 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2027-01-01T13:44",
+      "scheduled": "2027-01-01T14:47",
       "expected": null,
       "status": "Cancelled",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
       "destination": "Worcester Foregate Street",
-      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
+      "reason": "This service has been cancelled because of a shortage of train crew",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2027-01-01T13:50",
-      "expected": "2027-01-01T14:00",
+      "expected": "2027-01-01T14:05",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -199,8 +188,8 @@
     },
     {
       "scheduled": "2027-01-01T13:58",
-      "expected": "2027-01-01T13:58",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Newport (South Wales)",
@@ -261,6 +250,17 @@
       "origin": "Gloucester",
       "destination": "Cheltenham Spa",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T14:45",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Worcester Foregate Street",
+      "reason": "This service has been cancelled because of a shortage of train crew",
       "mode": "train"
     }
   ],
