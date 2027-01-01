@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:00:09+00:00",
+  "generated_at": "2027-01-01T22:05:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,25 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-01T22:00",
-      "expected": "2027-01-01T22:00",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Great Malvern",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T22:03",
       "expected": null,
@@ -77,8 +58,8 @@
     },
     {
       "scheduled": "2027-01-01T22:52",
-      "expected": "2027-01-01T22:52",
-      "status": "On time",
+      "expected": "2027-01-01T22:54",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
@@ -123,20 +104,23 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T23:02",
+      "expected": "2027-01-01T23:02",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2027-01-01T21:59",
-      "expected": "2027-01-01T21:59",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Great Malvern",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T22:01",
       "expected": null,
@@ -194,7 +178,7 @@
     },
     {
       "scheduled": "2027-01-01T22:50",
-      "expected": "2027-01-01T22:52",
+      "expected": "2027-01-01T22:53",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -210,6 +194,17 @@
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Penzance",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T23:00",
+      "expected": "2027-01-01T23:00",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Cardiff Central",
       "destination": "Birmingham New Street",
       "reason": "",
       "mode": "train"
