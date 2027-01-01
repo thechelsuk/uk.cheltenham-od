@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:35:38+00:00",
+  "generated_at": "2027-01-01T10:40:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -35,8 +35,8 @@
     },
     {
       "scheduled": "2027-01-01T10:45",
-      "expected": "2027-01-01T10:45",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -186,20 +186,9 @@
   ],
   "arrivals": [
     {
-      "scheduled": "2027-01-01T10:31",
-      "expected": "2027-01-01T10:34",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Swindon",
-      "destination": "Cheltenham Spa",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T10:44",
-      "expected": "2027-01-01T10:44",
-      "status": "On time",
+      "expected": null,
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Bristol Temple Meads",
@@ -271,6 +260,17 @@
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
       "reason": "This service has been cancelled because of a shortage of train crew",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T11:31",
+      "expected": "2027-01-01T11:31",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Swindon",
+      "destination": "Cheltenham Spa",
+      "reason": "",
       "mode": "train"
     }
   ],
