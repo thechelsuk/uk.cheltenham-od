@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:25:38+00:00",
+  "generated_at": "2027-01-01T07:30:40+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,24 +13,9 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T07:24",
-      "expected": "2027-01-01T07:24",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Gloucester",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T07:35",
-      "expected": "2027-01-01T07:35",
-      "status": "On time",
+      "expected": "2027-01-01T07:39",
+      "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
       "origin": "Swindon",
@@ -128,12 +113,12 @@
     {
       "scheduled": "2027-01-01T08:42",
       "expected": null,
-      "status": "Delayed",
+      "status": "Cancelled",
       "platform": "1",
       "operator": "Transport for Wales",
       "origin": "Cheltenham Spa",
-      "destination": "Cardiff Central via Gloucester",
-      "reason": "This service has been delayed by train crew being delayed",
+      "destination": "Cardiff Central",
+      "reason": "This service has been cancelled because of train crew being delayed",
       "calling_at": [
         "Gloucester",
         "Lydney",
@@ -144,20 +129,30 @@
         "Cardiff Central"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T08:52",
+      "expected": "2027-01-01T08:52",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Derby",
+      "destination": "Plymouth",
+      "reason": "",
+      "calling_at": [
+        "Bristol Parkway",
+        "Bristol Temple Meads",
+        "Taunton",
+        "Tiverton Parkway",
+        "Exeter St Davids",
+        "Newton Abbot",
+        "Totnes",
+        "Plymouth"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2027-01-01T07:22",
-      "expected": "2027-01-01T07:22",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Gloucester",
-      "destination": "Worcester Shrub Hill",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T07:29",
       "expected": "2027-01-01T07:29",
@@ -171,7 +166,7 @@
     },
     {
       "scheduled": "2027-01-01T07:33",
-      "expected": "2027-01-01T07:35",
+      "expected": "2027-01-01T07:38",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -216,12 +211,12 @@
     {
       "scheduled": "2027-01-01T08:27",
       "expected": null,
-      "status": "Delayed",
+      "status": "Cancelled",
       "platform": "2",
       "operator": "Transport for Wales",
       "origin": "Cardiff Central",
       "destination": "Cheltenham Spa",
-      "reason": "This service has been delayed by train crew being delayed",
+      "reason": "This service has been cancelled because of train crew being delayed",
       "mode": "train"
     },
     {
@@ -232,6 +227,17 @@
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T08:50",
+      "expected": "2027-01-01T08:50",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Derby",
+      "destination": "Plymouth",
       "reason": "",
       "mode": "train"
     }
