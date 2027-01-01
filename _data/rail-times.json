@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:20:15+00:00",
+  "generated_at": "2027-01-01T13:25:16+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,22 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-01T12:45",
-      "expected": "2027-01-01T13:18",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by a fault with barriers at a level crossing",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T13:03",
       "expected": null,
@@ -48,7 +32,7 @@
     },
     {
       "scheduled": "2027-01-01T13:12",
-      "expected": "2027-01-01T13:20",
+      "expected": "2027-01-01T13:25",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -124,7 +108,7 @@
     },
     {
       "scheduled": "2027-01-01T13:52",
-      "expected": null,
+      "expected": "2027-01-01T13:57",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
@@ -164,23 +148,30 @@
         "Nottingham"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T14:03",
+      "expected": null,
+      "status": "Cancelled",
+      "platform": "1",
+      "operator": "Great Western Railway",
+      "origin": "Cheltenham Spa",
+      "destination": "Swindon",
+      "reason": "This service has been cancelled because of a fault with the signalling system",
+      "calling_at": [
+        "Gloucester",
+        "Stonehouse",
+        "Stroud",
+        "Kemble",
+        "Swindon"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2027-01-01T12:43",
-      "expected": "2027-01-01T13:14",
-      "status": "Delayed",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Bristol Temple Meads",
-      "destination": "Worcester Foregate Street",
-      "reason": "This service has been delayed by a fault with barriers at a level crossing",
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T13:10",
-      "expected": "2027-01-01T13:19",
+      "expected": "2027-01-01T13:24",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -235,7 +226,7 @@
     },
     {
       "scheduled": "2027-01-01T13:50",
-      "expected": null,
+      "expected": "2027-01-01T13:56",
       "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
