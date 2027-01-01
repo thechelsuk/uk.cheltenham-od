@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:25:20+00:00",
+  "generated_at": "2027-01-01T15:30:20+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -15,7 +15,7 @@
   "departures": [
     {
       "scheduled": "2027-01-01T15:12",
-      "expected": "2027-01-01T15:31",
+      "expected": "2027-01-01T15:32",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -42,25 +42,6 @@
         "Haymarket",
         "Motherwell",
         "Glasgow Central"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2027-01-01T15:23",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
       ],
       "mode": "train"
     },
@@ -189,29 +170,36 @@
         "Edinburgh"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T16:15",
+      "expected": "2027-01-01T16:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "",
+      "calling_at": [
+        "Gloucester",
+        "Lydney",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
       "scheduled": "2027-01-01T15:10",
-      "expected": "2027-01-01T15:30",
+      "expected": "2027-01-01T15:31",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
       "destination": "Glasgow Central via Leeds",
       "reason": "This service has been delayed by train crew being delayed by service disruption",
-      "mode": "train"
-    },
-    {
-      "scheduled": "2027-01-01T15:21",
-      "expected": null,
-      "status": "Cancelled",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Worcester Foregate Street",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "This service has been cancelled because of a fault with barriers at a level crossing",
       "mode": "train"
     },
     {
@@ -227,7 +215,7 @@
     },
     {
       "scheduled": "2027-01-01T15:31",
-      "expected": "2027-01-01T15:46",
+      "expected": "2027-01-01T15:47",
       "status": "Delayed",
       "platform": "2",
       "operator": "Great Western Railway",
@@ -277,6 +265,17 @@
       "operator": "CrossCountry",
       "origin": "Penzance",
       "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T16:15",
+      "expected": "2027-01-01T16:15",
+      "status": "On time",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
       "reason": "",
       "mode": "train"
     }
