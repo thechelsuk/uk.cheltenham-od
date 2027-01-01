@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:50:08+00:00",
+  "generated_at": "2027-01-01T21:55:09+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,22 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-01T21:52",
-      "expected": "2027-01-01T21:52",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Bristol Parkway",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T21:53",
       "expected": "2027-01-01T21:55",
@@ -122,20 +106,23 @@
         "Bristol Temple Meads"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T22:57",
+      "expected": "2027-01-01T22:57",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
+      "reason": "",
+      "calling_at": [
+        "Birmingham New Street"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
-    {
-      "scheduled": "2027-01-01T21:50",
-      "expected": "2027-01-01T21:50",
-      "status": "On time",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-01T21:51",
       "expected": "2027-01-01T21:54",
@@ -215,12 +202,23 @@
     },
     {
       "scheduled": "2027-01-01T22:50",
-      "expected": "2027-01-01T22:52",
-      "status": "Delayed",
+      "expected": "2027-01-01T22:50",
+      "status": "On time",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Bristol Temple Meads",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T22:55",
+      "expected": "2027-01-01T22:55",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Penzance",
+      "destination": "Birmingham New Street",
       "reason": "",
       "mode": "train"
     }
