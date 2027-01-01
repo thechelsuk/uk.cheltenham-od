@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:10:38+00:00",
+  "generated_at": "2027-01-01T14:15:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,29 +13,8 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T13:52",
-      "expected": "2027-01-01T14:09",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "calling_at": [
-        "Bristol Parkway",
-        "Bristol Temple Meads",
-        "Taunton",
-        "Tiverton Parkway",
-        "Exeter St Davids",
-        "Newton Abbot",
-        "Totnes",
-        "Plymouth"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T13:59",
-      "expected": null,
+      "expected": "2027-01-01T14:21",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -57,8 +36,8 @@
     },
     {
       "scheduled": "2027-01-01T14:12",
-      "expected": "2027-01-01T14:12",
-      "status": "On time",
+      "expected": "2027-01-01T14:15",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -121,7 +100,7 @@
     },
     {
       "scheduled": "2027-01-01T14:37",
-      "expected": "2027-01-01T14:45",
+      "expected": "2027-01-01T14:44",
       "status": "Delayed",
       "platform": "1",
       "operator": "Transport for Wales",
@@ -175,23 +154,34 @@
         "Plymouth"
       ],
       "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T14:59",
+      "expected": "2027-01-01T14:59",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Gloucester",
+      "destination": "Nottingham",
+      "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
+      "mode": "train"
     }
   ],
   "arrivals": [
     {
-      "scheduled": "2027-01-01T13:50",
-      "expected": "2027-01-01T14:06",
-      "status": "Delayed",
-      "platform": "1",
-      "operator": "CrossCountry",
-      "origin": "Edinburgh",
-      "destination": "Plymouth",
-      "reason": "",
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T13:58",
-      "expected": null,
+      "expected": "2027-01-01T14:20",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -202,7 +192,7 @@
     },
     {
       "scheduled": "2027-01-01T14:10",
-      "expected": "2027-01-01T14:12",
+      "expected": "2027-01-01T14:13",
       "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
@@ -235,7 +225,7 @@
     },
     {
       "scheduled": "2027-01-01T14:26",
-      "expected": "2027-01-01T14:35",
+      "expected": "2027-01-01T14:34",
       "status": "Delayed",
       "platform": "2",
       "operator": "Transport for Wales",
@@ -274,6 +264,17 @@
       "operator": "CrossCountry",
       "origin": "Edinburgh",
       "destination": "Plymouth",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T14:58",
+      "expected": "2027-01-01T14:58",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Gloucester",
+      "destination": "Nottingham",
       "reason": "",
       "mode": "train"
     }
