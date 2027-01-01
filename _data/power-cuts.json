@@ -4,8 +4,33 @@
   "source_url": "https://connecteddata.nationalgrid.co.uk/dataset/live-power-cuts",
   "licence": "WPD Open Data Licence",
   "refresh": "every 5 minutes",
-  "count": 5,
+  "count": 4,
   "incidents": [
+    {
+      "fault_id": "INCD-82607-m",
+      "status": "In Progress",
+      "planned": false,
+      "category": "Hv Overhead",
+      "confirmed_off": 16,
+      "predicted_off": 0,
+      "restored": 849,
+      "affected": 865,
+      "voltage": "HV",
+      "date_of_reported_fault": "2027-01-01T09:17:00",
+      "last_updated": "2027-01-01T21:35:00",
+      "date_of_restoration": "",
+      "etr": "2027-01-02T00:00:00",
+      "planned_start": "",
+      "planned_end": "",
+      "planned_off": 0,
+      "lat": 51.92409,
+      "lon": -1.770081,
+      "postcodes": [
+        "GL54 1JQ",
+        "GL54 1JH",
+        "GL54 1HR"
+      ]
+    },
     {
       "fault_id": "INCD-82559-m",
       "status": "In Progress",
@@ -28,31 +53,6 @@
       "postcodes": [
         "GL54 2JA",
         "GL54 2JD"
-      ]
-    },
-    {
-      "fault_id": "INCD-82675-m",
-      "status": "In Progress",
-      "planned": false,
-      "category": "Hv Overhead",
-      "confirmed_off": 15,
-      "predicted_off": 0,
-      "restored": 118,
-      "affected": 133,
-      "voltage": "HV",
-      "date_of_reported_fault": "2027-01-01T09:59:00",
-      "last_updated": "2027-01-01T20:03:00",
-      "date_of_restoration": "",
-      "etr": "2027-01-01T23:00:00",
-      "planned_start": "",
-      "planned_end": "",
-      "planned_off": 0,
-      "lat": 51.99129,
-      "lon": -1.998264,
-      "postcodes": [
-        "GL54 5HF",
-        "GL54 5HE",
-        "GL54 5HD"
       ]
     },
     {
@@ -107,31 +107,6 @@
       "lon": -1.78155,
       "postcodes": [
         "GL54 2JP"
-      ]
-    },
-    {
-      "fault_id": "INCD-82607-m",
-      "status": "In Progress",
-      "planned": false,
-      "category": "Hv Overhead",
-      "confirmed_off": 16,
-      "predicted_off": 0,
-      "restored": 849,
-      "affected": 865,
-      "voltage": "HV",
-      "date_of_reported_fault": "2027-01-01T09:17:00",
-      "last_updated": "2027-01-01T21:18:00",
-      "date_of_restoration": "",
-      "etr": "2027-01-02T12:00:00",
-      "planned_start": "",
-      "planned_end": "",
-      "planned_off": 0,
-      "lat": 51.92409,
-      "lon": -1.770081,
-      "postcodes": [
-        "GL54 1JQ",
-        "GL54 1JH",
-        "GL54 1HR"
       ]
     }
   ]
