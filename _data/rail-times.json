@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:50:38+00:00",
+  "generated_at": "2027-01-01T18:55:38+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -13,25 +13,9 @@
   ],
   "departures": [
     {
-      "scheduled": "2027-01-01T18:48",
-      "expected": "2027-01-01T18:48",
-      "status": "On time",
-      "platform": "2",
-      "operator": "Great Western Railway",
-      "origin": "Frome",
-      "destination": "Worcester Foregate Street",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcester Shrub Hill",
-        "Worcester Foregate Street"
-      ],
-      "mode": "train"
-    },
-    {
       "scheduled": "2027-01-01T18:52",
-      "expected": "2027-01-01T18:52",
-      "status": "On time",
+      "expected": "2027-01-01T18:54",
+      "status": "Delayed",
       "platform": "1",
       "operator": "CrossCountry",
       "origin": "Edinburgh",
@@ -170,20 +154,27 @@
         "Cardiff Central"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2027-01-01T18:47",
-      "expected": "2027-01-01T18:47",
+      "scheduled": "2027-01-01T19:49",
+      "expected": "2027-01-01T19:49",
       "status": "On time",
       "platform": "2",
       "operator": "Great Western Railway",
-      "origin": "Frome",
-      "destination": "Worcester Foregate Street",
+      "origin": "Bristol Temple Meads",
+      "destination": "Great Malvern",
       "reason": "",
+      "calling_at": [
+        "Ashchurch for Tewkesbury",
+        "Worcester Shrub Hill",
+        "Worcester Foregate Street",
+        "Malvern Link",
+        "Great Malvern"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2027-01-01T18:50",
       "expected": "2027-01-01T18:50",
@@ -208,8 +199,8 @@
     },
     {
       "scheduled": "2027-01-01T19:10",
-      "expected": "2027-01-01T19:10",
-      "status": "On time",
+      "expected": "2027-01-01T19:12",
+      "status": "Delayed",
       "platform": "2",
       "operator": "CrossCountry",
       "origin": "Plymouth",
@@ -258,6 +249,17 @@
       "operator": "Great Western Railway",
       "origin": "Swindon",
       "destination": "Cheltenham Spa",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-01T19:47",
+      "expected": "2027-01-01T19:47",
+      "status": "On time",
+      "platform": "2",
+      "operator": "Great Western Railway",
+      "origin": "Bristol Temple Meads",
+      "destination": "Great Malvern",
       "reason": "",
       "mode": "train"
     }
