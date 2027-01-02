@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:05:08+00:00",
+  "generated_at": "2027-01-02T10:15:08+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,35 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-02T10:12",
-      "expected": "2027-01-02T10:12",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
-      "reason": "",
-      "calling_at": [
-        "Worcestershire Parkway",
-        "Birmingham New Street",
-        "Tamworth",
-        "Burton-on-Trent",
-        "Derby",
-        "Chesterfield",
-        "Sheffield",
-        "Wakefield Westgate",
-        "Leeds",
-        "York",
-        "Darlington",
-        "Durham",
-        "Newcastle",
-        "Morpeth",
-        "Berwick-upon-Tweed",
-        "Edinburgh"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-02T10:15",
       "expected": "2027-01-02T10:15",
@@ -177,20 +148,31 @@
         "Plymouth"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2027-01-02T10:10",
-      "expected": "2027-01-02T10:10",
+      "scheduled": "2027-01-02T10:59",
+      "expected": "2027-01-02T10:59",
       "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
-      "origin": "Plymouth",
-      "destination": "Edinburgh via Leeds",
+      "origin": "Newport (South Wales)",
+      "destination": "Nottingham",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "University",
+        "Birmingham New Street",
+        "Tamworth",
+        "Burton-on-Trent",
+        "Derby",
+        "Long Eaton",
+        "Beeston",
+        "Nottingham"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2027-01-02T10:14",
       "expected": "2027-01-02T10:14",
@@ -276,6 +258,17 @@
       "operator": "CrossCountry",
       "origin": "Newcastle",
       "destination": "Plymouth",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-02T10:58",
+      "expected": "2027-01-02T10:58",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Newport (South Wales)",
+      "destination": "Nottingham",
       "reason": "",
       "mode": "train"
     }
