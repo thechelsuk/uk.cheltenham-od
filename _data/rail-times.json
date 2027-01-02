@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:15:09+00:00",
+  "generated_at": "2027-01-02T07:21:36+00:00",
   "source": "Rail Delivery Group (National Rail Enquiries), via the Rail Data Marketplace",
   "source_url": "https://raildata.org.uk/",
   "refresh": "every 5 minutes",
@@ -12,54 +12,6 @@
     "Major engineering work will significantly affect journeys between London Paddington and the West of England, South Wales and the Thames Valley. More details and the full impact to your journey can be found in the Engineering Work area of the National Rail website ."
   ],
   "departures": [
-    {
-      "scheduled": "2027-01-02T07:15",
-      "expected": "2027-01-02T07:15",
-      "status": "On time",
-      "platform": "2",
-      "operator": "CrossCountry",
-      "origin": "Gloucester",
-      "destination": "Stansted Airport",
-      "reason": "",
-      "calling_at": [
-        "Ashchurch for Tewkesbury",
-        "Worcestershire Parkway",
-        "University",
-        "Birmingham New Street",
-        "Coleshill Parkway",
-        "Nuneaton",
-        "Leicester",
-        "Melton Mowbray",
-        "Oakham",
-        "Stamford",
-        "Peterborough",
-        "March",
-        "Ely",
-        "Cambridge",
-        "Cambridge South",
-        "Stansted Airport"
-      ],
-      "mode": "train"
-    },
-    {
-      "scheduled": "2027-01-02T07:19",
-      "expected": "2027-01-02T07:19",
-      "status": "On time",
-      "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Great Malvern",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
-      "calling_at": [
-        "Gloucester",
-        "Cam & Dursley",
-        "Yate",
-        "Bristol Parkway",
-        "Filton Abbey Wood",
-        "Bristol Temple Meads"
-      ],
-      "mode": "train"
-    },
     {
       "scheduled": "2027-01-02T07:29",
       "expected": "2027-01-02T08:15",
@@ -197,31 +149,54 @@
         "Swindon"
       ],
       "mode": "train"
-    }
-  ],
-  "arrivals": [
+    },
     {
-      "scheduled": "2027-01-02T07:14",
-      "expected": "2027-01-02T07:14",
+      "scheduled": "2027-01-02T08:12",
+      "expected": "2027-01-02T08:12",
       "status": "On time",
       "platform": "2",
       "operator": "CrossCountry",
-      "origin": "Gloucester",
-      "destination": "Stansted Airport",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
       "reason": "",
+      "calling_at": [
+        "Worcestershire Parkway",
+        "Birmingham New Street",
+        "Burton-on-Trent",
+        "Derby",
+        "Chesterfield",
+        "Sheffield",
+        "Wakefield Westgate",
+        "Leeds",
+        "York",
+        "Darlington",
+        "Durham",
+        "Newcastle",
+        "Morpeth",
+        "Berwick-upon-Tweed",
+        "Edinburgh"
+      ],
       "mode": "train"
     },
     {
-      "scheduled": "2027-01-02T07:17",
-      "expected": "2027-01-02T07:17",
-      "status": "On time",
+      "scheduled": "2027-01-02T08:15",
+      "expected": "2027-01-02T08:39",
+      "status": "Delayed",
       "platform": "1",
-      "operator": "Great Western Railway",
-      "origin": "Great Malvern",
-      "destination": "Bristol Temple Meads via Gloucester",
-      "reason": "",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been delayed by a points failure",
+      "calling_at": [
+        "Gloucester",
+        "Chepstow",
+        "Newport (South Wales)",
+        "Cardiff Central"
+      ],
       "mode": "train"
-    },
+    }
+  ],
+  "arrivals": [
     {
       "scheduled": "2027-01-02T07:27",
       "expected": "2027-01-02T08:14",
@@ -286,6 +261,28 @@
       "origin": "Cardiff Central",
       "destination": "Nottingham",
       "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-02T08:10",
+      "expected": "2027-01-02T08:10",
+      "status": "On time",
+      "platform": "2",
+      "operator": "CrossCountry",
+      "origin": "Plymouth",
+      "destination": "Edinburgh via Leeds",
+      "reason": "",
+      "mode": "train"
+    },
+    {
+      "scheduled": "2027-01-02T08:14",
+      "expected": "2027-01-02T08:38",
+      "status": "Delayed",
+      "platform": "1",
+      "operator": "CrossCountry",
+      "origin": "Nottingham",
+      "destination": "Cardiff Central via Gloucester",
+      "reason": "This service has been delayed by a points failure",
       "mode": "train"
     }
   ],
